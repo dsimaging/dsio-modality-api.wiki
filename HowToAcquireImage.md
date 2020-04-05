@@ -24,7 +24,7 @@ First you must identify the endpoint address for the Intraoral Device Modality A
 
     `POST /acquisition`
 
-    To start imaging with the device, use the `Create Acquisition Session` API to create a session. The API returns an `AcquisitionSessionInfo` that contains a `sessionId`. Take note of the `sessionId` as you will need it in future calls.
+    To start imaging with the device, use the `Create Acquisition Session` API to create a session. Make sure you populate the `deviceId` property of the `AcquisitionSessionInfo` body. The API returns an `AcquisitionSession` that contains a `sessionId`. Take note of the `sessionId` as you will need it in future calls.
 
 1. Enable Acquisition
 
