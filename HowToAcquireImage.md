@@ -1,0 +1,65 @@
+# How to Acquire an Image
+
+This is a quick overview of the basic API operations needed to acquire an image. This excersize can be performed using the Sensor Plugin and Postman or other API browser that supports API calls to a running service.
+
+## Service Endpoint
+
+First you must identify the endpoint address for the Intraoral Device Modality API that you wish to use. For example, the Sensor Plugin commonly installs with the default endpoint: `https://localhost:43809/api/v1`. All API calls will be formed by pre-pending the endpoint with the relative API call identified in the documentation.
+
+## API Calls
+
+1. Select a Device to work with
+
+    `GET /devices`
+
+    Use the `Get All Devices` API method to retrieve a list of supported devices and their status. Select a device with the status `Available`. Once a device is selected, take note of the `deviceId` property as you will need this in other API calls.
+
+1. Verify Sensor Connectivity
+
+    `GET /devices/{deviceId}/sensor`
+
+    Make sure that the device has a sensor connected. You can use the `Get Sensor Info` and make sure that a valid sensor is returned.
+
+1. Create An Acquisition Session
+
+    `POST /acquisition`
+
+    To start imaging with the device, use the `Create Acquisition Session` API to create a session. The API returns an `AcquisitionSessionInfo` that contains a `sessionId`. Take note of the `sessionId` as you will need it in future calls.
+
+1. Enable Acquisition
+
+    `PUT /acquisition/{sessionId}/info`
+
+    To enable the sensor for an exposure, call the `Update Acquisition Info` API with the `enable` property of the `AcquisitionInfo` object set to true.
+
+1.  Wait for Exposure
+
+    `GET /acquisition/{sessionId}/status`
+
+    To determine when an exposure has taken place, call the `Get Acquisition Status` API. If the state property is `Ready`, then the sensor is waiting for an exposure. When the sensor is exposued, the state property will cycle through the following states:
+        
+        1. `Reading`
+        2. `Processing`
+        3. `Storing`
+        4. `NewImage`
+        5. `NoAcquisitionInfo`
+
+    You may miss one or more states depending on how frequently you call the `Get Acquisition Status` API, but that does not matter. Once the exposure is complete, the `AcquisitionStatus` object will have a new value for `totalImages` and a new value for `lastImageId`.
+
+1. Retrieve Info about the Image
+
+    `GET /acquisition/{sessionId}/images/{imageId}`
+
+    Using the `lastImageId`, you can retrieve detailed information about the image that was just captured by calling the `Get Image Info` API. Take note of the url that is returned in the `imageUrl` property.
+
+1. Retreive the Image
+
+    `GET {imageUrl}`
+
+    Using the url provided in the `imageUrl` property, issue a GET request to retrieve the image.
+
+1. End the session
+
+    `DELETE /acquisition/{sessionId}`
+
+    When you are finished working with the device, call the `Delete Acquisition Session` API. This frees the device for use by other clients.
