@@ -8,7 +8,7 @@ First you must identify the endpoint address for the Intraoral Device Modality A
 
 ## API Calls
 
-1. Select a Device to work with
+1. Select a Device
 
     `GET /devices`
 
@@ -20,7 +20,7 @@ First you must identify the endpoint address for the Intraoral Device Modality A
 
     Make sure that the device has a sensor connected. You can use the `Get Sensor Info` and make sure that a valid sensor is returned.
 
-1. Create An Acquisition Session
+1. Create an Acquisition Session
 
     `POST /acquisition`
 
@@ -58,7 +58,7 @@ First you must identify the endpoint address for the Intraoral Device Modality A
 
     Using the url provided in the `imageUrl` property, issue a GET request to retrieve the image.
 
-1. End the session
+1. End the Session
 
     `DELETE /acquisition/{sessionId}`
 
