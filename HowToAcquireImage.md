@@ -38,11 +38,11 @@ First you must identify the endpoint address for the Intraoral Device Modality A
 
     To determine when an exposure has taken place, call the `Get Acquisition Status` API. If the state property is `Ready`, then the sensor is waiting for an exposure. When the sensor is exposed, the state property will cycle through the following states:
         
-        1. `Reading`
-        2. `Processing`
-        3. `Storing`
-        4. `NewImage`
-        5. `NoAcquisitionInfo`
+        1. Reading
+        2. Processing
+        3. Storing
+        4. NewImage
+        5. NoAcquisitionInfo
 
     You may miss one or more states depending on how frequently you call the `Get Acquisition Status` API, but that does not matter. Once the exposure is complete, the `AcquisitionStatus` object will have a new value for `totalImages` and a new value for `lastImageId`.
 
