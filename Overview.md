@@ -1,0 +1,2 @@
+# Overview
+The Intraoral Imaging Modality is a RESTful API that can be used to control the operation of intraoral sensors during image acquisition. Following from this purpose, the API is separated into two functional categories: (1) Devices: which includes the methods for obtaining the status and information about connected sensors, and (2) Images: which includes the methods for creating an acquisition session and providing information regarding its status and activity as may be needed by the user. 
