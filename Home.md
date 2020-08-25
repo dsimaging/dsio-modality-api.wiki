@@ -4,6 +4,7 @@ We can document how to use the API using this Wiki. We probably should have sect
 
 - Introduction
   - [Overview](http://sw.schicknt.com/gitea/Sidexis/ds-io-modality-api-docs/wiki/Overview)
+  - [Features](http://sw.schicknt.com/gitea/Sidexis/ds-io-modality-api-docs/wiki/Features)
 - API Keys
 - API Overview
 - Examples / How To
