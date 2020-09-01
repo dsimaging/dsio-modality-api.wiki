@@ -1,2 +1,2 @@
 # Acquisition
-This category is concerned with managing patient exposures. To start acquiring images with a device, first create an `AcquisitionSession`, which yields a valid session ID, and then select an `Available` device. Keep in mind that most acquisition calls start with a path that includes the session ID, as shown in the form: `acquisition/{deviceId}/{sessionId}`.
+This category is concerned with managing patient exposures. To start acquiring images with a device, first create an `AcquisitionSession`, which will yield a valid session ID, and then select an `Available` device. Keep in mind that most acquisition calls start with a path that includes the session ID, as shown in the form: `acquisition/{deviceId}/{sessionId}`.
