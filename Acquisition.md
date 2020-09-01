@@ -7,7 +7,7 @@ It will also be necessary to supply rotation information, in degrees, of how the
 
 
 
-| Rotation (in degrees) | Example | 
+| Rotation (in degrees) | Sensor Orientation | 
 | -------- | ---------------------------------------------------------------- | 
 | 0        | Anterior PA of the patient's maxilla                             | 
 | 90       | Bitewing on the patient's left side                              | 
