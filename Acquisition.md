@@ -8,9 +8,9 @@ It will also be necessary to supply rotation information, in degrees, of how the
 
 
 | Rotation (in degrees) | Example | 
-| -------- | --------------------------------------- | 
-| 0        | Anterior PA of the patient's maxilla    | 
-| 90       | Bitewing on the patient's left side     | 
-| 160      | Anterior PA of the patient's mandible *(sensor is upside down)*  | 
-| 270      | Bitewing on the patient's right side     | 
+| -------- | ---------------------------------------------------------------- | 
+| 0        | Anterior PA of the patient's maxilla                             | 
+| 90       | Bitewing on the patient's left side                              | 
+| 180      | Anterior PA of the patient's mandible *(sensor is upside down)*  | 
+| 270      | Bitewing on the patient's right side                             | 
 
