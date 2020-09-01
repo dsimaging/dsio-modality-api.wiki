@@ -1,2 +1,16 @@
 # Acquisition
 This category is concerned with managing patient exposures. To start acquiring images with a device, first create an `AcquisitionSession`, which will yield a valid session ID, and then select an `Available` device. Keep in mind that most acquisition calls start with a path that includes the session ID, as shown in the form: `acquisition/{deviceId}/{sessionId}`.
+
+To determine the exposure readiness of the sensor, call `Update Acquisition Information` when the enable state of `AcquisitionInfo` is set to true and the `AcquisitionStatus` flag is set to ready. 
+
+It will also be necessary to supply rotation information, in degrees, of how the sensor is oriented in the patient's mouth. Here are a few examples:
+
+
+
+| Rotation (in degrees) | Example | 
+| -------- | --------------------------------------- | 
+| 0        | Anterior PA of the patient's maxilla    | 
+| 90       | Bitewing on the patient's left side     | 
+| 160      | Anterior PA of the patient's mandible *(sensor is upside down)*  | 
+| 270      | Bitewing on the patient's right side     | 
+
