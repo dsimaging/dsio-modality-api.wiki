@@ -48,7 +48,7 @@ It will also be necessary to provide rotation information, in degrees, of how th
 | 270      | Bitewing on the patient's right side                             | 
 
 
-Other information is supplied when calling the Update Acquisition Information method. This includes:
+Other information is supplied when calling the `Update Acquisition Information` method. This includes:
 
 * Combining pixels for a smaller image with lower resolution (`binning`) 
 * Applying a contrast-optimizing map (`applyLut`) to the image.
