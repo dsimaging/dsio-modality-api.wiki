@@ -50,7 +50,7 @@ It will also be necessary to provide rotation information, in degrees, of how th
 
 Other information is supplied when calling the `Update Acquisition Information` method. This includes:
 
-* Combining pixels for a smaller image with lower resolution (`binning`) 
+* Combining pixels to render an image of smaller file size but with lower resolution (`binning`) 
 * Applying a contrast-optimizing map (`applyLut`) to the image.
 
 *Please note that not all sensors support binning so that value may be disregarded if unsupported.*
