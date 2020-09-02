@@ -1,5 +1,5 @@
 # Acquisition
-This category is concerned with managing patient exposures. To start acquiring images with a device, first create an `AcquisitionSession`, which will yield a valid session ID. 
+This category is concerned with managing patient exposures. To start acquiring images with a device, create an `AcquisitionSession`, which will yield a valid session ID. 
 
 This is an example of a request:
 
