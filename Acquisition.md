@@ -52,3 +52,14 @@ Other information is supplied when calling the Update Acquisition Information me
 
 * Combining pixels for a smaller image with lower resolution (`binning`) 
 * Applying a contrast-optimizing map (`applyLut`) to the image.
+
+This is an example of a response:
+
+```
+{
+  "enable": true,
+  "rotation": 90,
+  "binning": "Unbinned",
+  "applyLut": true
+}
+```
