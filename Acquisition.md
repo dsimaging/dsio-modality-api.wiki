@@ -20,7 +20,7 @@ This is an example of a response:
 }
 ```
 
-Keep in mind that most acquisition calls start with a path that includes the session ID, as shown in the form: `acquisition/{deviceId}/{sessionId}`.
+*Please keep in mind that most acquisition calls start with a path that includes the session ID, as shown in the form: `acquisition/{deviceId}/{sessionId}`.*
 
 A Get Devices call produces the following sample response, indicating that a detected sensor can be used for acquisition:
 
@@ -52,6 +52,8 @@ Other information is supplied when calling the Update Acquisition Information me
 
 * Combining pixels for a smaller image with lower resolution (`binning`) 
 * Applying a contrast-optimizing map (`applyLut`) to the image.
+
+*Please note that not all sensors support binning so that value may be disregarded if unsupported.*
 
 This is an example of a response:
 
