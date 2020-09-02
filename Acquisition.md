@@ -22,7 +22,20 @@ This is an example of a response:
 
 Keep in mind that most acquisition calls start with a path that includes the session ID, as shown in the form: `acquisition/{deviceId}/{sessionId}`.
 
-Select an `Available` device. To determine the exposure readiness of the sensor, call `Update Acquisition Information` with the enable property of `AcquisitionInfo` set to true and wait for the `AcquisitionStatus` flag to indicate that the sensor is ready. 
+A call to Get Devices produces the following sample response, indicating that a detected sensor can be used for acquisition:
+
+```
+[
+  {
+    "deviceId": -987654321,
+    "name": "Schick 33: 213402981",
+    "iconUrl": "string",
+    "status": "Available"
+  }
+]
+```
+
+To determine the exposure readiness of the sensor, call `Update Acquisition Information` with the enable property of `AcquisitionInfo` set to true and wait for the `AcquisitionStatus` flag to indicate that the sensor is ready. 
 
 It will also be necessary to supply rotation information, in degrees, of how the sensor is oriented in the patient's mouth. Here are a few examples:
 
