@@ -35,7 +35,7 @@ A Get Devices call produces the following sample response, indicating that a det
 ]
 ```
 
-To determine the exposure readiness of the sensor, call `Update Acquisition Information` with the enable property of `AcquisitionInfo` set to `true`. It will also be necessary to provide rotation information, in degrees, of how the sensor is oriented in the patient's mouth. Here are a few examples:
+To determine the exposure readiness of the sensor, call `Update Acquisition Information` with the enable property of `AcquisitionInfo` set to `true`. It will also be necessary to provide rotation information, in degrees, of how the sensor is oriented in the patient's mouth. Several  examples are described in the table below.
 
 
 | Rotation (in degrees) | Sensor Orientation | 
