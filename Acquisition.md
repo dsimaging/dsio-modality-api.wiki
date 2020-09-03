@@ -65,7 +65,7 @@ This is an example of a typical response:
   "applyLut": true
 }
 ```
-Calling `AcquisitionStatus` determines whether the sensor is waiting for an exposure (`Ready`) or if an exposure has taken place. When the sensor is exposed, acquisition status will cycle through the following states:
+Wait for `AcquisitionStatus` to report whether the sensor is waiting for an exposure (`Ready`) or if an exposure has taken place. When the sensor is exposed, acquisition status will cycle through the following states:
 
 * `Reading` - An exposure occurred and the sensor is being read.
 * `Processing`- The device is processing image data received from the sensor.
