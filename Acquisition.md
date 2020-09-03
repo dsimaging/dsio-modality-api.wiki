@@ -1,7 +1,7 @@
 # Acquisition
 This category is concerned with managing patient exposures. To start acquiring images with a device, create an `AcquisitionSession`, which will yield a valid session ID. 
 
-This is an example of a request:
+This is an example of a typical request:
 
 ```
 {
@@ -10,7 +10,7 @@ This is an example of a request:
 }
 ```
 
-This is an example of a response:
+This is an example of a typical response:
 
 ```
 {
@@ -55,7 +55,7 @@ Other information is supplied when calling the `Update Acquisition Information` 
 
 *Please note that not all sensors support binning so that value may have no effect if unsupported.*
 
-This is an example of a response:
+This is an example of a typical response:
 
 ```
 {
@@ -75,7 +75,7 @@ Calling `AcquisitionStatus` determines whether the sensor is waiting for an expo
 
 *Please note that the frequency of calls to `Get Acquisition Status` may result in some states being missed, although this is relatively unimportant as the `AcquisitionStatus` will update with new values when the exposure is completed.*
 
-This is an example of a response:
+This is an example of a typical response:
 
 ```
 {
