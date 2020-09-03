@@ -46,7 +46,7 @@ To determine the exposure readiness of the sensor, call `Update Acquisition Info
 | 270      | Bitewing on the patient's right side                             | 
 
 
-Other information is supplied when calling the `Update Acquisition Information` method. This includes:
+Other information is supplied when calling the `Update Acquisition Information` method, which includes:
 
 * Combining pixels to render an image of smaller file size but with lower resolution (`binning`) 
 * Applying a contrast-optimizing map (`applyLut`) to the image.
