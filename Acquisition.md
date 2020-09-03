@@ -71,7 +71,7 @@ Calling `AcquisitionStatus` determines whether the sensor is waiting for an expo
 * `NewImage`- An exposure has just completed and a new image is available.
 * `NoAcquisitionInfo` -This is the initial state in preparation for, and transition to, image exposure.
 
-*Please note that how frequently the `Get Acquisition Status` is called may result in some states being missed, although this is relatively unimportant as the `AcquisitionStatus` will update with new values when the exposure is completed.*
+*Please note that the frequency of calls to `Get Acquisition Status` may result in some states being missed, although this is relatively unimportant as the `AcquisitionStatus` will update with new values when the exposure is completed.*
 
 This is an example of a response:
 
