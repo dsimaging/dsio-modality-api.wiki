@@ -22,7 +22,7 @@ This is an example of a typical response:
 
 *Please keep in mind that most acquisition calls start with a path that includes the session ID, as shown in the form: `acquisition/{deviceId}/{sessionId}`.*
 
-A Get Devices call produces the following sample response, indicating that a detected sensor can be used (is `Available`) for acquisition:
+Calling `Get All Devices` produces the following sample response, indicating that a detected sensor can be used (is `Available`) for acquisition:
 
 ```
 [
