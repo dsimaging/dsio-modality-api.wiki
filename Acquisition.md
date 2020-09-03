@@ -87,18 +87,18 @@ This is an example of a typical response:
 ```
 After an exposure, detailed information about the image, as described below, is available by making a Get request and taking note of the `imageURL`.
 
-* `id` - Id of image
-* `width` - Width of image in pixels
-* `Height` - Height of image in pixels
-* `bitsPerPixel` - Number of bits used to represent each pixel
+* `id` - Id of image.
+* `width` - Width of image in pixels.
+* `Height` - Height of image in pixels.
+* `bitsPerPixel` - Number of bits used to represent each pixel.
 * `bytesPerPixel` - Number of bytes required to store a pixel.
-* `pixelSizeX` - Horizontal length of a pixel in mm
-* pixelSizeY - Vertical length of a pixel in mm
+* `pixelSizeX` - Horizontal length of a pixel in mm.
+* pixelSizeY - Vertical length of a pixel in mm.
 * previewUrl- Url of a preview (thumbnail) image. This image may be compressed and resized to a smaller dimension.
 * imageUr l- Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.
-* `pixelDataUrl` - Url to retrieve unformatted byte stream of pixel data. The length of the stream matches width * height * bytesPerPixel.
+* `pixelDataUrl` - Url to retrieve unformatted byte stream of pixel data. 
 * `pixelHash` - A hash used to verify integrity of pixel data.
 * `sensorInfo`- Detailed information about the connected sensor.
 * `acquisitionInfo` - Provides information regarding an acquisition. AcquisitionInfo must be provided prior to each exposure.
-* `lutInfo` - Describes the lookup table (LUT) mapping applied to an image (see the applyLut property of AcquisitionInfo).
-* `exposureInfo` - Describes the quality of the exposure. If the value is higher than the optimal, the user could reduce the x-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the x-ray exposure to improve image quality.
+* `lutInfo` - Describes the lookup table (LUT) mapping applied to an image (see the `applyLut` property of AcquisitionInfo).
+* `exposureInfo` - Describes the quality of the exposure. If the value is higher than the optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.
