@@ -51,7 +51,7 @@ Other information is supplied when calling the `Update Acquisition Information` 
 * Combining pixels to render an image of smaller file size but with lower resolution (`binning`) 
 * Applying a contrast-optimizing map (`applyLut`) to the image.
 
-*Please note that not all sensors support binning so that value may be disregarded if unsupported.*
+*Please note that not all sensors support binning so that value may have no effect if unsupported.*
 
 This is an example of a response:
 
