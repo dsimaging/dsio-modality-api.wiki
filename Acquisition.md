@@ -72,3 +72,15 @@ Calling `AcquisitionStatus` determines whether the sensor is waiting for an expo
 * `NoAcquisitionInfo` -This is the initial state in preparation for, and transition to, image exposure.
 
 *Please note that how frequently the `Get Acquisition Status` is called may result in some states being missed, although this is relatively unimportant as the `AcquisitionStatus` will update with new values when the exposure is completed.*
+
+This is an example of a response:
+
+```
+{
+  "ready": true,
+  "state": "Ready",
+  "lastImageId": "04d2b36f-3613-4c29-b130-923c93a6187f",
+  "totalImages": 4
+}
+```
+
