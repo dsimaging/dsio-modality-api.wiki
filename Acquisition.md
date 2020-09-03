@@ -69,6 +69,6 @@ Calling `AcquisitionStatus` determines whether the sensor is waiting for an expo
 * `Processing`- The device is processing image data received from the sensor.
 * `Storing` - The device is storing image data.
 * `NewImage`- An exposure has just completed and a new image is available.
-* `NoAcquisitionInfo` -The initial state in preparation for, and transition to, image exposure.
+* `NoAcquisitionInfo` -This is the initial state in preparation for, and transition to, image exposure.
 
 *Please note that how frequently the `Get Acquisition Status` is called may result in some states being missed, although this is relatively unimportant as the `AcquisitionStatus` will update with new values when the exposure is completed.*
