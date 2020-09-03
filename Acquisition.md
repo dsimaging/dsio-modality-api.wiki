@@ -85,7 +85,7 @@ This is an example of a typical response:
   "totalImages": 4
 }
 ```
-After an exposure, detailed information about the image, as described below, is available by making a Get request and taking note of the `imageURL`.
+After an exposure, detailed information about the image, as described below, is available by making a `Get` request and taking note of the `imageURL`.
 
 * `id` - Id of image.
 * `width` - Width of image in pixels.
@@ -93,9 +93,9 @@ After an exposure, detailed information about the image, as described below, is 
 * `bitsPerPixel` - Number of bits used to represent each pixel.
 * `bytesPerPixel` - Number of bytes required to store a pixel.
 * `pixelSizeX` - Horizontal length of a pixel in mm.
-* pixelSizeY - Vertical length of a pixel in mm.
-* previewUrl- Url of a preview (thumbnail) image. This image may be compressed and resized to a smaller dimension.
-* imageUr l- Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.
+* `pixelSizeY` - Vertical length of a pixel in mm.
+* `previewUrl`- Url of a preview (thumbnail) image. This image may be compressed and resized to a smaller dimension.
+* `imageUrl`- Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.
 * `pixelDataUrl` - Url to retrieve unformatted byte stream of pixel data. 
 * `pixelHash` - A hash used to verify integrity of pixel data.
 * `sensorInfo`- Detailed information about the connected sensor.
