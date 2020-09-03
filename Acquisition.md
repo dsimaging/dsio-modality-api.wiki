@@ -167,3 +167,7 @@ This is an example of a typical response:
   }
 ]
 ```
+
+## Deleting the Acquisition Session
+
+At the end of image acquisition, and all images are retrieved, make the device available again by deleting the `AcquisitionSession`. Deleting the session will delete all images associated with it.
