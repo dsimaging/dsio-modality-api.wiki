@@ -85,7 +85,7 @@ This is an example of a typical response:
   "totalImages": 4
 }
 ```
-After an exposure, detailed information about the image, as described below, is available by making a `Get` request and taking note of the `imageURL`.
+After an exposure, retrieve detailed information about the image, as described below, by making a `Get` request using the `imageURL`.
 
 * `id` - Id of image.
 * `width` - Width of image in pixels.
