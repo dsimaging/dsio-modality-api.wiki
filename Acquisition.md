@@ -22,7 +22,7 @@ This is an example of a typical response:
 
 *Please keep in mind that most acquisition calls start with a path that includes the session ID, as shown in the form: `acquisition/{deviceId}/{sessionId}`.*
 
-Calling `Get All Devices` produces the following sample response, indicating that a detected sensor is `Available` for acquisition:
+Making a  `Get` call for `devices` produces the following sample response, indicating that a detected sensor is `Available` for acquisition:
 
 ```
 [
@@ -35,7 +35,7 @@ Calling `Get All Devices` produces the following sample response, indicating tha
 ]
 ```
 
-To determine the exposure readiness of the sensor, call `Update Acquisition Information` with the enable property of `AcquisitionInfo` set to `true`. It will also be necessary to provide rotation information, in degrees, of how the sensor is oriented in the patient's mouth. 
+To determine the exposure readiness of the sensor, subscribe to  `AcquisitionStatus` events and call `Update Acquisition Information` to send `AcquisitionInfo`  with the enable property set to `true`. It will also be necessary to provide rotation information, in degrees, of how the sensor is oriented in the patient's mouth. 
 
 Several  examples are described in the table below.
 
