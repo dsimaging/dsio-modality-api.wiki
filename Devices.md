@@ -59,7 +59,7 @@ This is an example of a response:
 
 This method returns extended information about the connected sensor.
 
-The following table describes the properties.
+The following table describes the properties regarding sensor information.
 
 | Property | Description | 
 | -------- | ---------------------------------------------------------------- | 
