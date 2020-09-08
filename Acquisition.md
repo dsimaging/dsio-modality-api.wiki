@@ -41,13 +41,11 @@ Making a  `Get` call for `devices` produces the following sample response, indic
 ]
 ```
 
-## Exposure Readiness
+## Get Acquisition Status
 
 `Get /acquisition/{sessionId}/info`
 
-`Put /acquisition/{sessionId}/info`
-
-To determine the exposure readiness of the sensor, subscribe to  `AcquisitionStatus` events and call `Update Acquisition Information` to send `AcquisitionInfo`  with the enable property set to `true`. It will also be necessary to provide rotation information, in degrees, of how the sensor is oriented in the patient's mouth. 
+To determine the exposure readiness of the sensor, subscribe to  `AcquisitionStatus` events  (`Get /acquisition/{sessionId}/ status`) and call `Update Acquisition Information` (`Put /acquisition/{sessionId}/info`) to send `AcquisitionInfo`  with the enable property set to `true`. It will also be necessary to provide rotation information, in degrees, of how the sensor is oriented in the patient's mouth. 
 
 Several examples are described in the list below.
 
