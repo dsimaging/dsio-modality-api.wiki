@@ -44,6 +44,7 @@ Making a  `Get` call for `devices` produces the following sample response, indic
 ## Exposure Readiness
 
 `Get /acquisition/{sessionId}/info`
+
 `Put /acquisition/{sessionId}/info`
 
 To determine the exposure readiness of the sensor, subscribe to  `AcquisitionStatus` events and call `Update Acquisition Information` to send `AcquisitionInfo`  with the enable property set to `true`. It will also be necessary to provide rotation information, in degrees, of how the sensor is oriented in the patient's mouth. 
