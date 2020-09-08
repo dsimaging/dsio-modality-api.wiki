@@ -7,7 +7,7 @@ The following methods, listed  and described below, provide extended information
 
 ## Get All Devices
 
-**`GET /devices`**
+*`GET /devices`*
 
 This method returns a summary list of the devices that this service currently provides, including their availability.
 
@@ -35,7 +35,7 @@ This is an example of a response:
 
 ## Get Device Information
 
-**`GET /devices/{deviceId} `**
+*`GET /devices/{deviceId}`*
 
 This method returns information about the connected device.
 
@@ -61,7 +61,7 @@ This is an example of a response:
 
 ## Get Sensor Information
 
-**`GET /devices/{deviceId}/sensor`**
+*`GET /devices/{deviceId}/sensor`*
 
 This method returns extended information about the connected sensor.
 
