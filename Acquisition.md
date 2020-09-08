@@ -43,13 +43,13 @@ Making a  `Get` call for `devices` produces the following sample response, indic
 
 ## Subscribe to Acquisition Status Events
 
-Get /acquisition/{sessionId}/status/subscribe
+`Get /acquisition/{sessionId}/status/subscribe`
 
 Subscribe to the exposure status using Server Sent Events (EventSource). The API service will send status updates whenever the Acquisition state changes. By subscribing to exposure status, a client may react quickly to state transitions making the application feel more responsive.
 
 ## Update Acquisition Information
 
-Put /acquisition/{sessionId}/info
+`Put /acquisition/{sessionId}/info`
 
 This method enables image acquisition. `AcquisitionStatus` will report the state `NoAcquisitionInfo` if `AcquisitionInfo` gas not been supplied.
 
@@ -82,7 +82,7 @@ This is an example of a typical response:
 
 ## Get Acquisition Status
 
-Get /acquisition/{sessionId}/status
+`Get /acquisition/{sessionId}/status`
 
 Wait for `AcquisitionStatus` to report whether the sensor is waiting for an exposure (`Ready`) or if an exposure has taken place. When the sensor is exposed, acquisition status will cycle through the following states:
 
