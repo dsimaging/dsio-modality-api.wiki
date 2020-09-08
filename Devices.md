@@ -43,7 +43,7 @@ Returns extended information about the connected device.
 ```
 
 ## Get Sensor Information
-## 
+
 Returns information about the connected sensor.
 
 ```
