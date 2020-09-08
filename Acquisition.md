@@ -118,7 +118,7 @@ This is an example of a typical response:
 
 `Get /acquisition/{sensorId}/images/{imageId}`
 
-This method returns detailed information, as decsribed below, about each image acquired during the session, or about a specific image, using the `imageURL`.
+These methods will return detailed information, as described below, either for every image acquired during the session, or for a specific image, using the `imageURL`.
 
 * `id` - Id of image.
 * `width` - Width of image in pixels.
