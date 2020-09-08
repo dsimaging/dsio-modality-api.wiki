@@ -9,6 +9,8 @@ The following methods, listed  and described below, provide extended information
 
 Returns a summary list of the devices that this service currently provides.
 
+This is an example of a response:
+
 ```
 [
   {
@@ -23,6 +25,8 @@ Returns a summary list of the devices that this service currently provides.
 ## Get Device Information
 
 Returns extended information about the connected device.
+
+This is an example of a response:
 
 ```
 {
@@ -45,6 +49,8 @@ Returns extended information about the connected device.
 ## Get Sensor Information
 
 Returns information about the connected sensor.
+
+This is an example of a response:
 
 ```
 {
