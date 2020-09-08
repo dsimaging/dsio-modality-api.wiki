@@ -7,7 +7,16 @@ The following methods, listed  and described below, provide extended information
 
 ## Get All Devices
 
-Returns a summary list of the devices that this service currently provides.
+This method returns a summary list of the devices that this service currently provides, including their availability.
+
+The following table describes the properties regarding devuce status.
+
+| Property | Description | 
+| -------- | ---------------------------------------------------------------- | 
+| `Available`       | Device is available for an acquisition                    | 
+| `InUse`           | Device is currently being used for an acquisition         | 
+| `Unavailable`     | Device is not available at this time                      | 
+| `Error`           | Device encountered an unspecified error                   | 
 
 This is an example of a response:
 
@@ -24,7 +33,7 @@ This is an example of a response:
 
 ## Get Device Information
 
-Returns  information about the connected device.
+This method returns information about the connected device.
 
 This is an example of a response:
 
@@ -48,20 +57,20 @@ This is an example of a response:
 
 ## Get Sensor Information
 
-Returns extended information about the connected sensor.
+This method returns extended information about the connected sensor.
 
 The following table describes the properties.
 
 | Property | Description | 
 | -------- | ---------------------------------------------------------------- | 
-| modelName        | Manufacturer's model name of the sensor                  | 
-| serialNumber     | Sensor serial number                                     | 
-| brand            | Sensor branding information                              | 
-| family           | Sensor product family                                    | 
-| size             | Sensor size (0, 1, or2)                                  | 
-| width            | Sensor width  (in pixels)                                | 
-| height           | Sensor height (in pixels)                                | 
-| version          | Sensor operational software version                      | 
+| `modelName`        | Manufacturer's model name of the sensor                  | 
+| `serialNumber`     | Sensor serial number                                     | 
+| `brand`            | Sensor branding information                              | 
+| `family`           | Sensor product family                                    | 
+| `size`             | Sensor size (0, 1, or2)                                  | 
+| `width`            | Sensor width  (in pixels)                                | 
+| `height`           | Sensor height (in pixels)                                | 
+| `version`          | Sensor operational software version                      | 
 
 This is an example of a response:
 
