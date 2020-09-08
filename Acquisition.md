@@ -51,7 +51,7 @@ Subscribe to the exposure status using Server Sent Events (EventSource). The API
 
 `Put /acquisition/{sessionId}/info`
 
-This method enables image acquisition. `AcquisitionStatus` will report the state `NoAcquisitionInfo` if `AcquisitionInfo` gas not been supplied.
+This method enables image acquisition. `AcquisitionStatus` will report the state `NoAcquisitionInfo` if `AcquisitionInfo` has not been supplied.
 
 Rotation information, in degrees, must be provided of how the sensor is oriented in the patient's mouth. 
 
@@ -86,11 +86,18 @@ This is an example of a typical response:
 
 Wait for `AcquisitionStatus` to report whether the sensor is waiting for an exposure (`Ready`) or if an exposure has taken place. When the sensor is exposed, acquisition status will cycle through the following states:
 
+* `Initializing` - The device is initializing the sensor and preparing for an exposure.
+* `Ready` - The device is ready for an exposure. 
 * `Reading` - An exposure occurred and the sensor is being read.
 * `Processing`- The device is processing image data received from the sensor.
 * `Storing` - The device is storing image data.
 * `NewImage`- An exposure has just completed and a new image is available.
 * `NoAcquisitionInfo` -This is the initial state in preparation for, and transition to, image exposure.
+* `NoSensor` - No sensor is connected to the device.
+* `NoHardware` - The device is no longer detected or is no longer connected.
+* `InsufficientStorage` - Not enough storage is available for the next exposure.
+* `LowBattery` - The device has insufficient power and must be recharged. 
+* `Error` - An error has occurred and acquisition is unavailable.
 
 *Please note that the frequency of calls to `Get Acquisition Status` may result in some states being missed, although this is relatively unimportant as the `AcquisitionStatus` will update with new values when the exposure is completed.*
 
