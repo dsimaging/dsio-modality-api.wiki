@@ -45,7 +45,7 @@ Making a  `Get` call for `devices` produces the following sample response, indic
 
 `Get /acquisition/{sessionId}/status/subscribe`
 
-Subscribe to the exposure status using Server Sent Events (EventSource). The API service will send status updates whenever the Acquisition state changes. By subscribing to exposure status, a client may react quickly to state transitions making the application feel more responsive.
+This method offers an alternative to polling the device for exposure status by using Server Sent Events (EventSource). The API service will send status updates whenever the Acquisition state changes. By subscribing to exposure status, a client may react quickly to state transitions, making the application feel more responsive.
 
 ## Update Acquisition Information
 
