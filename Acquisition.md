@@ -84,7 +84,7 @@ This is an example of a typical response:
 
 `Get /acquisition/{sessionId}/status`
 
-Wait for `AcquisitionStatus` to report whether the sensor is waiting for an exposure (`Ready`) or if an exposure has taken place. When the sensor is exposed, acquisition status will cycle through the following states:
+This method returns the xurrentstatus of an exposure. Wait for `AcquisitionStatus` to report whether the sensor is waiting for an exposure (`Ready`) or if an exposure has taken place. When the sensor is exposed, acquisition status will cycle through the following states:
 
 * `Initializing` - The device is initializing the sensor and preparing for an exposure.
 * `Ready` - The device is ready for an exposure. 
