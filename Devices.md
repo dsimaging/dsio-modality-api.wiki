@@ -24,7 +24,7 @@ This is an example of a response:
 
 ## Get Device Information
 
-Returns extended information about the connected device.
+Returns  information about the connected device.
 
 This is an example of a response:
 
@@ -48,7 +48,20 @@ This is an example of a response:
 
 ## Get Sensor Information
 
-Returns information about the connected sensor.
+Returns extended information about the connected sensor.
+
+The following table describes the properties.
+
+| Property | Description | 
+| -------- | ---------------------------------------------------------------- | 
+| modelName        | Manufacturer's model name of the sensor                  | 
+| serialNumber     | Sensor serial number                                     | 
+| brand            | Sensor branding information                              | 
+| family           | Sensor product family                                    | 
+| size             | Sensor size (0, 1, or2)                                  | 
+| width            | Sensor width  (in pixels)                                | 
+| height           | Sensor height (in pixels)                                | 
+| version          | Sensor operational software version                      | 
 
 This is an example of a response:
 
