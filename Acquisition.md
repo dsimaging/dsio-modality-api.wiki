@@ -49,15 +49,12 @@ Making a  `Get` call for `devices` produces the following sample response, indic
 
 To determine the exposure readiness of the sensor, subscribe to  `AcquisitionStatus` events and call `Update Acquisition Information` to send `AcquisitionInfo`  with the enable property set to `true`. It will also be necessary to provide rotation information, in degrees, of how the sensor is oriented in the patient's mouth. 
 
-Several  examples are described in the table below.
+Several examples are described in the list below.
 
-
-| Rotation (in degrees) | Sensor Orientation | 
-| -------- | ---------------------------------------------------------------- | 
-| 0        | Anterior PA of the patient's maxilla                             | 
-| 90       | Bitewing on the patient's left side                              | 
-| 180      | Anterior PA of the patient's mandible *(sensor is upside down)*  | 
-| 270      | Bitewing on the patient's right side                             | 
+* `0` - Anterior PA of the patient's maxilla
+* `90` - Bitewing on the patient's left side
+* `180` - Anterior PA of the patient's mandible *(sensor is upside down)*
+* `270` - Bitewing on the patient's right side
 
 
 Other information is supplied when calling the `Update Acquisition Information` method, which includes:
