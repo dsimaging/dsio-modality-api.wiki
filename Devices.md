@@ -9,7 +9,7 @@ The following methods, listed  and described below, provide extended information
 
 This method returns a summary list of the devices that this service currently provides, including their availability.
 
-The following table describes the properties regarding devuce status.
+The following table describes the properties regarding device status.
 
 | Property | Description | 
 | -------- | ---------------------------------------------------------------- | 
