@@ -106,6 +106,7 @@ This is an example of a typical response:
 ## Image Information
 
 `Get /acquisition/{sensorId}/images`
+
 `Get /acquisition/{sensorId}/images/{imageId}`
 
 After an exposure, retrieve detailed information about the image, as described below, by making a `Get` request using the `imageURL`.
