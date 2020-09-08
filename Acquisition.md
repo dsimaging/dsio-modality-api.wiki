@@ -41,9 +41,13 @@ Making a  `Get` call for `devices` produces the following sample response, indic
 ]
 ```
 
-## Get Acquisition Information and Update Acquisition Information
+## Subscribe to Acquisition Status Events
 
-To determine the exposure readiness of the sensor, subscribe to  `AcquisitionStatus` events  (`Get /acquisition/{sessionId}/ status`) and call `Update Acquisition Information` (`Put /acquisition/{sessionId}/info`) to send `AcquisitionInfo`  with the enable property set to `true`. It will also be necessary to provide rotation information, in degrees, of how the sensor is oriented in the patient's mouth. 
+Subscribe to the exposure status (`Get /acquisition/{sessionId}/status/subscribe`) using Server Sent Events (EventSource). The API service will send status updates whenever the Acquisition state changes. By subscribing to exposure status, a client may react quickly to state transitions making the application feel more responsive.
+
+## Get Acquisition Information
+
+This method returns AcquisitionInfo for the next exposure. It also provides rotation information, in degrees, of how the sensor is oriented in the patient's mouth. 
 
 Several examples are described in the list below.
 
@@ -55,8 +59,8 @@ Several examples are described in the list below.
 
 Other information is supplied when calling the `Update Acquisition Information` method, which includes:
 
-* Combining pixels to render an image of smaller file size but with lower resolution (`binning`) 
-* Applying a contrast-optimizing map (`applyLut`) to the image.
+* `binning` - When pixels are combined to render an image of smaller file size but with lower resolution (`Binned2x2`) or if they are not combined in this way (`Unbinned`).
+* `applyLut` - When a contrast-optimizing map is applied  to the image (`true`) or if this is not applied (`false`).
 
 *Please note that not all sensors support binning so that value may have no effect if unsupported.*
 
