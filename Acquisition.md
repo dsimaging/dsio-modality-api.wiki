@@ -43,8 +43,6 @@ Making a  `Get` call for `devices` produces the following sample response, indic
 
 ## Get Acquisition Status
 
-`Get /acquisition/{sessionId}/info`
-
 To determine the exposure readiness of the sensor, subscribe to  `AcquisitionStatus` events  (`Get /acquisition/{sessionId}/ status`) and call `Update Acquisition Information` (`Put /acquisition/{sessionId}/info`) to send `AcquisitionInfo`  with the enable property set to `true`. It will also be necessary to provide rotation information, in degrees, of how the sensor is oriented in the patient's mouth. 
 
 Several examples are described in the list below.
@@ -75,8 +73,6 @@ This is an example of a typical response:
 
 ## Acquisition Status and Exposure
 
-`Get /acquisition/{sensorId}/status`
-
 Wait for `AcquisitionStatus` to report whether the sensor is waiting for an exposure (`Ready`) or if an exposure has taken place. When the sensor is exposed, acquisition status will cycle through the following states:
 
 * `Reading` - An exposure occurred and the sensor is being read.
@@ -98,7 +94,7 @@ This is an example of a typical response:
 }
 ```
 
-## Image Information
+## Get All Images and Get Image
 
 `Get /acquisition/{sensorId}/images`
 
