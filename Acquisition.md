@@ -53,7 +53,7 @@ This method offers an alternative to polling the device for exposure status by u
 
 This method enables image acquisition. `AcquisitionStatus` will report the state `NoAcquisitionInfo` if `AcquisitionInfo` has not been supplied.
 
-Rotation information, in degrees, must be provided of how the sensor is oriented in the patient's mouth. 
+Rotation information, in degrees, must be provided to show how the sensor is oriented in the patient's mouth. 
 
 Several examples are described in the list below.
 
