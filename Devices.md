@@ -7,6 +7,8 @@ The following methods, listed  and described below, provide extended information
 
 ## Get All Devices
 
+`GET /devices`
+
 This method returns a summary list of the devices that this service currently provides, including their availability.
 
 The following table describes the properties regarding device status.
@@ -33,6 +35,8 @@ This is an example of a response:
 
 ## Get Device Information
 
+`GET /devices/{deviceId} `
+
 This method returns information about the connected device.
 
 This is an example of a response:
@@ -56,6 +60,8 @@ This is an example of a response:
 ```
 
 ## Get Sensor Information
+
+`GET /devices/{deviceId}/sensor`
 
 This method returns extended information about the connected sensor.
 
