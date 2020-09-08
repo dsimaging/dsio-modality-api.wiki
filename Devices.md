@@ -1,4 +1,60 @@
 # Devices
-This category refers to  one or more devices that are managed by the modality service. Each device represents the combination of a control unit (for example, USB remote or WiFi interface) and an optionally connected and interchangeable sensor (for example, a Schick or Xios sensor). When we say *optionally* we mean that the sensor can be changed for another sensor without the need for the modality to describe a different device.
+This category refers to  one or more devices that are managed by the modality service. Each device represents the combination of a control unit (for example, a USB remote or WiFi interface) and an optionally connected and interchangeable sensor (for example, a Schick or Xios sensor). When we say *optionally* we mean that the sensor can be changed for another sensor without the need for the modality to describe a different device.
 
 In most use cases, the modality service may only need to expose a single device. Even a network device like the Schick WiFi can implement the service and expose itself as the one and only device. In another scenario, several devices may be managed by the service. For example, a PC workstation can have more than one USB remote connected and each USB remote would be exposed.
+
+The following methods, listed  and described below, provide extended information on the connected device, its status, and availability.
+
+## Get All Devices
+
+Returns a summary list of the devices that this service currently provides.
+
+```
+[
+  {
+    "deviceId": -987654321,
+    "name": "Schick 33: 213402981",
+    "iconUrl": "string",
+    "status": "Available"
+  }
+]
+```
+
+## Get Device Information
+
+Returns extended information about the connected device.
+
+```
+{
+  "deviceId": -987654321,
+  "name": "Schick 33: 213402981",
+  "iconUrl": "http://example.com/api/devices/-987654321/icon.png",
+  "status": "Available",
+  "interfaceType": "usb",
+  "modelName": "Schick AE USB Interface",
+  "serialNumber": "34-05921813233",
+  "version": 1.2,
+  "battery": {
+    "hasBattery": true,
+    "percentRemaining": 78,
+    "level": "Good"
+  }
+}
+```
+
+## Get Sensor Information
+## 
+Returns information about the connected sensor.
+
+```
+{
+  "modelName": "Schick 33",
+  "serialNumber": 213402981,
+  "brand": "Schick",
+  "family": "Synergy",
+  "size": 2,
+  "width": 2400,
+  "height": 1708,
+  "version": 0.15
+}
+```
