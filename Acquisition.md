@@ -43,11 +43,17 @@ Making a  `Get` call for `devices` produces the following sample response, indic
 
 ## Subscribe to Acquisition Status Events
 
-Subscribe to the exposure status (`Get /acquisition/{sessionId}/status/subscribe`) using Server Sent Events (EventSource). The API service will send status updates whenever the Acquisition state changes. By subscribing to exposure status, a client may react quickly to state transitions making the application feel more responsive.
+Get /acquisition/{sessionId}/status/subscribe
 
-## Get Acquisition Information
+Subscribe to the exposure status using Server Sent Events (EventSource). The API service will send status updates whenever the Acquisition state changes. By subscribing to exposure status, a client may react quickly to state transitions making the application feel more responsive.
 
-This method returns AcquisitionInfo for the next exposure. It also provides rotation information, in degrees, of how the sensor is oriented in the patient's mouth. 
+## Update Acquisition Information
+
+Put /acquisition/{sessionId}/info
+
+This method enables image acquisition. `AcquisitionStatus` will report the state `NoAcquisitionInfo` if `AcquisitionInfo` gas not been supplied.
+
+Rotation information, in degrees, must be provided of how the sensor is oriented in the patient's mouth. 
 
 Several examples are described in the list below.
 
@@ -56,8 +62,7 @@ Several examples are described in the list below.
 * `180` - Anterior PA of the patient's mandible *(sensor is upside down)*
 * `270` - Bitewing on the patient's right side
 
-
-Other information is supplied when calling the `Update Acquisition Information` method, which includes:
+Other information is also needed, including:
 
 * `binning` - When pixels are combined to render an image of smaller file size but with lower resolution (`Binned2x2`) or if they are not combined in this way (`Unbinned`).
 * `applyLut` - When a contrast-optimizing map is applied  to the image (`true`) or if this is not applied (`false`).
@@ -76,6 +81,8 @@ This is an example of a typical response:
 ```
 
 ## Get Acquisition Status
+
+Get /acquisition/{sessionId}/status
 
 Wait for `AcquisitionStatus` to report whether the sensor is waiting for an exposure (`Ready`) or if an exposure has taken place. When the sensor is exposed, acquisition status will cycle through the following states:
 
