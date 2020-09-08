@@ -1,7 +1,7 @@
 # Acquisition
 This category is concerned with managing patient exposures. 
 
-## Creating a New Session
+## Create Acquisition Session
 
 `Post /acquisition`
 
@@ -177,7 +177,7 @@ This is an example of a typical response:
 ]
 ```
 
-## Deleting the Session
+## Delete Acquisition Session
 
 `Delete /acquisition/{sessionId}`
 
