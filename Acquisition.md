@@ -9,6 +9,28 @@ Post /acquisition
 
 This method creates an acquisition session using the supplied device. To start acquiring images with a device, create an `AcquisitionSession`, which will yield a valid session ID. 
 
+### Authorization
+
+`BasicAuth`
+
+### Responses
+
+Success code: 
+    201 Session was successfully created
+
+Error codes:
+    400 Invalid request
+    404 Device not found
+    409 Conflict - use configuration app to resolve issue
+    423 Device is in use
+    500 Internal error
+    507 Not enough storage available
+
+| Parameter      | Type        | Description                              |
+| --------       | --------    | ---------------------------------------- |
+| `deviceId`     | string      | Unique id of the device                  |
+| `clientname`   | string      | Client-provided string that identifis the client that created the session  |
+
 This is an example of a typical request:
 
 ```
