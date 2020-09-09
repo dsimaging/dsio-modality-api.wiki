@@ -325,6 +325,17 @@ GET /acquisition/{sensorId}/images
 ```
 This method returns detailed information, as described below, for every image acquired during the session.
 
+### Authorization
+
+`BasicAuth`
+
+### Responses
+
+Success code: 200 Success
+
+Error code: 404 Session not found
+
+
 ## Get Image 
 
 ```
@@ -332,6 +343,17 @@ GET /acquisition/{sensorId}/images/{imageId}
 ```
 
 This method returns detailed information, as described below, for a specific image, using the `imageURL`.
+
+### Authorization
+
+`BasicAuth`
+
+### Responses
+
+Success code: 200 Success
+
+Error code: 404 Session not found
+
 
 * `id` - Id of image.
 * `width` - Width of image in pixels.
