@@ -198,8 +198,8 @@ Error code: 404 Session not found
 | Parameter      | Type        | Description                                  |
 | --------       | --------    | -------------------------------------------- |
 | `enable`       | boolean     | Enable or disable the current acquisition    |
-| `rotation`     | number      | Amount in degrees that the sensor is rotated: 0, 90, 180, 270 (see examples below) |
-| `binning`      | string      | Combine pixels for a small file size image at lower resolution|
+| `rotation`     | number      | Amount in degrees that the sensor is rotated: 0, 90, 180, 270 *(see examples below)* |
+| `binning`      | string      | Combine pixels for a smaller file size image at lower resolution|
 | `applyLut`     | boolean     | Apply contrast-optimizing map                 |
 
 Rotation information, in degrees, is provided to show how the sensor is oriented in the patient's mouth. Several examples are described in the list below.
