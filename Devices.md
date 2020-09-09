@@ -13,13 +13,6 @@ The following methods, listed  and described below, provide extended information
 
 This method returns a summary list of the devices that this service currently provides, including their availability.
 
-The following list describes the properties regarding device status.
-
-* `Available` - Device is available for an acquisition
-* `InUse` - Device is currently being used for an acquisition
-* `Unavailable` - Device is not available at this time
-* `Error` - Device encountered an unspecified error
-
 ### Authorization
 
 `BasicAuth`
@@ -33,7 +26,14 @@ Success code: 200
 | `deviceId`     | string                | Unique id of the device                  |
 | `name`         | string                | Descriptive name of the device           |
 | `iconUrl`      | string                | Url for an icon representing the device  |
-| `status`       | string (DeviceStatus) | Describes the status of the device       |
+| `status`       | string (DeviceStatus) | Describes the status of the device *(for additional details, please refer to  the list following this table.)*       |
+
+The following list describes the properties regarding device status.
+
+* `Available` - Device is available for an acquisition
+* `InUse` - Device is currently being used for an acquisition
+* `Unavailable` - Device is not available at this time
+* `Error` - Device encountered an unspecified error
 
 This is an example of a response:
 
@@ -57,6 +57,12 @@ This method returns information about the connected device.
 ### Authorization
 
 `BasicAuth`
+
+### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description               |
+| --------       | --------    | -------------    | --------------------------|
+| `deviceId`     | string      |  Yes             | The id of the device      |
 
 ### Responses
 
@@ -100,10 +106,15 @@ This is an example of a response:
 
 This method returns extended information about the connected sensor.
 
-
 ### Authorization
 
 `BasicAuth`
+
+### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description               |
+| --------       | --------    | -------------    | --------------------------|
+| `deviceId`     | string      |  Yes             | The id of the device      |
 
 ### Responses
 
