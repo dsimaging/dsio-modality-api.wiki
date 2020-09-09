@@ -29,12 +29,12 @@ The following list describes the properties regarding device status.
 Success code: 200
 
 
-| Parameter    | Type                  | Description                              |
-| --------     | --------              | ---------------------------------------- |
-| deviceId     | string                | Unique id of the device                  |
-| name         | string                | Descriptive name of the device           |
-| iconUrl      | string                | Url for an icon representing the device  |
-| status       | string (DeviceStatus) | Unique id of the device                  |
+| Parameter      | Type                  | Description                              |
+| --------       | --------              | ---------------------------------------- |
+| `deviceId`     | string                | Unique id of the device                  |
+| `name`         | string                | Descriptive name of the device           |
+| `iconUrl`      | string                | Url for an icon representing the device  |
+| `status`       | string (DeviceStatus) | Describes the status of the device       |
 
 
 This is an example of a response:
@@ -55,6 +55,27 @@ This is an example of a response:
 `GET /devices/{deviceId}`
 
 This method returns information about the connected device.
+
+### Authorization
+
+`BasicAuth`
+
+### Responses
+
+Success code: 200
+
+
+| Parameter       | Type                  | Description                              |
+| --------        | --------              | ---------------------------------------- |
+| `deviceId`      | string                | Unique id of the device                  |
+| `name`          | string                | Descriptive name of the device           |
+| `iconUrl`       | string                | Url for an icon representing the device  |
+| `status`        | string (DeviceStatus) | Describes the status of the device       |
+| `interfaceType` | string                | Interface that connects the device to the system |
+| `modelName`     | string                | Manufacturer's modl name                 |
+| `serialNumber`  | string                | Serial number of the device              |
+| `version`       | string                | Version of software running in the device|
+| `battery`       | string                | Current battery status (if applicable)   |
 
 This is an example of a response:
 
