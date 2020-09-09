@@ -49,6 +49,8 @@ Making a  `Get` call for `devices` produces the following sample response, indic
 Get /acquisition/{sessionId}
 ```
 
+This is an example of a typical response.
+
 ```
 {
   "sessionId": "be362e71-9c18-4f3c-a9ab-d536d7a8b4fd",
@@ -62,6 +64,8 @@ Get /acquisition/{sessionId}
 ```
 Put /acquisition/{sessionId}
 ```
+
+This is an example of a typical response.
 
 ```
 {
@@ -92,6 +96,8 @@ This method offers an alternative to polling the device for exposure status by u
 ```
 Get /acquisition/{sessionId}/info
 ```
+
+This is an example of a typical response.
 
 ```
 {
@@ -176,7 +182,6 @@ This is an example of a typical response:
 ```
 Get /acquisition/{sensorId}/images
 ```
-
 ```
 Get /acquisition/{sensorId}/images/{imageId}
 ```
