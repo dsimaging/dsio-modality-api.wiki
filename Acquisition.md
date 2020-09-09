@@ -16,15 +16,15 @@ This method creates an acquisition session using the supplied device. To start a
 ### Responses
 
 Success code: 
-*     201 Session was successfully created
+* 201 Session was successfully created
 
 Error codes:
-*     400 Invalid request
-*     404 Device not found
-*     409 Conflict - use configuration app to resolve issue
-*     423 Device is in use
-*     500 Internal error
-*     507 Not enough storage available
+* 400 Invalid request
+* 404 Device not found
+* 409 Conflict - use configuration app to resolve issue
+* 423 Device is in use
+* 500 Internal error
+* 507 Not enough storage available
 
 | Parameter      | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
