@@ -396,7 +396,7 @@ This method returns detailed information, as described below, for a specific ima
 
 `BasicAuth`
 
-### Path Parameter
+### Path Parameters
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
