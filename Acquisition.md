@@ -49,6 +49,8 @@ Making a  `Get` call for `devices` produces the following sample response, indic
 Get /acquisition/{sessionId}
 ```
 
+This method retrieves information about the acquisition session.
+
 This is an example of a typical response.
 
 ```
@@ -64,6 +66,8 @@ This is an example of a typical response.
 ```
 Put /acquisition/{sessionId}
 ```
+
+This method updates an acquisition session and can be used to switch devices or to change the name of the client.
 
 This is an example of a typical response.
 
@@ -96,6 +100,8 @@ This method offers an alternative to polling the device for exposure status by u
 ```
 Get /acquisition/{sessionId}/info
 ```
+
+This method returns `acquisitionInfo` for the next exposure.
 
 This is an example of a typical response.
 
