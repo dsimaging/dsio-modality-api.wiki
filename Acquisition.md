@@ -286,7 +286,7 @@ Error code: 404 Session not found
 | Parameter      | Type        | Description                                       |
 | --------       | --------    | ------------------------------------------------- |
 | `ready`        | boolean     | Indicates exposure readiness of the sensor. Use this property to update the user with information regarding exposure readiness. |
-| `state`        | string      | The state of the current exposure. *For a list of possible values, please refer to the details below.* |
+| `state`        | string      | The state of the current exposure. *For a list of possible values, please refer to the details after this table.* |
 | `lastImageid`  | string      | The id of the most recent image acquired. red. This property will be updated when an image is acquired and the state transitions to `NewImage`.|
 | `totalImages`  | number      | The total number of images acquired so far in this session. This property will be updated when an image is acquired and the state transitions to `NewImage`.   |
 
@@ -318,16 +318,20 @@ This is an example of a typical response:
 }
 ```
 
-## Get All Images and Get Image
+## Get All Images
 
 ```
 Get /acquisition/{sensorId}/images
 ```
+This method returns detailed information, as described below, for every image acquired during the session.
+
+## Get Image 
+
 ```
 Get /acquisition/{sensorId}/images/{imageId}
 ```
 
-These methods will return detailed information, as described below, either for every image acquired during the session, or for a specific image, using the `imageURL`.
+This method returns detailed information, as described below, for a specific image, using the `imageURL`.
 
 * `id` - Id of image.
 * `width` - Width of image in pixels.
