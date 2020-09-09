@@ -107,6 +107,22 @@ Put /acquisition/{sessionId}
 
 This method updates an acquisition session and can be used to switch devices or to change the name of the client.
 
+### Authorization
+
+`BasicAuth`
+
+### Responses
+
+Success code: 200 Success
+
+Error code: 404 Session not found
+
+| Parameter      | Type        | Description                              |
+| --------       | --------    | ---------------------------------------- |
+| `sessionId`    | string      | Unique id of the acquisition session     |
+| `deviceId`     | string      | Unique id of the device                  |
+| `clientname`   | string      | Client-provided string that identifis the client that created the session  |
+
 This is an example of a typical response.
 
 ```
@@ -124,6 +140,20 @@ Delete /acquisition/{sessionId}
 ```
 
 At the end of image acquisition, and when all images are retrieved, make the device available again by deleting the `AcquisitionSession`. Deleting the session will delete all images associated with it.
+
+### Authorization
+
+`BasicAuth`
+
+### Responses
+
+Success code: 200 Successfully deleted session
+
+Error code: 404 Session not found
+
+| Parameter      | Type        | Description                              |
+| --------       | --------    | ---------------------------------------- |
+| `sessionId`    | string      | The session Id                           |
 
 ## Subscribe to Acquisition Status Events
 
