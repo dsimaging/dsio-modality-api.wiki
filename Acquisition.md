@@ -200,7 +200,7 @@ Error code: 404 Session not found
 | `enable`       | boolean     | Enable or disable the current acquisition    |
 | `rotation`     | number      | Amount in degrees that the sensor is rotated: 0, 90, 180, 270 *(see examples below)* |
 | `binning`      | string      | Combine pixels for a smaller file size image at lower resolution|
-| `applyLut`     | boolean     | Apply contrast-optimizing map  *(Please note that not all sensors support binning so that `true` may have no effect if unsupported.)*     |
+| `applyLut`     | boolean     | Apply contrast-optimizing map  *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
 
 Rotation information, in degrees, is provided to show how the sensor is oriented in the patient's mouth. Several examples are described in the list below.
 
@@ -243,7 +243,7 @@ Error code: 404 Session not found
 | `enable`       | boolean     | Enable or disable the current acquisition    |
 | `rotation`     | number      | Amount in degrees that the sensor is rotated: 0, 90, 180, 270 *(see examples below)* |
 | `binning`      | string      | Combine pixels for a smaller file size image at lower resolution|
-| `applyLut`     | boolean     | Apply contrast-optimizing map *(Please note that not all sensors support binning so that `true` may have no effect if unsupported.)*     |
+| `applyLut`     | boolean     | Apply contrast-optimizing map *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
 
 Rotation information, in degrees, is provided to show how the sensor is oriented in the patient's mouth. Several examples are described in the list below.
 
