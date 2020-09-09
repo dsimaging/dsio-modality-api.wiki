@@ -115,7 +115,7 @@ Success code: 200
 | `serialNumber`  | string   | Sensor serial number                     |
 | `brand`         | string   | Sensor branding information              |
 | `family`        | string   | Sensor product family                    |
-| `size`          | number   | Sensor size (0, 1, or 2                  |
+| `size`          | number   | Sensor size (0, 1, or 2)                 |
 | `width`         | number   | Sensor width  (in pixels)                |
 | `height`        | number   | Sensor height (in pixels)                |
 | `version`       | string   | Version of software running in the sensor|
