@@ -113,7 +113,7 @@ This method updates an acquisition session and can be used to switch devices or 
 
 ### Responses
 
-Success code: 200 Success
+Success code: 200 Session was successfully updated
 
 Error code: 404 Session not found
 
