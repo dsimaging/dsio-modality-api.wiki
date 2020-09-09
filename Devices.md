@@ -28,14 +28,12 @@ The following list describes the properties regarding device status.
 
 Success code: 200
 
-
 | Parameter      | Type                  | Description                              |
 | --------       | --------              | ---------------------------------------- |
 | `deviceId`     | string                | Unique id of the device                  |
 | `name`         | string                | Descriptive name of the device           |
 | `iconUrl`      | string                | Url for an icon representing the device  |
 | `status`       | string (DeviceStatus) | Describes the status of the device       |
-
 
 This is an example of a response:
 
@@ -63,7 +61,6 @@ This method returns information about the connected device.
 ### Responses
 
 Success code: 200
-
 
 | Parameter       | Type                  | Description                              |
 | --------        | --------              | ---------------------------------------- |
@@ -103,16 +100,25 @@ This is an example of a response:
 
 This method returns extended information about the connected sensor.
 
-The following list describes the properties regarding sensor information.
 
-* `modelName` - Manufacturer's model name of the sensor
-* `serialNumber` - Sensor serial number
-* `brand` - Sensor branding information
-* `family` - Sensor product family
-* `size` - Sensor size (0, 1, or 2)
-* `width` - Sensor width  (in pixels)
-* `height` - Sensor height (in pixels)
-* `version` - Sensor operational software version
+### Authorization
+
+`BasicAuth`
+
+### Responses
+
+Success code: 200
+
+| Parameter       | Type     | Description                              |
+| --------        | -------- | ---------------------------------------- |
+| `modelName`     | string   | Manufacturer's model name of the sensor  |
+| `serialNumber`  | string   | Sensor serial number                     |
+| `brand`         | string   | Sensor branding information              |
+| `family`        | string   | Sensor product family                    |
+| `size`          | number   | Sensor size (0, 1, or 2                  |
+| `width`         | number   | Sensor width  (in pixels)                |
+| `height`        | number   | Sensor height (in pixels)                |
+| `version`       | string   | Version of software running in the sensor|
 
 This is an example of a response:
 
