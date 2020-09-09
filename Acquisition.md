@@ -89,7 +89,6 @@ Error code: 404 Session not found
 | `deviceId`     | string      | Unique id of the device                  |
 | `clientname`   | string      | Client-provided string that identifis the client that created the session  |
 
-
 This is an example of a typical response.
 
 ```
