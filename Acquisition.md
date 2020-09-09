@@ -202,9 +202,7 @@ Error code: 404 Session not found
 | `binning`      | string      | Combine pixels for a small file size image at lower resolution|
 | `applyLut`     | boolean     | Apply contrast-optimizing map                 |
 
-Rotation information, in degrees, is provided to show how the sensor is oriented in the patient's mouth. 
-
-Several examples are described in the list below.
+Rotation information, in degrees, is provided to show how the sensor is oriented in the patient's mouth. Several examples are described in the list below.
 
 * `0` - Anterior PA of the patient's maxilla
 * `90` - Bitewing on the patient's left side
