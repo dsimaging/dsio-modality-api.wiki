@@ -163,6 +163,20 @@ Get /acquisition/{sessionId}/status/subscribe
 
 This method offers an alternative to polling the device for exposure status by using Server Sent Events (EventSource). The API service will send status updates whenever the Acquisition state changes. By subscribing to exposure status, a client may react quickly to state transitions, making the application feel more responsive.
 
+### Authorization
+
+`BasicAuth`
+
+### Responses
+
+Success code: 200 Subscription started
+
+Error code: 404 Session not found
+
+| Parameter      | Type                       | Description                       |
+| --------       | --------                   | --------------------------------- |
+| `data`         | object (AcquisitionStatus) | The state of the current exposure |
+
 ## Get Acquisition Information
 
 ```
