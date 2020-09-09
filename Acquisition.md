@@ -4,7 +4,7 @@ This category is concerned with managing patient exposures.
 ## Create Acquisition Session
 
 ```
-Post /acquisition
+POST /acquisition
 ```
 
 This method creates an acquisition session using the supplied device. To start acquiring images with a device, create an `AcquisitionSession`, which will yield a valid session ID. 
@@ -68,7 +68,7 @@ Making a  `Get` call for `devices` produces the following sample response, indic
 ## Get Acquisition Session
 
 ```
-Get /acquisition/{sessionId}
+GET /acquisition/{sessionId}
 ```
 
 This method retrieves information about the acquisition session.
@@ -102,7 +102,7 @@ This is an example of a typical response.
 ## Update Acquisition Session
 
 ```
-Put /acquisition/{sessionId}
+PUT /acquisition/{sessionId}
 ```
 
 This method updates an acquisition session and can be used to switch devices or to change the name of the client.
@@ -136,7 +136,7 @@ This is an example of a typical response.
 ## Delete Acquisition Session
 
 ```
-Delete /acquisition/{sessionId}
+DELETE /acquisition/{sessionId}
 ```
 
 At the end of image acquisition, and when all images are retrieved, make the device available again by deleting the `AcquisitionSession`. Deleting the session will delete all images associated with it.
@@ -159,7 +159,7 @@ Error code: 404 Session not found
 ## Subscribe to Acquisition Status Events
 
 ```
-Get /acquisition/{sessionId}/status/subscribe
+GET /acquisition/{sessionId}/status/subscribe
 ```
 
 This method offers an alternative to polling the device for exposure status by using Server Sent Events (EventSource). The API service will send status updates whenever the Acquisition state changes. By subscribing to exposure status, a client may react quickly to state transitions, making the application feel more responsive.
@@ -182,7 +182,7 @@ Error code: 404 Session not found
 ## Get Acquisition Information
 
 ```
-Get /acquisition/{sessionId}/info
+GET /acquisition/{sessionId}/info
 ```
 
 This method returns `acquisitionInfo` for the next exposure.
@@ -225,7 +225,7 @@ This is an example of a typical response.
 ## Update Acquisition Information
 
 ```
-Put /acquisition/{sessionId}/info
+PUT /acquisition/{sessionId}/info
 ```
 
 This method enables image acquisition. `AcquisitionStatus` will report the state `NoAcquisitionInfo` if `AcquisitionInfo` has not been supplied.
@@ -268,7 +268,7 @@ This is an example of a typical response:
 ## Get Acquisition Status
 
 ```
-Get /acquisition/{sessionId}/status
+GET /acquisition/{sessionId}/status
 ```
 
 This method returns the current status of an exposure. Wait for `AcquisitionStatus` to report whether the sensor is waiting for an exposure (`Ready`) or if an exposure has taken place. 
@@ -321,14 +321,14 @@ This is an example of a typical response:
 ## Get All Images
 
 ```
-Get /acquisition/{sensorId}/images
+GET /acquisition/{sensorId}/images
 ```
 This method returns detailed information, as described below, for every image acquired during the session.
 
 ## Get Image 
 
 ```
-Get /acquisition/{sensorId}/images/{imageId}
+GET /acquisition/{sensorId}/images/{imageId}
 ```
 
 This method returns detailed information, as described below, for a specific image, using the `imageURL`.
