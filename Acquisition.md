@@ -185,6 +185,32 @@ Get /acquisition/{sessionId}/info
 
 This method returns `acquisitionInfo` for the next exposure.
 
+### Authorization
+
+`BasicAuth`
+
+### Responses
+
+Success code: 200 Success
+
+Error code: 404 Session not found
+
+| Parameter      | Type        | Description                                  |
+| --------       | --------    | -------------------------------------------- |
+| `enable`       | boolean     | Enable or disable the current acquisition    |
+| `rotation`     | number      | Amount in degrees that the sensor is rotated: 0, 90, 180, 270 (see examples below) |
+| `binning`      | string      | Combine pixels for a small file size image at lower resolution|
+| `applyLut`     | boolean     | Apply contrast-optimizing map                 |
+
+Rotation information, in degrees, is provided to show how the sensor is oriented in the patient's mouth. 
+
+Several examples are described in the list below.
+
+* `0` - Anterior PA of the patient's maxilla
+* `90` - Bitewing on the patient's left side
+* `180` - Anterior PA of the patient's mandible *(sensor is upside down)*
+* `270` - Bitewing on the patient's right side
+
 This is an example of a typical response.
 
 ```
@@ -204,7 +230,7 @@ Put /acquisition/{sessionId}/info
 
 This method enables image acquisition. `AcquisitionStatus` will report the state `NoAcquisitionInfo` if `AcquisitionInfo` has not been supplied.
 
-Rotation information, in degrees, must be provided to show how the sensor is oriented in the patient's mouth. 
+Rotation information, in degrees, is provided to show how the sensor is oriented in the patient's mouth. 
 
 Several examples are described in the list below.
 
