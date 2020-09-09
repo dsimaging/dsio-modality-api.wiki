@@ -199,7 +199,7 @@ Error code: 404 Session not found
 | --------       | --------    | -------------------------------------------- |
 | `enable`       | boolean     | Enable or disable the current acquisition    |
 | `rotation`     | number      | Amount in degrees that the sensor is rotated: 0, 90, 180, 270 *(see examples below)* |
-| `binning`      | string      | Combine pixels for a smaller file size image at lower resolution|
+| `binning`      | string      | Combine pixels for a smaller file size image at lower resolution. A `Binned2x2` value causes the sensor to combine 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an Unbinned image, but with lower resolution. |
 | `applyLut`     | boolean     | Apply contrast-optimizing map  *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
 
 Rotation information, in degrees, is provided to show how the sensor is oriented in the patient's mouth. Several examples are described in the list below.
@@ -242,7 +242,7 @@ Error code: 404 Session not found
 | --------       | --------    | -------------------------------------------- |
 | `enable`       | boolean     | Enable or disable the current acquisition    |
 | `rotation`     | number      | Amount in degrees that the sensor is rotated: 0, 90, 180, 270 *(see examples below)* |
-| `binning`      | string      | Combine pixels for a smaller file size image at lower resolution|
+| `binning`      | string      | Combine pixels for a smaller file size image at lower resolution. A `Binned2x2` value causes the sensor to combine 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an Unbinned image, but with lower resolution.|
 | `applyLut`     | boolean     | Apply contrast-optimizing map *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
 
 Rotation information, in degrees, is provided to show how the sensor is oriented in the patient's mouth. Several examples are described in the list below.
