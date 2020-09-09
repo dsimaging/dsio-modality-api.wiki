@@ -77,6 +77,12 @@ This method retrieves information about the acquisition session.
 
 `BasicAuth`
 
+### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description               |
+| --------       | --------    | -------------    | --------------------------|
+| `sessionId`    | string      |  Yes             | The session id            |
+
 ### Responses
 
 Success code: 200 Success
@@ -110,6 +116,12 @@ This method updates an acquisition session and can be used to switch devices or 
 ### Authorization
 
 `BasicAuth`
+
+### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description               |
+| --------       | --------    | -------------    | --------------------------|
+| `sessionId`    | string      |  Yes             | The session id            |
 
 ### Responses
 
@@ -145,6 +157,12 @@ At the end of image acquisition, and when all images are retrieved, make the dev
 
 `BasicAuth`
 
+### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description               |
+| --------       | --------    | -------------    | --------------------------|
+| `sessionId`    | string      |  Yes             | The session id            |
+
 ### Responses
 
 Success code: 200 Successfully deleted session
@@ -168,6 +186,12 @@ This method offers an alternative to polling the device for exposure status by u
 
 `BasicAuth`
 
+### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description               |
+| --------       | --------    | -------------    | --------------------------|
+| `sessionId`    | string      |  Yes             | The session id            |
+
 ### Responses
 
 Success code: 200 Subscription started
@@ -190,6 +214,12 @@ This method returns `acquisitionInfo` for the next exposure.
 ### Authorization
 
 `BasicAuth`
+
+### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description               |
+| --------       | --------    | -------------    | --------------------------|
+| `sessionId`    | string      |  Yes             | The session id            |
 
 ### Responses
 
@@ -234,6 +264,12 @@ This method enables image acquisition. `AcquisitionStatus` will report the state
 
 `BasicAuth`
 
+### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description               |
+| --------       | --------    | -------------    | --------------------------|
+| `sessionId`    | string      |  Yes             | The session id            |
+
 ### Responses
 
 Success code: 200 Success
@@ -276,6 +312,12 @@ This method returns the current status of an exposure. Wait for `AcquisitionStat
 ### Authorization
 
 `BasicAuth`
+
+### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description               |
+| --------       | --------    | -------------    | --------------------------|
+| `sessionId`    | string      |  Yes             | The session id            |
 
 ### Responses
 
@@ -329,6 +371,12 @@ This method returns detailed information, as described below, for every image ac
 
 `BasicAuth`
 
+### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description               |
+| --------       | --------    | -------------    | --------------------------|
+| `sessionId`    | string      |  Yes             | The session id            |
+
 ### Responses
 
 Success code: 200 Success
@@ -347,6 +395,13 @@ This method returns detailed information, as described below, for a specific ima
 ### Authorization
 
 `BasicAuth`
+
+### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description               |
+| --------       | --------    | -------------    | --------------------------|
+| `sessionId`    | string      |  Yes             | The session id            |
+| `imageId`      | string      |  Yes             | The image id              |
 
 ### Responses
 
