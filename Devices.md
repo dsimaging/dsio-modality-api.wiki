@@ -69,7 +69,7 @@ Success code: 200
 | `iconUrl`       | string                | Url for an icon representing the device  |
 | `status`        | string (DeviceStatus) | Describes the status of the device       |
 | `interfaceType` | string                | Interface that connects the device to the system |
-| `modelName`     | string                | Manufacturer's modl name                 |
+| `modelName`     | string                | Manufacturer's model name of the device  |
 | `serialNumber`  | string                | Serial number of the device              |
 | `version`       | string                | Version of software running in the device|
 | `battery`       | string                | Current battery status (if applicable)   |
