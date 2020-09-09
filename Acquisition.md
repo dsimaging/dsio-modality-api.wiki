@@ -73,6 +73,23 @@ Get /acquisition/{sessionId}
 
 This method retrieves information about the acquisition session.
 
+### Authorization
+
+`BasicAuth`
+
+### Responses
+
+Success code: 200 Success
+
+Error code: 404 Session not found
+
+| Parameter      | Type        | Description                              |
+| --------       | --------    | ---------------------------------------- |
+| `sessionId`    | string      | Unique id of the acquisition session     |
+| `deviceId`     | string      | Unique id of the device                  |
+| `clientname`   | string      | Client-provided string that identifis the client that created the session  |
+
+
 This is an example of a typical response.
 
 ```
