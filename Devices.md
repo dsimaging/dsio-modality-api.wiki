@@ -9,6 +9,8 @@ The following methods, listed  and described below, provide extended information
 
 `GET /devices`
 
+### Description
+
 This method returns a summary list of the devices that this service currently provides, including their availability.
 
 The following list describes the properties regarding device status.
@@ -17,6 +19,23 @@ The following list describes the properties regarding device status.
 * `InUse` - Device is currently being used for an acquisition
 * `Unavailable` - Device is not available at this time
 * `Error` - Device encountered an unspecified error
+
+### Authorization
+
+`BasicAuth`
+
+### Responses
+
+Success code: 200
+
+
+| Parameter    | Type                  | Description                              |
+| --------     | --------              | ---------------------------------------- |
+| deviceId     | string                | Unique id of the device                  |
+| name         | string                | Descriptive name of the device           |
+| iconUrl      | string                | Url for an icon representing the device  |
+| status       | string (DeviceStatus) | Unique id of the device                  |
+
 
 This is an example of a response:
 
