@@ -29,7 +29,7 @@ Error codes:
 | Parameter      | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
 | `deviceId`     | string      | Unique id of the device                  |
-| `clientname`   | string      | Client-provided string that identifis the client that created the session  |
+| `clientname`   | string      | Client-provided string that identifies the client that created the session  |
 
 This is an example of a typical request:
 
@@ -87,7 +87,7 @@ Error code: 404 Session not found
 | --------       | --------    | ---------------------------------------- |
 | `sessionId`    | string      | Unique id of the acquisition session     |
 | `deviceId`     | string      | Unique id of the device                  |
-| `clientname`   | string      | Client-provided string that identifis the client that created the session  |
+| `clientname`   | string      | Client-provided string that identifies the client that created the session  |
 
 This is an example of a typical response.
 
@@ -121,7 +121,7 @@ Error code: 404 Session not found
 | --------       | --------    | ---------------------------------------- |
 | `sessionId`    | string      | Unique id of the acquisition session     |
 | `deviceId`     | string      | Unique id of the device                  |
-| `clientname`   | string      | Client-provided string that identifis the client that created the session  |
+| `clientname`   | string      | Client-provided string that identifies the client that created the session  |
 
 This is an example of a typical response.
 
