@@ -16,15 +16,15 @@ This method creates an acquisition session using the supplied device. To start a
 ### Responses
 
 Success code: 
-    201 Session was successfully created
+*     201 Session was successfully created
 
 Error codes:
-    400 Invalid request
-    404 Device not found
-    409 Conflict - use configuration app to resolve issue
-    423 Device is in use
-    500 Internal error
-    507 Not enough storage available
+*     400 Invalid request
+*     404 Device not found
+*     409 Conflict - use configuration app to resolve issue
+*     423 Device is in use
+*     500 Internal error
+*     507 Not enough storage available
 
 | Parameter      | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
@@ -52,7 +52,7 @@ This is an example of a typical response:
 
 *Please keep in mind that most acquisition calls start with a path that includes the session ID, as shown in the form: `acquisition/{deviceId}/{sessionId}`.*
 
-Making a  `Get` call for `devices` produces the following sample response, indicating that a detected sensor is `Available` for acquisition:
+Making a  `Get` call for `devices` produces the following sample response, indicating that a connected sensor is `Available` for acquisition:
 
 ```
 [
