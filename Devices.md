@@ -33,7 +33,7 @@ Success code: 200
 | `deviceId`     | string                | Unique id of the device                  |
 | `name`         | string                | Descriptive name of the device           |
 | `iconUrl`      | string                | Url for an icon representing the device  |
-| `status`       | string (DeviceStatus) | Describes the status of the device       |
+| `status`       | string (DeviceStatus) | Describes the status of the device       |*
 
 This is an example of a response:
 
