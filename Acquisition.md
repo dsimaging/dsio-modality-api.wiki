@@ -383,7 +383,76 @@ Success code: 200 Success
 
 Error code: 404 Session not found
 
+| Parameter        | Type                     | Description                          |
+| --------         | --------                 | ------------------------------------ |
+| `id`             | string                   | Id of image                          |
+| `width`          | number <integer>         | Width of image in pixels             |
+| `height`         | number <integer>         | Height of image in pixels|
+| `bitsPerPixel`   | number <integer>         | Number of bits used to represent each pixel         |
+| `bytesPerPixel`  | number <integer>         | Number of bytes required to store a pixel               |
+| `pixelSizeX`     | number <float>           | Horizontal length of a pixel in mm    |
+| `pixelSizeY`     | number <float>           | Vertical length of a pixel in mm      |
+| `previewUrl`     | string                   | Url of a preview (thumbnail) image. *(This image may be compressed and resized to a smaller dimension.)*            |
+| `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.         |
+| `pixelDataUrl`   | string                   | Url to retrieve an unformatted byte stream of pixel data |
+| `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data    |
+| `sensorInfo`     | object (SensorInfo)      | Detailed information about the connected sensor        |
+| `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.                |
+| `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of AcquisitionInfo)*.           |
+| `exposureInfo`   | string                   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.  |
 
+This is an example of a typical response:
+
+```
+[
+  {
+    "id": "160c98f9-d188-4118-94c4-697161fd5caf",
+    "width": 2400,
+    "height": 1708,
+    "bitsPerPixel": 12,
+    "bytesPerPixel": 2,
+    "pixelSizeX": 0.015,
+    "pixelSizeY": 0.015,
+    "previewUrl": "http://example.com/api/acquisition/be362e71-9c18-4f3c-a9ab-d536d7a8b4fd/images/160c98f9-d188-4118-94c4-697161fd5caf/preview.jpg",
+    "imageUrl": "http://example.com/api/acquisition/be362e71-9c18-4f3c-a9ab-d536d7a8b4fd/images/160c98f9-d188-4118-94c4-697161fd5caf/image.png",
+    "pixelDataUrl": "http://example.com/api/acquisition/be362e71-9c18-4f3c-a9ab-d536d7a8b4fd/images/160c98f9-d188-4118-94c4-697161fd5caf/pixels",
+    "pixelHash": {
+      "alg": "MD5",
+      "hash": "536c36b632ea8256a50ec6396d4e7ea3"
+    },
+    "sensorInfo": {
+      "modelName": "Schick 33",
+      "serialNumber": 213402981,
+      "brand": "Schick",
+      "family": "Synergy",
+      "size": 2,
+      "width": 2400,
+      "height": 1708,
+      "version": 0.15
+    },
+    "acquisitionInfo": {
+      "enable": true,
+      "rotation": 90,
+      "binning": "Unbinned",
+      "applyLut": true
+    },
+    "lutInfo": {
+      "gamma": 2.3,
+      "slope": 65535,
+      "offset": 0,
+      "totalGrays": 4096,
+      "minimumGray": 3612,
+      "maximumGray": 418
+    },
+    "exposureInfo": {
+      "low": -0.5,
+      "high": 0.5,
+      "optimum": 0,
+      "value": -0.24723
+    }
+  }
+]
+```
 
 ## Get Image 
 
