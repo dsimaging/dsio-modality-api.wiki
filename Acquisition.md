@@ -386,12 +386,12 @@ Error code: 404 Session not found
 | Parameter        | Type                     | Description                          |
 | --------         | --------                 | ------------------------------------ |
 | `id`             | string                   | Id of image                          |
-| `width`          | number <integer>         | Width of image in pixels             |
-| `height`         | number <integer>         | Height of image in pixels|
-| `bitsPerPixel`   | number <integer>         | Number of bits used to represent each pixel         |
-| `bytesPerPixel`  | number <integer>         | Number of bytes required to store a pixel               |
-| `pixelSizeX`     | number <float>           | Horizontal length of a pixel in mm    |
-| `pixelSizeY`     | number <float>           | Vertical length of a pixel in mm      |
+| `width`          | number (integer)         | Width of image in pixels             |
+| `height`         | number (integer)         | Height of image in pixels|
+| `bitsPerPixel`   | number (integer)         | Number of bits used to represent each pixel         |
+| `bytesPerPixel`  | number (integer)         | Number of bytes required to store a pixel               |
+| `pixelSizeX`     | number (float)           | Horizontal length of a pixel in mm    |
+| `pixelSizeY`     | number (float)           | Vertical length of a pixel in mm      |
 | `previewUrl`     | string                   | Url of a preview (thumbnail) image. *(This image may be compressed and resized to a smaller dimension.)*            |
 | `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.         |
 | `pixelDataUrl`   | string                   | Url to retrieve an unformatted byte stream of pixel data |
@@ -482,12 +482,12 @@ Error code: 404 Session not found
 | Parameter        | Type                     | Description                          |
 | --------         | --------                 | ------------------------------------ |
 | `id`             | string                   | Id of image                          |
-| `width`          | number <integer>         | Width of image in pixels             |
-| `height`         | number <integer>         | Height of image in pixels|
-| `bitsPerPixel`   | number <integer>         | Number of bits used to represent each pixel         |
-| `bytesPerPixel`  | number <integer>         | Number of bytes required to store a pixel               |
-| `pixelSizeX`     | number <float>           | Horizontal length of a pixel in mm    |
-| `pixelSizeY`     | number <float>           | Vertical length of a pixel in mm      |
+| `width`          | number (integer)         | Width of image in pixels             |
+| `height`         | number (integer)         | Height of image in pixels|
+| `bitsPerPixel`   | number (integer)         | Number of bits used to represent each pixel         |
+| `bytesPerPixel`  | number (integer)         | Number of bytes required to store a pixel               |
+| `pixelSizeX`     | number (float)           | Horizontal length of a pixel in mm    |
+| `pixelSizeY`     | number (float)           | Vertical length of a pixel in mm      |
 | `previewUrl`     | string                   | Url of a preview (thumbnail) image. *(This image may be compressed and resized to a smaller dimension.)*            |
 | `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.         |
 | `pixelDataUrl`   | string                   | Url to retrieve an unformatted byte stream of pixel data |
