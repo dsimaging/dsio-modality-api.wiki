@@ -21,6 +21,8 @@ This method returns a summary list of the devices that this service currently pr
 
 Success code: 200
 
+### Data Model
+ 
 | Parameter      | Type                  | Description                              |
 | --------       | --------              | ---------------------------------------- |
 | `deviceId`     | string                | Unique id of the device                  |
@@ -67,6 +69,8 @@ This method returns information about the connected device.
 ### Responses
 
 Success code: 200
+
+### Data Model
 
 | Parameter       | Type                  | Description                              |
 | --------        | --------              | ---------------------------------------- |
@@ -119,6 +123,8 @@ This method returns extended information about the connected sensor.
 ### Responses
 
 Success code: 200
+
+### Data Model
 
 | Parameter       | Type     | Description                              |
 | --------        | -------- | ---------------------------------------- |
