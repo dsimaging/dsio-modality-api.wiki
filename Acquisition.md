@@ -26,6 +26,8 @@ Error codes:
 * 500 Internal error
 * 507 Not enough storage available
 
+### Data Model
+
 | Parameter      | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
 | `deviceId`     | string      | Unique id of the device                  |
