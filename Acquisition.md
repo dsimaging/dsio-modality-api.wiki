@@ -332,7 +332,7 @@ Error code: 404 Session not found
 | `lastImageid`  | string      | The id of the most recent image acquired. red. This property will be updated when an image is acquired and the state transitions to `NewImage`.|
 | `totalImages`  | number      | The total number of images acquired so far in this session. This property will be updated when an image is acquired and the state transitions to `NewImage`.   |
 
-When the sensor is exposed, the acquisition `state` is indicated by the following:
+When the sensor is exposed, the acquisition `state` can be indicated by the following:
 
 * `Initializing` - The device is initializing the sensor and preparing for an exposure.
 * `Ready` - The device is ready for an exposure. 
