@@ -7,7 +7,7 @@ This category is concerned with managing patient exposures.
 POST /acquisition
 ```
 
-This method creates an acquisition session using the supplied device. To start acquiring images with a device, create an `AcquisitionSession`, which will yield a valid session ID. 
+This method creates an acquisition session using the supplied device. To start acquiring images with a device, create an `AcquisitionSession`, which will yield a valid session ID. When a session is created for a device, that device is marked as in use (Device Status changes to `InUse`). The session and the images associated with it persists until the session is deleted.
 
 ### Authorization
 
