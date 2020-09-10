@@ -87,7 +87,7 @@ Success code: 200
 | >`percentRemaining`| number (float)        | Number in the range 0-100 indicating the percentage of battery power remaining |
 | >`level`           | string                | Coarse description of the battery power level. May be used to update a color scheme in the user interface)   |
 | >>`Low`            | enum                  | Battery is low and should be recharged   |
-| >>`Good`           | enum                  | Battery level is sufficient level        |
+| >>`Good`           | enum                  | Battery level is sufficient        |
 | >>`Full`           | enum                  | Battery was recently recharged           |
 
 This is an example of a response:
