@@ -414,7 +414,7 @@ Error code: 404 Session not found
 | `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.         |
 | `pixelDataUrl`   | string                   | Url to retrieve an unformatted byte stream of pixel data |
 | `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data    |
-| `sensorInfo`     | object (SensorInfo)      | Detailed information about the connected sensor        |
+| `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor        |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.                |
 | `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of AcquisitionInfo)*.           |
 | `exposureInfo`   | string                   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.  |
@@ -512,7 +512,7 @@ Error code: 404 Session not found
 | `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.         |
 | `pixelDataUrl`   | string                   | Url to retrieve an unformatted byte stream of pixel data |
 | `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data    |
-| `sensorInfo`     | object (SensorInfo)      | Detailed information about the connected sensor      |
+| `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor      |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.                |
 | `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of AcquisitionInfo)*.      |
 | `exposureInfo`   | string                   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.  |
