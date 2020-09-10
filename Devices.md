@@ -72,17 +72,23 @@ Success code: 200
 
 ### Data Model
 
-| Parameter       | Type                  | Description                              |
-| --------        | --------              | ---------------------------------------- |
-| `deviceId`      | string                | Unique id of the device                  |
-| `name`          | string                | Descriptive name of the device           |
-| `iconUrl`       | string                | Url for an icon representing the device  |
-| `status`        | string (DeviceStatus) | Describes the status of the device       |
-| `interfaceType` | string                | Interface that connects the device to the system |
-| `modelName`     | string                | Manufacturer's model name of the device  |
-| `serialNumber`  | string                | Serial number of the device              |
-| `version`       | string                | Version of software running in the device|
-| `battery`       | string                | Current battery status (if applicable)   |
+| Parameter          | Type                  | Description                              |
+| --------           | --------              | ---------------------------------------- |
+| `deviceId`         | string                | Unique id of the device                  |
+| `name`             | string                | Descriptive name of the device           |
+| `iconUrl`          | string                | Url for an icon representing the device  |
+| `status`           | string (DeviceStatus) | Describes the status of the device       |
+| `interfaceType`    | string                | Interface that connects the device to the system |
+| `modelName`        | string                | Manufacturer's model name of the device  |
+| `serialNumber`     | string                | Serial number of the device              |
+| `version`          | string                | Version of software running in the device|
+| `battery`          | object (BatteryInfo)  | Current battery status (if applicable)   |
+| >`hasbattery`      | boolean               | Flag indicating if the device is battery-powered)   |
+| >`percentRemaining`| number (float)        | Number in the range 0-100 indicating the percentage of battery power remaining |
+| >`level`           | string                | Coarse description of the battery power level. May be used to update a color scheme in the user interface)   |
+| >>`Low`            | Enum                  | Battery is low and should be recharged   |
+| >>`Good`           | Enum                  | Battery level is sufficient level        |
+| >>`Full`            | Enum                 | Battery was recently recharged           |
 
 This is an example of a response:
 
