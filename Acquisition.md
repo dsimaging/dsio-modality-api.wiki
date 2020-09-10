@@ -328,11 +328,11 @@ Error code: 404 Session not found
 | Parameter      | Type        | Description                                       |
 | --------       | --------    | ------------------------------------------------- |
 | `ready`        | boolean     | Indicates exposure readiness of the sensor. Use this property to update the user with information regarding exposure readiness. |
-| `state`        | string      | The state of the current exposure. *For a list of possible values, please refer to the details after this table.* |
+| `state`        | string      | The state of the current exposure. *(For a list of possible values, please refer to the details after this table.)* |
 | `lastImageid`  | string      | The id of the most recent image acquired. red. This property will be updated when an image is acquired and the state transitions to `NewImage`.|
 | `totalImages`  | number      | The total number of images acquired so far in this session. This property will be updated when an image is acquired and the state transitions to `NewImage`.   |
 
-When the sensor is exposed, acquisition status will cycle through the following states:
+When the sensor is exposed, the `state` of acquisition is indicated by the following states:
 
 * `Initializing` - The device is initializing the sensor and preparing for an exposure.
 * `Ready` - The device is ready for an exposure. 
