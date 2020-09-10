@@ -479,7 +479,8 @@ Success code: 200 Success
 
 Error code: 404 Session not found
 
-                            *Get Image API Data Model*
+**                            Get Image API Data Model
+**                            
 | Parameter        | Type                     | Description                          |
 | --------         | --------                 | ------------------------------------ |
 | `id`             | string                   | Id of image                          |
