@@ -384,6 +384,7 @@ Success code: 200 Success
 Error code: 404 Session not found
 
 
+
 ## Get Image 
 
 ```
@@ -409,22 +410,23 @@ Success code: 200 Success
 
 Error code: 404 Session not found
 
-
-* `id` - Id of image.
-* `width` - Width of image in pixels.
-* `Height` - Height of image in pixels.
-* `bitsPerPixel` - Number of bits used to represent each pixel.
-* `bytesPerPixel` - Number of bytes required to store a pixel.
-* `pixelSizeX` - Horizontal length of a pixel in mm.
-* `pixelSizeY` - Vertical length of a pixel in mm.
-* `previewUrl`- Url of a preview (thumbnail) image. This image may be compressed and resized to a smaller dimension.
-* `imageUrl`- Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.
-* `pixelDataUrl` - Url to retrieve an unformatted byte stream of pixel data. 
-* `pixelHash` - A hash used to verify the integrity of pixel data.
-* `sensorInfo`- Detailed information about the connected sensor.
-* `acquisitionInfo` - Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.
-* `lutInfo` - Describes the lookup table (LUT) mapping applied to an image (see the `applyLut` property of AcquisitionInfo).
-* `exposureInfo` - Describes the quality of the exposure. If the value is higher than the optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.
+| Parameter        | Type                     | Description                          |
+| --------         | --------                 | ------------------------------------ |
+| `id`             | string                   | Id of image                          |
+| `width`          | number <integer>         | Width of image in pixels             |
+| `height`         | number <integer>         | Height of image in pixels|
+| `bitsPerPixel`   | number <integer>         | Number of bits used to represent each pixel         |
+| `bytesPerPixel`  | number <integer>         | Number of bytes required to store a pixel               |
+| `pixelSizeX`     | number <float>           | Horizontal length of a pixel in mm    |
+| `pixelSizeY`     | number <float>           | Vertical length of a pixel in mm      |
+| `previewUrl`     | string                   | Url of a preview (thumbnail) image. *(This image may be compressed and resized to a smaller dimension.)*            |
+| `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.         |
+| `pixelDataUrl`   | string                   | Url to retrieve an unformatted byte stream of pixel data |
+| `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data    |
+| `sensorInfo`     | object (SensorInfo)      | Detailed information about the connected sensor        |
+| `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.                |
+| `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of AcquisitionInfo)*.           |
+| `exposureInfo`   | string                   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.  |
 
 This is an example of a typical response:
 
