@@ -28,7 +28,7 @@ Error codes:
 
 ### Data Model
 
-| Parameter      | Type        | Description                              |
+| Property       | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
 | `deviceId`     | string      | Unique id of the device                  |
 | `clientname`   | string      | Client-provided string that identifies the client that created the session  |
@@ -93,7 +93,7 @@ Error code: 404 Session not found
 
 ### Data Model  
 
-| Parameter      | Type        | Description                              |
+| Property       | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
 | `sessionId`    | string      | Unique id of the acquisition session     |
 | `deviceId`     | string      | Unique id of the device                  |
@@ -135,7 +135,7 @@ Error code: 404 Session not found
 
 ### Data Model  
 
-| Parameter      | Type        | Description                              |
+| Property       | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
 | `sessionId`    | string      | Unique id of the acquisition session     |
 | `deviceId`     | string      | Unique id of the device                  |
@@ -177,7 +177,7 @@ Error code: 404 Session not found
 
 ### Data Model  
 
-| Parameter      | Type        | Description                              |
+| Property       | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
 | `sessionId`    | string      | The session Id                           |
 
@@ -208,9 +208,13 @@ Error code: 404 Session not found
 
 ### Data Model  
 
-| Parameter      | Type                       | Description                       |
+| Property       | Type                       | Description                       |
 | --------       | --------                   | --------------------------------- |
-| `data`         | object (AcquisitionStatus) | The state of the current exposure |
+| `data`         | object (AcquisitionStatus) | Describes the state of the current exposure |
+| >`ready`       | boolean | Indicates the exposure readiness of the sensor. Use this property to update the user with information regarding exposure readiness. |
+| >`state`       | string  | The state of the current exposure.  |
+| >`lastImageId` | string  | The id of the most recent image acquired. This property will be updated when an image is acquired and the state transitions to `NewImage`.|
+| >`totalImages` | number  | The total number of images acquired so far in this session. This property will be updated when an image is acquired and the state transitions to `NewImage`. |
 
 
 ## Get Acquisition Information
@@ -239,7 +243,7 @@ Error code: 404 Session not found
 
 ### Data Model  
 
-| Parameter      | Type        | Description                                  |
+| Property       | Type        | Description                                  |
 | --------       | --------    | -------------------------------------------- |
 | `enable`       | boolean     | Enables or disables the current acquisition    |
 | `rotation`     | number      | Amount in degrees that the sensor is rotated: 0, 90, 180, 270 *(see examples below)* |
@@ -290,7 +294,7 @@ Error code: 404 Session not found
 
 ### Data Model  
 
-| Parameter      | Type        | Description                                  |
+| Property       | Type        | Description                                  |
 | --------       | --------    | -------------------------------------------- |
 | `enable`       | boolean     | Enables or disables the current acquisition    |
 | `rotation`     | number      | Amount in degrees that the sensor is rotated: 0, 90, 180, 270 *(see examples below)* |
@@ -341,7 +345,7 @@ Error code: 404 Session not found
 
 ### Data Model  
 
-| Parameter      | Type        | Description                                       |
+| Property       | Type        | Description                                       |
 | --------       | --------    | ------------------------------------------------- |
 | `ready`        | boolean     | Indicates exposure readiness of the sensor. Use this property to update the user with information regarding exposure readiness. |
 | `state`        | string      | The state of the current exposure. *(For a list of possible values, please refer to the details after this table.)* |
@@ -401,7 +405,7 @@ Error code: 404 Session not found
 
 ### Data Model  
 
-| Parameter        | Type                     | Description                          |
+| Property         | Type                     | Description                          |
 | --------         | --------                 | ------------------------------------ |
 | `id`             | string                   | Id of image                          |
 | `width`          | number (integer)         | Width of image in pixels             |
@@ -499,7 +503,7 @@ Error code: 404 Session not found
 
 ### Data Model     
 
-| Parameter        | Type                     | Description                          |
+| Property         | Type                     | Description                          |
 | --------         | --------                 | ------------------------------------ |
 | `id`             | string                   | Id of image                          |
 | `width`          | number (integer)         | Width of image in pixels             |
