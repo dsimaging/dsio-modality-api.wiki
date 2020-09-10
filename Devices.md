@@ -86,9 +86,9 @@ Success code: 200
 | >`hasbattery`      | boolean               | Flag indicating if the device is battery-powered   |
 | >`percentRemaining`| number (float)        | Number in the range 0-100 indicating the percentage of battery power remaining |
 | >`level`           | string                | Coarse description of the battery power level. May be used to update a color scheme in the user interface.   |
-| >>`Low`            | enum                  | Battery is low and should be recharged   |
+| >>`Low`            | enum                  | Battery level is low and should be recharged |
 | >>`Good`           | enum                  | Battery level is sufficient              |
-| >>`Full`           | enum                  | Battery was recently recharged           |
+| >>`Full`           | enum                  | Battery level was recharged recently     |
 
 This is an example of a response:
 
