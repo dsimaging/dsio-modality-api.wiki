@@ -23,7 +23,7 @@ Success code: 200
 
 ### Data Model
  
-| Parameter      | Type                  | Description                              |
+| Property       | Type                  | Description                              |
 | --------       | --------              | ---------------------------------------- |
 | `deviceId`     | string                | Unique id of the device                  |
 | `name`         | string                | Descriptive name of the device           |
@@ -72,7 +72,7 @@ Success code: 200
 
 ### Data Model
 
-| Parameter          | Type                  | Description                              |
+| Property           | Type                  | Description                              |
 | --------           | --------              | ---------------------------------------- |
 | `deviceId`         | string                | Unique id of the device                  |
 | `name`             | string                | Descriptive name of the device           |
@@ -132,7 +132,7 @@ Success code: 200
 
 ### Data Model
 
-| Parameter       | Type     | Description                              |
+| Property        | Type     | Description                              |
 | --------        | -------- | ---------------------------------------- |
 | `modelName`     | string   | Manufacturer's model name of the sensor  |
 | `serialNumber`  | string   | Sensor serial number                     |
