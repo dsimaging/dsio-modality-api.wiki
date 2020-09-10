@@ -89,6 +89,8 @@ Success code: 200 Success
 
 Error code: 404 Session not found
 
+### Data Model  
+
 | Parameter      | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
 | `sessionId`    | string      | Unique id of the acquisition session     |
@@ -128,6 +130,8 @@ This method updates an acquisition session and can be used to switch devices or 
 Success code: 200 Session was successfully updated
 
 Error code: 404 Session not found
+
+### Data Model  
 
 | Parameter      | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
@@ -169,6 +173,8 @@ Success code: 200 Successfully deleted session
 
 Error code: 404 Session not found
 
+### Data Model  
+
 | Parameter      | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
 | `sessionId`    | string      | The session Id                           |
@@ -198,6 +204,8 @@ Success code: 200 Subscription started
 
 Error code: 404 Session not found
 
+### Data Model  
+
 | Parameter      | Type                       | Description                       |
 | --------       | --------                   | --------------------------------- |
 | `data`         | object (AcquisitionStatus) | The state of the current exposure |
@@ -226,6 +234,8 @@ This method returns `acquisitionInfo` for the next exposure.
 Success code: 200 Success
 
 Error code: 404 Session not found
+
+### Data Model  
 
 | Parameter      | Type        | Description                                  |
 | --------       | --------    | -------------------------------------------- |
@@ -276,6 +286,8 @@ Success code: 200 Success
 
 Error code: 404 Session not found
 
+### Data Model  
+
 | Parameter      | Type        | Description                                  |
 | --------       | --------    | -------------------------------------------- |
 | `enable`       | boolean     | Enables or disables the current acquisition    |
@@ -324,6 +336,8 @@ This method returns the current status of an exposure. Wait for `AcquisitionStat
 Success code: 200 Success
 
 Error code: 404 Session not found
+
+### Data Model  
 
 | Parameter      | Type        | Description                                       |
 | --------       | --------    | ------------------------------------------------- |
@@ -382,6 +396,8 @@ This method returns detailed information, as described below, for every image ac
 Success code: 200 Success
 
 Error code: 404 Session not found
+
+### Data Model  
 
 | Parameter        | Type                     | Description                          |
 | --------         | --------                 | ------------------------------------ |
@@ -479,8 +495,7 @@ Success code: 200 Success
 
 Error code: 404 Session not found
 
-### Get Image API Data Model     
-
+### Data Model     
 
 | Parameter        | Type                     | Description                          |
 | --------         | --------                 | ------------------------------------ |
