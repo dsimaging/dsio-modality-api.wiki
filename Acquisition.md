@@ -340,7 +340,7 @@ When the sensor is exposed, the acquisition `state` can be indicated by the foll
 * `Processing`- The device is processing image data received from the sensor.
 * `Storing` - The device is storing image data.
 * `NewImage`- An exposure has just completed and a new image is available.
-* `NoAcquisitionInfo` -This is the initial state in preparation for, and transition to, image exposure.
+* `NoAcquisitionInfo` -The initial state in preparation for, and transition to, image exposure.
 * `NoSensor` - No sensor is connected to the device.
 * `NoHardware` - The device is no longer detected or is no longer connected.
 * `InsufficientStorage` - Not enough storage is available for the next exposure.
