@@ -26,6 +26,8 @@ Error codes:
 * 500 Internal error
 * 507 Not enough storage available
 
+Content type: application/json
+
 ### Data Model
 
 | Property       | Type        | Description                              |
@@ -91,6 +93,8 @@ Success code: 200 Success
 
 Error code: 404 Session not found
 
+Content type: application/json
+
 ### Data Model  
 
 | Property       | Type        | Description                              |
@@ -132,6 +136,8 @@ This method updates an acquisition session and can be used to switch devices or 
 Success code: 200 Session was successfully updated
 
 Error code: 404 Session not found
+
+Content type: application/json
 
 ### Data Model  
 
@@ -206,6 +212,8 @@ Success code: 200 Subscription started
 
 Error code: 404 Session not found
 
+Content type: text/event-stream
+
 ### Data Model  
 
 | Property               | Type                       | Description   |
@@ -251,6 +259,8 @@ This method returns `acquisitionInfo` for the next exposure.
 Success code: 200 Success
 
 Error code: 404 Session not found
+
+Content type: application/json
 
 ### Data Model  
 
@@ -303,6 +313,8 @@ Success code: 200 Success
 
 Error code: 404 Session not found
 
+Content type: application/json
+
 ### Data Model  
 
 | Property       | Type        | Description                                  |
@@ -353,6 +365,8 @@ This method returns the current status of an exposure. Wait for `AcquisitionStat
 Success code: 200 Success
 
 Error code: 404 Session not found
+
+Content type: application/json
 
 ### Data Model  
 
@@ -413,6 +427,8 @@ This method returns detailed information, as described below, for every image ac
 Success code: 200 Success
 
 Error code: 404 Session not found
+
+Content type: application/json
 
 ### Data Model  
 
@@ -511,6 +527,8 @@ This method returns detailed information, as described below, for a specific ima
 Success code: 200 Success
 
 Error code: 404 Session not found
+
+Content type: application/json
 
 ### Data Model     
 
