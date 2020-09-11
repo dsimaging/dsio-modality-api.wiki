@@ -439,16 +439,29 @@ Content type: application/json
 | >>`SHA256`       | enum                     | Type of encryption function            |
 | >`hash`          | string                   | The hash value                         |
 | `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor  |
-| >`modelName`     | string   | Manufacturer's model name of the sensor  |
-| >`serialNumber`  | string   | Sensor serial number                     |
-| >`brand`         | string   | Sensor branding information              |
-| >`family`        | string   | Sensor product family                    |
-| >`size`          | number   | Sensor size (0, 1, or 2)                 |
-| >`width`         | number   | Sensor width  (in pixels)                |
-| >`height`        | number   | Sensor height (in pixels)                |
-| >`version`       | string   | Version of software running in the sensor|
+| >`modelName`     | string                   | Manufacturer's model name of the sensor| >`serialNumber`    | string                   | Sensor serial number                   |
+| >`brand`         | string                   | Sensor branding information            |
+| >`family`        | string                   | Sensor product family                  |
+| >`size`          | number                   | Sensor size (0, 1, or 2)               |
+| >`width`         | number                   | Sensor width  (in pixels)              |
+| >`height`        | number                   | Sensor height (in pixels)              |
+| >`version`       | string     | Version of software running in the sensor|
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.                |
-| `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of AcquisitionInfo)*.           |
+| >`enable`       | boolean     | Enables or disables the current acquisition    |
+| >`rotation`     | number      | Amount in degrees that the sensor is rotated: 0, 90, 180, 270 |
+| >>`0`           | enum        | Anterior PA of the patient's maxilla         |
+| >>`90`          | enum        | Bitewing on the patient's left side          |
+| >>`180`         | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*|
+| >>`270`         | enum        | Bitewing on the patient's right side         |
+| >`binning`      | string      | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.|
+| >`applyLut`     | boolean     | Apply contrast-optimizing map *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
+| `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of AcquisitionInfo)*. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation.            |
+| >`gamma`          | number (double)          | Gamma value used in map |
+| >`slope`          | number (double)          | Slope value used in map |
+| >`offset`         | number (double)          | Offset value used in map |
+| >`totalGrays`     | number (integer)         | Total number of gray values in original (unmapped) image |
+| >`minimumGray`    | number (integer)         | Minimum gray value in original (unmapped) image |
+| >`maximumGray`    | number (integer)         | Maximum gray value in original (unmapped) image |
 | `exposureInfo`   | string                   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.  |
 
 This is an example of a typical response:
