@@ -30,12 +30,14 @@ Success code: 200
 | `iconUrl`      | string                | Url for an icon representing the device  |
 | `status`       | string (DeviceStatus) | Describes the status of the device *(for additional details, please refer to  the list following this table.)*       |
 
-The following list describes the properties regarding device status.
+Device `status` can be indicated by the following:
 
 * `Available` - Device is available for an acquisition
 * `InUse` - Device is currently being used for an acquisition
 * `Unavailable` - Device is not available at this time
 * `Error` - Device encountered an unspecified error
+
+The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.
 
 This is an example of a response:
 
