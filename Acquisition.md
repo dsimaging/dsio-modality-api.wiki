@@ -364,22 +364,21 @@ Content type: application/json
 
 ### Data Model  
 
-| Property       | Type        | Description                                       |
-| --------       | --------    | ------------------------------------------------- |
-| `ready`        | boolean     | Indicates exposure readiness of the sensor. Use this property to update the user with information regarding exposure readiness. |
-| `state`        | string      | The state of the current exposure. *(For a list of possible values, please refer to the details after this table.)* |
-
-| >>`Initializing`       | enum | The device is initializing the sensor and preparing for an exposure.  |
-| >>`Ready`              | enum | The device is ready for an exposure.  |
+| Property               | Type        | Description                                  |
+| --------               | --------    | ---------------------------------------      |
+| `ready`                | boolean     | Indicates exposure readiness of the sensor. Use this property to update the user with information regarding exposure readiness. |
+| `state`                | string      | The state of the current exposure.           |
+| >>`Initializing`       | enum | The device is initializing the sensor and preparing for an exposure.             |
+| >>`Ready`              | enum | The device is ready for an exposure.          |
 | >>`Reading`            | enum | An exposure occurred and the sensor is being read.  |
-| >>`Processing`         | enum | The device is processing image data received from the sensor.  |
-| >>`Storing`            | enum | The device is storing image data.  |
-| >>`NewImage`           | enum | An exposure has just completed and a new image is available.  |
-| >>`NoAcquisitionInfo`  | enum | The initial state in preparation for, and transition to, image exposure.  |
-| >>`NoSensor`           | enum | No sensor is connected to the device.  |
-| >>`NoHardware`         | enum | The device is no longer detected or is no longer connected.  |
+| >>`Processing`         | enum | The device is processing image data received from the sensor.                  |
+| >>`Storing`            | enum | The device is storing image data.             |
+| >>`NewImage`           | enum | An exposure has just completed and a new image is available.               |
+| >>`NoAcquisitionInfo`  | enum | The initial state in preparation for, and transition to, image exposure.          |
+| >>`NoSensor`           | enum | No sensor is connected to the device.         |
+| >>`NoHardware`         | enum | The device is no longer detected or is no longer connected.               |
 | >>`InsufficientStorage`| enum | Not enough storage is available for the next exposure.|
-| >>`LowBattery`         | enum | The device has insufficient power and must be recharged. |
+| >>`LowBattery`         | enum | The device has insufficient power and must be recharged.                          |
 | >>`Error`              | enum | An error has occurred and acquisition is unavailable.|
 
 *Please note that the frequency of calls to `Get Acquisition Status` may result in some states being missed, although this is relatively unimportant as the `AcquisitionStatus` will update with new values when the exposure is completed.*
