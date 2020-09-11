@@ -267,7 +267,7 @@ Content type: application/json
 | Property       | Type        | Description                                  |
 | --------       | --------    | -------------------------------------------- |
 | `enable`       | boolean     | Enables or disables the current acquisition  |
-| `rotation`     | number      | Amount in degrees that the sensor is rotated: 0, 90, 180, 270 *(see examples below)* |
+| `rotation`     | number      | Amount in degrees that the sensor is rotated: 0, 90, 180, 270  |
 | >`0`           | enum        | Anterior PA of the patient's maxilla         |
 | >`90`          | enum        | Bitewing on the patient's left side           |
 | >`180`         | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*|
