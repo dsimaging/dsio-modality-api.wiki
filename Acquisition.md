@@ -439,6 +439,14 @@ Content type: application/json
 | >>`SHA256`       | enum                     | Type of encryption function            |
 | >`hash`          | string                   | The hash value                         |
 | `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor  |
+| >`modelName`     | string   | Manufacturer's model name of the sensor  |
+| >`serialNumber`  | string   | Sensor serial number                     |
+| >`brand`         | string   | Sensor branding information              |
+| >`family`        | string   | Sensor product family                    |
+| >`size`          | number   | Sensor size (0, 1, or 2)                 |
+| >`width`         | number   | Sensor width  (in pixels)                |
+| >`height`        | number   | Sensor height (in pixels)                |
+| >`version`       | string   | Version of software running in the sensor|
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.                |
 | `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of AcquisitionInfo)*.           |
 | `exposureInfo`   | string                   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.  |
