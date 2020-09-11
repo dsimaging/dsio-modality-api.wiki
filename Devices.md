@@ -74,6 +74,8 @@ This method returns information about the connected device.
 
 Success code: 200
 
+Content type: application/json
+
 ### Data Model
 
 | Property           | Type                  | Description                              |
@@ -133,6 +135,8 @@ This method returns extended information about the connected sensor.
 ### Responses
 
 Success code: 200
+
+Content type: application/json
 
 ### Data Model
 
