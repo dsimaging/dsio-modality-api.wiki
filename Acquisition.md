@@ -436,7 +436,7 @@ Content type: application/json
 | `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data    |
 | >`alg`           | string                   | Algorithm used to compute the hash     |
 | >>`MD5`          | enum                     | Type of encryption function            |
-| >>`SHA256`       | enum                     | Type of encryption                     |
+| >>`SHA256`       | enum                     | Type of encryption function            |
 | >`hash`          | string                   | The hash value                         |
 | `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor  |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.                |
