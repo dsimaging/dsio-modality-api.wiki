@@ -20,6 +20,7 @@ This method returns a summary list of the devices that this service currently pr
 ### Responses
 
 Success code: 200
+Content type: application/json
 
 ### Data Model
  
