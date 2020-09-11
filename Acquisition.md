@@ -434,7 +434,11 @@ Content type: application/json
 | `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.         |
 | `pixelDataUrl`   | string                   | Url to retrieve an unformatted byte stream of pixel data |
 | `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data    |
-| `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor        |
+| >`alg`           | string                   | Algorithm used to compute the hash     |
+| >>`MD5`          | enum                     | Type of encryption function            |
+| >>`SHA256`       | enum                     | Type of encryption                     |
+| >`hash`          | string                   | The hash value                         |
+| `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor  |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.                |
 | `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of AcquisitionInfo)*.           |
 | `exposureInfo`   | string                   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.  |
