@@ -455,7 +455,7 @@ Content type: application/json
 | >>`270`         | enum        | Bitewing on the patient's right side         |
 | >`binning`      | string      | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.|
 | >`applyLut`     | boolean     | Apply contrast-optimizing map *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
-| `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of AcquisitionInfo)*. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation.            |
+| `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of `AcquisitionInfo`)*. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation.            |
 | >`gamma`          | number (double)          | Gamma value used in map |
 | >`slope`          | number (double)          | Slope value used in map |
 | >`offset`         | number (double)          | Offset value used in map |
