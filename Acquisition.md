@@ -561,7 +561,7 @@ Content type: application/json
 | `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data    |
 | `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor      |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.                |
-| `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of AcquisitionInfo)*.      |
+| `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of `AcquisitionInfo`)*.      |
 | `exposureInfo`   | string                   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.  |
 
 This is an example of a typical response:
