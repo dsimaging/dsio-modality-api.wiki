@@ -590,17 +590,17 @@ This method returns detailed information, as described below, for a specific ima
 | `sessionId`    | string      |  Yes             | The session id            |
 | `imageId`      | string      |  Yes             | The image id              |
 
-### Responses
+### Response
 
 Success code: 200 Success
 
 Error code: 404 Session not found
 
-Content type: application/json
+Response schema: application/json
 
-### Data Model     
+#### Data Model     
 
-| Property         | Type                     | Description                          |
+| Name             | Type                     | Description                          |
 | --------         | --------                 | ------------------------------------ |
 | `id`             | string                   | Id of image                          |
 | `width`          | number (integer)         | Width of image in pixels             |
@@ -637,7 +637,7 @@ Content type: application/json
 | `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of `AcquisitionInfo`)*.      |
 | `exposureInfo`   | string                   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.  |
 
-This is an example of a typical response:
+#### Example
 
 ```
 [
