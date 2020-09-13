@@ -280,17 +280,17 @@ This method returns `acquisitionInfo` for the next exposure.
 | --------       | --------    | -------------    | --------------------------|
 | `sessionId`    | string      |  Yes             | The session id            |
 
-### Responses
+### Response
 
 Success code: 200 Success
 
 Error code: 404 Session not found
 
-Content type: application/json
+Response schema: application/json
 
-### Data Model  
+#### Data Model  
 
-| Property       | Type        | Description                                  |
+| Name           | Type        | Description                                  |
 | --------       | --------    | -------------------------------------------- |
 | `enable`       | boolean     | Enables or disables the current acquisition  |
 | `rotation`     | number      | Amount in degrees that the sensor is rotated |
@@ -301,7 +301,7 @@ Content type: application/json
 | `binning`      | string      | Combines pixels for a smaller file size image at lower resolution. When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution. |
 | `applyLut`     | boolean     | Apply contrast-optimizing map  *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)* |
 
-This is an example of a typical response.
+#### Example
 
 ```
 {
