@@ -199,15 +199,15 @@ At the end of image acquisition, and when all images are retrieved, make the dev
 | --------       | --------    | -------------    | --------------------------|
 | `sessionId`    | string      |  Yes             | The session id            |
 
-### Responses
+### Response
 
 Success code: 200 Successfully deleted session
 
 Error code: 404 Session not found
 
-### Data Model  
+#### Data Model  
 
-| Property       | Type        | Description                              |
+| Name           | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
 | `sessionId`    | string      | The session Id                           |
 
