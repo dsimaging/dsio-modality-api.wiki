@@ -232,17 +232,17 @@ This method offers an alternative to polling the device for exposure status by u
 | --------       | --------    | -------------    | --------------------------|
 | `sessionId`    | string      |  Yes             | The session id            |
 
-### Responses
+### Response
 
 Success code: 200 Subscription started
 
 Error code: 404 Session not found
 
-Content type: text/event-stream
+Response schema: text/event-stream
 
-### Data Model  
+#### Data Model  
 
-| Property               | Type                       | Description   |
+| Name                   | Type                       | Description   |
 | --------               | -----------------          | ------------- |
 | `data`                 | object (AcquisitionStatus) | Describes the state of the current exposure |
 | >`ready`               | boolean | Indicates the exposure readiness of the sensor. Use this property to update the user with information regarding exposure readiness. |
