@@ -414,11 +414,11 @@ Success code: 200 Success
 
 Error code: 404 Session not found
 
-Content type: application/json
+Response schema: application/json
 
-### Data Model  
+#### Data Model  
 
-| Property               | Type        | Description                                  |
+| Name                   | Type        | Description                                  |
 | --------               | --------    | ---------------------------------------      |
 | `ready`                | boolean     | Indicates exposure readiness of the sensor. Use this property to update the user with information regarding exposure readiness. |
 | `state`                | string      | The state of the current exposure.           |
@@ -437,7 +437,7 @@ Content type: application/json
 
 *Please note that the frequency of calls to `Get Acquisition Status` may result in some states being missed, although this is relatively unimportant as the `AcquisitionStatus` will update with new values when the exposure is completed.*
 
-This is an example of a typical response:
+#### Example
 
 ```
 {
@@ -465,7 +465,7 @@ This method returns detailed information, as described below, for every image ac
 | --------       | --------    | -------------    | --------------------------|
 | `sessionId`    | string      |  Yes             | The session id            |
 
-### Responses
+### Response
 
 Success code: 200 Success
 
@@ -473,9 +473,9 @@ Error code: 404 Session not found
 
 Content type: application/json
 
-### Data Model  
+#### Data Model  
 
-| Property         | Type                     | Description                          |
+| Name             | Type                     | Description                          |
 | --------         | --------                 | ------------------------------------ |
 | `id`             | string                   | Id of image                          |
 | `width`          | number (integer)         | Width of image in pixels             |
