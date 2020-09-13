@@ -13,7 +13,29 @@ This method creates an acquisition session using the supplied device. To start a
 
 `BasicAuth`
 
-### Responses
+### Request
+
+#### Body
+
+Content type: application/json
+
+#### Data Model
+
+| Name           | Type        | Description                              |
+| --------       | --------    | ---------------------------------------- |
+| `deviceId`     | string      | Unique id of the device                  |
+| `clientname`   | string      | Client-provided string that identifies the client that created the session  |
+
+#### Example
+
+```
+{
+  "deviceId": -987654321,
+  "clientName": "OP4 Workstation"
+}
+```
+
+### Response
 
 Success code: 
 * 201 Session was successfully created
@@ -28,23 +50,16 @@ Error codes:
 
 Content type: application/json
 
-### Data Model
+#### Data Model
 
-| Property       | Type        | Description                              |
+| Name           | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
+| `sessionId`    | string      | Unique id of the acquisition session     |
 | `deviceId`     | string      | Unique id of the device                  |
 | `clientname`   | string      | Client-provided string that identifies the client that created the session  |
 
-This is an example of a typical request:
 
-```
-{
-  "deviceId": -987654321,
-  "clientName": "OP4 Workstation"
-}
-```
-
-This is an example of a typical response:
+#### Example
 
 ```
 {
