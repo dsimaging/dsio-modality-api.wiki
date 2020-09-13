@@ -23,7 +23,7 @@ Success code: 200
 
 Content type: application/json
 
-#### Data Model
+##### Data Model
  
 | Name           | Type                  | Description                              |
 | --------       | --------              | ---------------------------------------- |
@@ -41,7 +41,7 @@ Device `status` can be indicated by the following:
 
 The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.
 
-#### Example
+##### Example
 
 ```
 [
@@ -66,7 +66,7 @@ This method returns information about the connected device.
 
 ### Request
 
-#### Path Parameter
+##### Path Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
@@ -78,7 +78,7 @@ Success code: 200
 
 Content type: application/json
 
-#### Data Model
+##### Data Model
 
 | Name               | Type                  | Description                              |
 | --------           | --------              | ---------------------------------------- |
@@ -98,7 +98,7 @@ Content type: application/json
 | >>`Good`           | enum                  | Battery level is sufficient              |
 | >>`Full`           | enum                  | Battery level was recharged recently     |
 
-#### Example
+##### Example
 
 ```
 {
@@ -130,7 +130,7 @@ This method returns extended information about the connected sensor.
 
 ### Request
 
-#### Path Parameter
+##### Path Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
@@ -142,7 +142,7 @@ Success code: 200
 
 Content type: application/json
 
-#### Data Model
+##### Data Model
 
 | Name            | Type     | Description                              |
 | --------        | -------- | ---------------------------------------- |
@@ -155,7 +155,7 @@ Content type: application/json
 | `height`        | number   | Sensor height (in pixels)                |
 | `version`       | string   | Version of software running in the sensor|
 
-#### Example
+##### Example
 
 ```
 {
