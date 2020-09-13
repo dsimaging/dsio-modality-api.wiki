@@ -17,15 +17,15 @@ This method returns a summary list of the devices that this service currently pr
 
 `BasicAuth`
 
-### Responses
+### Response
 
 Success code: 200
 
 Content type: application/json
 
-### Data Model
+#### Data Model
  
-| Property       | Type                  | Description                              |
+| Name           | Type                  | Description                              |
 | --------       | --------              | ---------------------------------------- |
 | `deviceId`     | string                | Unique id of the device                  |
 | `name`         | string                | Descriptive name of the device           |
@@ -41,7 +41,7 @@ Device `status` can be indicated by the following:
 
 The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.
 
-This is an example of a response:
+#### Example
 
 ```
 [
@@ -64,21 +64,23 @@ This method returns information about the connected device.
 
 `BasicAuth`
 
-### Path Parameter
+### Request
+
+#### Path Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
 | `deviceId`     | string      |  Yes             | The id of the device      |
 
-### Responses
+### Response
 
 Success code: 200
 
 Content type: application/json
 
-### Data Model
+#### Data Model
 
-| Property           | Type                  | Description                              |
+| Name               | Type                  | Description                              |
 | --------           | --------              | ---------------------------------------- |
 | `deviceId`         | string                | Unique id of the device                  |
 | `name`             | string                | Descriptive name of the device           |
@@ -96,7 +98,7 @@ Content type: application/json
 | >>`Good`           | enum                  | Battery level is sufficient              |
 | >>`Full`           | enum                  | Battery level was recharged recently     |
 
-This is an example of a response:
+#### Example
 
 ```
 {
@@ -126,21 +128,23 @@ This method returns extended information about the connected sensor.
 
 `BasicAuth`
 
-### Path Parameter
+### Request
+
+#### Path Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
 | `deviceId`     | string      |  Yes             | The id of the device      |
 
-### Responses
+### Response
 
 Success code: 200
 
 Content type: application/json
 
-### Data Model
+#### Data Model
 
-| Property        | Type     | Description                              |
+| Name            | Type     | Description                              |
 | --------        | -------- | ---------------------------------------- |
 | `modelName`     | string   | Manufacturer's model name of the sensor  |
 | `serialNumber`  | string   | Sensor serial number                     |
@@ -151,7 +155,7 @@ Content type: application/json
 | `height`        | number   | Sensor height (in pixels)                |
 | `version`       | string   | Version of software running in the sensor|
 
-This is an example of a response:
+#### Example
 
 ```
 {
