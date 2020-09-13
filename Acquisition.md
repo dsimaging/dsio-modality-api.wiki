@@ -408,7 +408,7 @@ This method returns the current status of an exposure. Wait for `AcquisitionStat
 | --------       | --------    | -------------    | --------------------------|
 | `sessionId`    | string      |  Yes             | The session id            |
 
-### Responses
+### Response
 
 Success code: 200 Success
 
@@ -471,7 +471,7 @@ Success code: 200 Success
 
 Error code: 404 Session not found
 
-Content type: application/json
+Response schema: application/json
 
 #### Data Model  
 
@@ -518,7 +518,7 @@ Content type: application/json
 | >`maximumGray`    | number (integer)         | Maximum gray value in original (unmapped) image |
 | `exposureInfo`   | string                   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.  |
 
-This is an example of a typical response:
+#### Example
 
 ```
 [
