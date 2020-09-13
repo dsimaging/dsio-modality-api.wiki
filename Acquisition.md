@@ -140,29 +140,33 @@ This method updates an acquisition session and can be used to switch devices or 
 
 `BasicAuth`
 
-### Path Parameter
+### Request
+
+Request body schema: application/json
+
+#### Path Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
 | `sessionId`    | string      |  Yes             | The session id            |
 
-### Responses
+### Response
 
 Success code: 200 Session was successfully updated
 
 Error code: 404 Session not found
 
-Content type: application/json
+Response schema: application/json
 
-### Data Model  
+#### Data Model  
 
-| Property       | Type        | Description                              |
+| Name           | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
 | `sessionId`    | string      | Unique id of the acquisition session     |
 | `deviceId`     | string      | Unique id of the device                  |
 | `clientname`   | string      | Client-provided string that identifies the client that created the session  |
 
-This is an example of a typical response.
+#### Example
 
 ```
 {
