@@ -15,9 +15,7 @@ This method creates an acquisition session using the supplied device. To start a
 
 ### Request
 
-#### Body
-
-Content type: application/json
+Request body schema: application/json
 
 #### Data Model
 
@@ -48,7 +46,7 @@ Error codes:
 * 500 Internal error
 * 507 Not enough storage available
 
-Content type: application/json
+Response schema: application/json
 
 #### Data Model
 
