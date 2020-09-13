@@ -144,6 +144,11 @@ This method updates an acquisition session and can be used to switch devices or 
 
 Request body schema: application/json
 
+| Name           | Type        | Description                              |
+| --------       | --------    | ---------------------------------------- |
+| `deviceId`     | string      | Unique id of the device                  |
+| `clientname`   | string      | Client-provided string that identifies the client that created the session  |
+
 #### Path Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
