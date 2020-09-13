@@ -112,7 +112,7 @@ Error code: 404 Session not found
 
 Response schema: application/json
 
-### Data Model  
+#### Data Model  
 
 | Name           | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
