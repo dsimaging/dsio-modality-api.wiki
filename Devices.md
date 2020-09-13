@@ -21,7 +21,7 @@ This method returns a summary list of the devices that this service currently pr
 
 Success code: 200
 
-Content type: application/json
+Response schema: application/json
 
 #### Data Model
  
@@ -64,9 +64,7 @@ This method returns information about the connected device.
 
 `BasicAuth`
 
-### Request
-
-##### Path Parameter
+### Path Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
@@ -76,7 +74,7 @@ This method returns information about the connected device.
 
 Success code: 200
 
-Content type: application/json
+Response schema: application/json
 
 #### Data Model
 
@@ -128,9 +126,7 @@ This method returns extended information about the connected sensor.
 
 `BasicAuth`
 
-### Request
-
-#### Path Parameter
+### Path Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
@@ -140,7 +136,7 @@ This method returns extended information about the connected sensor.
 
 Success code: 200
 
-Content type: application/json
+Response schema: application/json
 
 #### Data Model
 
