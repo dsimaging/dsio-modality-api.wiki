@@ -94,11 +94,7 @@ This method retrieves information about the acquisition session.
 
 `BasicAuth`
 
-### Request
-
-Request body schema: application/json
-
-#### Path Parameter
+### Path Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
@@ -142,6 +138,12 @@ This method updates an acquisition session and can be used to switch devices or 
 
 `BasicAuth`
 
+### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description               |
+| --------       | --------    | -------------    | --------------------------|
+| `sessionId`    | string      |  Yes             | The session id            |
+
 ### Request
 
 Request body schema: application/json
@@ -150,12 +152,6 @@ Request body schema: application/json
 | --------       | --------    | ---------------------------------------- |
 | `deviceId`     | string      | Unique id of the device                  |
 | `clientname`   | string      | Client-provided string that identifies the client that created the session  |
-
-#### Path Parameter
-
-| Parameter      | Type        |  Required?       | Description               |
-| --------       | --------    | -------------    | --------------------------|
-| `sessionId`    | string      |  Yes             | The session id            |
 
 ### Response
 
