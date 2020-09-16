@@ -104,22 +104,6 @@ Request body schema: application/json
 | --------       | --------    | -------------    | --------------------------|
 | `sessionId`    | string      |  Yes             | The session id            |
 
-#### Body  
-
-| Name           | Type        | Description                              |
-| --------       | --------    | ---------------------------------------- |
-| `deviceId`     | string      | Unique id of the device                  |
-| `clientname`   | string      | Client-provided string that identifies the client that created the session  |
-
-#### Example
-
-```
-{
-  "deviceId": -987654321,
-  "clientName": "OP4 Workstation"
-}
-```
-
 ### Response
 
 Success code: 200 Success
@@ -167,6 +151,22 @@ Request body schema: application/json
 | Parameter      | Type        |  Required?       | Description           |
 | --------       | --------    | -------------    | ----------------------|
 | `sessionId`    | string      |  Yes             | The session id        |
+
+#### Body  
+
+| Name           | Type        | Description                              |
+| --------       | --------    | ---------------------------------------- |
+| `deviceId`     | string      | Unique id of the device                  |
+| `clientname`   | string      | Client-provided string that identifies the client that created the session  |
+
+#### Example
+
+```
+{
+  "deviceId": -987654321,
+  "clientName": "OP4 Workstation"
+}
+```
 
 ### Response
 
@@ -235,7 +235,11 @@ This method returns the current status of an exposure. Wait for `AcquisitionStat
 
 `BasicAuth`
 
-### Path Parameter
+### Request
+
+Request body schema: application/json
+
+#### Path Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
