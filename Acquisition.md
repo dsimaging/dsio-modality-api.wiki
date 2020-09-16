@@ -48,7 +48,7 @@ Error codes:
 
 Response schema: application/json
 
-#### Data Model
+#### Body
 
 | Name           | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
