@@ -206,7 +206,11 @@ At the end of image acquisition, and when all images are retrieved, make the dev
 
 `BasicAuth`
 
-### Path Parameter
+### Request
+
+Request body schema: application/json
+
+#### Path Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
@@ -218,188 +222,6 @@ Success code: 200 Successfully deleted session
 
 Error code: 404 Session not found
 
-#### Data Model  
-
-| Name           | Type        | Description                              |
-| --------       | --------    | ---------------------------------------- |
-| `sessionId`    | string      | The session Id                           |
-
-
-## Subscribe to Acquisition Status Events
-
-```
-GET /acquisition/{sessionId}/status/subscribe
-```
-
-This method offers an alternative to polling the device for exposure status by using Server Sent Events (EventSource). The API service will send status updates whenever the Acquisition state changes. By subscribing to exposure status, a client may react quickly to state transitions, making the application feel more responsive.
-
-### Authorization
-
-`BasicAuth`
-
-### Path Parameter
-
-| Parameter      | Type        |  Required?       | Description               |
-| --------       | --------    | -------------    | --------------------------|
-| `sessionId`    | string      |  Yes             | The session id            |
-
-### Response
-
-Success code: 200 Subscription started
-
-Error code: 404 Session not found
-
-Response schema: text/event-stream
-
-#### Body  
-
-| Name                   | Type                       | Description   |
-| --------               | -----------------          | ------------- |
-| `data`                 | object (AcquisitionStatus) | Describes the state of the current exposure |
-| >`ready`               | boolean | Indicates the exposure readiness of the sensor. Use this property to update the user with information regarding exposure readiness. |
-| >`state`               | string  | The state of the current exposure.  |
-| >>`Initializing`       | enum | The device is initializing the sensor and preparing for an exposure.  |
-| >>`Ready`              | enum | The device is ready for an exposure.  |
-| >>`Reading`            | enum | An exposure occurred and the sensor is being read.  |
-| >>`Processing`         | enum | The device is processing image data received from the sensor.  |
-| >>`Storing`            | enum | The device is storing image data.  |
-| >>`NewImage`           | enum | An exposure has just completed and a new image is available.  |
-| >>`NoAcquisitionInfo`  | enum | The initial state in preparation for, and transition to, image exposure.  |
-| >>`NoSensor`           | enum | No sensor is connected to the device.  |
-| >>`NoHardware`         | enum | The device is no longer detected or is no longer connected.  |
-| >>`InsufficientStorage`| enum | Not enough storage is available for the next exposure.|
-| >>`LowBattery`         | enum | The device has insufficient power and must be recharged. |
-| >>`Error`              | enum | An error has occurred and acquisition is unavailable.|
-| >`lastImageId`         | string  | The id of the most recent image acquired. This property will be updated when an image is acquired and the state transitions to `NewImage`.|
-| >`totalImages`         | number | The total number of images acquired so far in this session. This property will be updated when an image is acquired and the state transitions to `NewImage`. |
-
-## Get Acquisition Information
-
-```
-GET /acquisition/{sessionId}/info
-```
-
-This method returns `acquisitionInfo` for the next exposure.
-
-### Authorization
-
-`BasicAuth`
-
-### Path Parameter
-
-| Parameter      | Type        |  Required?       | Description               |
-| --------       | --------    | -------------    | --------------------------|
-| `sessionId`    | string      |  Yes             | The session id            |
-
-### Response
-
-Success code: 200 Success
-
-Error code: 404 Session not found
-
-Response schema: application/json
-
-#### Body  
-
-| Name           | Type        | Description                                  |
-| --------       | --------    | -------------------------------------------- |
-| `enable`       | boolean     | Enables or disables the current acquisition  |
-| `rotation`     | number      | Amount in degrees that the sensor is rotated |
-| >`0`           | enum        | Anterior PA of the patient's maxilla         |
-| >`90`          | enum        | Bitewing on the patient's left side          |
-| >`180`         | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*|
-| >`270`         | enum        | Bitewing on the patient's right side         |
-| `binning`      | string      | Combines pixels for a smaller file size image at lower resolution. When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution. |
-| `applyLut`     | boolean     | Apply contrast-optimizing map  *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)* |
-
-#### Example
-
-```
-{
-  "enable": true,
-  "rotation": 90,
-  "binning": "Unbinned",
-  "applyLut": true
-}
-```
-
-## Update Acquisition Information
-
-```
-PUT /acquisition/{sessionId}/info
-```
-
-This method enables image acquisition. `AcquisitionStatus` will report the state `NoAcquisitionInfo` if `AcquisitionInfo` has not been supplied.
-
-### Authorization
-
-`BasicAuth`
-
-### Path Parameter
-
-| Parameter      | Type        |  Required?       | Description               |
-| --------       | --------    | -------------    | --------------------------|
-| `sessionId`    | string      |  Yes             | The session id            |
-
-### Request
-
-Request body schema: application/json
-
-#### Body  
-
-| Name           | Type        | Description                                  |
-| --------       | --------    | -------------------------------------------- |
-| `enable`       | boolean     | Enables or disables the current acquisition  |
-| `rotation`     | number      | Amount in degrees that the sensor is rotated |
-| >`0`           | enum        | Anterior PA of the patient's maxilla         |
-| >`90`          | enum        | Bitewing on the patient's left side          |
-| >`180`         | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*|
-| >`270`         | enum        | Bitewing on the patient's right side         |
-| `binning`      | string      | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.|
-| `applyLut`     | boolean     | Apply contrast-optimizing map *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
-
-#### Example
-
-```
-{
-  "enable": true,
-  "rotation": 90,
-  "binning": "Unbinned",
-  "applyLut": true
-}
-```
-
-### Response
-
-Success code: 200 Success
-
-Error code: 404 Session not found
-
-Content type: application/json
-
-#### Body  
-
-| Name           | Type        | Description                                  |
-| --------       | --------    | -------------------------------------------- |
-| `enable`       | boolean     | Enables or disables the current acquisition  |
-| `rotation`     | number      | Amount in degrees that the sensor is rotated |
-| >`0`           | enum        | Anterior PA of the patient's maxilla         |
-| >`90`          | enum        | Bitewing on the patient's left side          |
-| >`180`         | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*|
-| >`270`         | enum        | Bitewing on the patient's right side         |
-| `binning`      | string      | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.|
-| `applyLut`     | boolean     | Apply contrast-optimizing map *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
-
-#### Example
-
-```
-{
-  "enable": true,
-  "rotation": 90,
-  "binning": "Unbinned",
-  "applyLut": true
-}
-```
 
 ## Get Acquisition Status
 
@@ -459,6 +281,162 @@ Response schema: application/json
 }
 ```
 
+## Subscribe to Acquisition Status Events
+
+```
+GET /acquisition/{sessionId}/status/subscribe
+```
+
+This method offers an alternative to polling the device for exposure status by using Server Sent Events (EventSource). The API service will send status updates whenever the Acquisition state changes. By subscribing to exposure status, a client may react quickly to state transitions, making the application feel more responsive.
+
+### Authorization
+
+`BasicAuth`
+
+### Request
+
+Request body schema: application/json
+
+#### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description               |
+| --------       | --------    | -------------    | --------------------------|
+| `sessionId`    | string      |  Yes             | The session id            |
+
+### Response
+
+Success code: 200 Subscription started
+
+Error code: 404 Session not found
+
+Response schema: text/event-stream
+
+#### Body  
+
+| Name                   | Type                       | Description   |
+| --------               | -----------------          | ------------- |
+| `data`                 | object (AcquisitionStatus) | Describes the state of the current exposure |
+| >`ready`               | boolean | Indicates the exposure readiness of the sensor. Use this property to update the user with information regarding exposure readiness. |
+| >`state`               | string  | The state of the current exposure.  |
+| >>`Initializing`       | enum | The device is initializing the sensor and preparing for an exposure.  |
+| >>`Ready`              | enum | The device is ready for an exposure.  |
+| >>`Reading`            | enum | An exposure occurred and the sensor is being read.  |
+| >>`Processing`         | enum | The device is processing image data received from the sensor.  |
+| >>`Storing`            | enum | The device is storing image data.  |
+| >>`NewImage`           | enum | An exposure has just completed and a new image is available.  |
+| >>`NoAcquisitionInfo`  | enum | The initial state in preparation for, and transition to, image exposure.  |
+| >>`NoSensor`           | enum | No sensor is connected to the device.  |
+| >>`NoHardware`         | enum | The device is no longer detected or is no longer connected.  |
+| >>`InsufficientStorage`| enum | Not enough storage is available for the next exposure.|
+| >>`LowBattery`         | enum | The device has insufficient power and must be recharged. |
+| >>`Error`              | enum | An error has occurred and acquisition is unavailable.|
+| >`lastImageId`         | string  | The id of the most recent image acquired. This property will be updated when an image is acquired and the state transitions to `NewImage`.|
+| >`totalImages`         | number | The total number of images acquired so far in this session. This property will be updated when an image is acquired and the state transitions to `NewImage`. |
+
+## Get Acquisition Information
+
+```
+GET /acquisition/{sessionId}/info
+```
+
+This method returns `acquisitionInfo` for the next exposure.
+
+### Authorization
+
+`BasicAuth`
+
+### Request
+
+Request body schema: application/json
+
+#### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description               |
+| --------       | --------    | -------------    | --------------------------|
+| `sessionId`    | string      |  Yes             | The session id            |
+
+### Response
+
+Success code: 200 Success
+
+Error code: 404 Session not found
+
+Response schema: application/json
+
+#### Body  
+
+| Name           | Type        | Description                                  |
+| --------       | --------    | -------------------------------------------- |
+| `enable`       | boolean     | Enables or disables the current acquisition  |
+| `rotation`     | number      | Amount in degrees that the sensor is rotated |
+| >`0`           | enum        | Anterior PA of the patient's maxilla         |
+| >`90`          | enum        | Bitewing on the patient's left side          |
+| >`180`         | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*|
+| >`270`         | enum        | Bitewing on the patient's right side         |
+| `binning`      | string      | Combines pixels for a smaller file size image at lower resolution. When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution. |
+| `applyLut`     | boolean     | Apply contrast-optimizing map  *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)* |
+
+#### Example
+
+```
+{
+  "enable": true,
+  "rotation": 90,
+  "binning": "Unbinned",
+  "applyLut": true
+}
+```
+
+## Update Acquisition Information
+
+```
+PUT /acquisition/{sessionId}/info
+```
+
+This method enables image acquisition. `AcquisitionStatus` will report the state `NoAcquisitionInfo` if `AcquisitionInfo` has not been supplied.
+
+### Authorization
+
+`BasicAuth`
+
+### Request
+
+Request body schema: application/json
+
+#### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description               |
+| --------       | --------    | -------------    | --------------------------|
+| `sessionId`    | string      |  Yes             | The session id            |
+
+### Response
+
+Response body schema: application/json
+
+#### Body  
+
+| Name           | Type        | Description                                  |
+| --------       | --------    | -------------------------------------------- |
+| `enable`       | boolean     | Enables or disables the current acquisition  |
+| `rotation`     | number      | Amount in degrees that the sensor is rotated |
+| >`0`           | enum        | Anterior PA of the patient's maxilla         |
+| >`90`          | enum        | Bitewing on the patient's left side          |
+| >`180`         | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*|
+| >`270`         | enum        | Bitewing on the patient's right side         |
+| `binning`      | string      | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.|
+| `applyLut`     | boolean     | Apply contrast-optimizing map *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
+
+#### Example
+
+```
+{
+  "enable": true,
+  "rotation": 90,
+  "binning": "Unbinned",
+  "applyLut": true
+}
+```
+
 ## Get All Images
 
 ```
@@ -470,7 +448,11 @@ This method returns detailed information, as described below, for every image ac
 
 `BasicAuth`
 
-### Path Parameter
+### Request
+
+Request body schema: application/json
+
+#### Path Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
@@ -594,7 +576,11 @@ This method returns detailed information, as described below, for a specific ima
 
 `BasicAuth`
 
-### Path Parameters
+### Request
+
+Request body schema: application/json
+
+#### Path Parameters
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
