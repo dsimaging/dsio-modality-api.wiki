@@ -104,6 +104,22 @@ Request body schema: application/json
 | --------       | --------    | -------------    | --------------------------|
 | `sessionId`    | string      |  Yes             | The session id            |
 
+#### Body  
+
+| Name           | Type        | Description                              |
+| --------       | --------    | ---------------------------------------- |
+| `deviceId`     | string      | Unique id of the device                  |
+| `clientname`   | string      | Client-provided string that identifies the client that created the session  |
+
+#### Example
+
+```
+{
+  "deviceId": -987654321,
+  "clientName": "OP4 Workstation"
+}
+```
+
 ### Response
 
 Success code: 200 Success
@@ -142,20 +158,15 @@ This method updates an acquisition session and can be used to switch devices or 
 
 `BasicAuth`
 
-### Path Parameter
-
-| Parameter      | Type        |  Required?       | Description               |
-| --------       | --------    | -------------    | --------------------------|
-| `sessionId`    | string      |  Yes             | The session id            |
-
 ### Request
 
 Request body schema: application/json
 
-| Name           | Type        | Description                              |
-| --------       | --------    | ---------------------------------------- |
-| `deviceId`     | string      | Unique id of the device                  |
-| `clientname`   | string      | Client-provided string that identifies the client that created the session  |
+#### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description           |
+| --------       | --------    | -------------    | ----------------------|
+| `sessionId`    | string      |  Yes             | The session id        |
 
 ### Response
 
