@@ -17,7 +17,7 @@ This method creates an acquisition session using the supplied device. To start a
 
 Request body schema: application/json
 
-### Path Parameters
+#### Path Parameters
 
 | Name           | Type        | Required?   |  Descrption               |
 | --------       | --------    | ----------- |  --------------------     |
@@ -98,7 +98,7 @@ This method retrieves information about the acquisition session.
 
 Request body schema: application/json
 
-### Path Parameter
+#### Path Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
