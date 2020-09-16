@@ -17,12 +17,12 @@ This method creates an acquisition session using the supplied device. To start a
 
 Request body schema: application/json
 
-#### Parameters
+### Path Parameters
 
-| Name           | Type        | Description                              |
-| --------       | --------    | ---------------------------------------- |
-| `deviceId`     | string      | Unique id of the device                  |
-| `clientname`   | string      | Client-provided string that identifies the client that created the session  |
+| Name           | Type        | Required?   |  Descrption               |
+| --------       | --------    | ----------- |  --------------------     |
+| `deviceId`     | string      | Yes         |  Unique id of the device  |
+| `clientname`   | string      | Yes         |  Client-provided string that identifies the client that created the session |
 
 #### Example
 
