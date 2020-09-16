@@ -17,7 +17,7 @@ This method creates an acquisition session using the supplied device. To start a
 
 Request body schema: application/json
 
-#### Data Model
+#### Parameters
 
 | Name           | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
@@ -108,7 +108,7 @@ Error code: 404 Session not found
 
 Response schema: application/json
 
-#### Data Model  
+#### Body  
 
 | Name           | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
@@ -161,7 +161,7 @@ Error code: 404 Session not found
 
 Response schema: application/json
 
-#### Data Model  
+#### Body  
 
 | Name           | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
@@ -236,7 +236,7 @@ Error code: 404 Session not found
 
 Response schema: text/event-stream
 
-#### Data Model  
+#### Body  
 
 | Name                   | Type                       | Description   |
 | --------               | -----------------          | ------------- |
@@ -284,7 +284,7 @@ Error code: 404 Session not found
 
 Response schema: application/json
 
-#### Data Model  
+#### Body  
 
 | Name           | Type        | Description                                  |
 | --------       | --------    | -------------------------------------------- |
@@ -330,7 +330,7 @@ This method enables image acquisition. `AcquisitionStatus` will report the state
 
 Request body schema: application/json
 
-#### Data Model  
+#### Body  
 
 | Name           | Type        | Description                                  |
 | --------       | --------    | -------------------------------------------- |
@@ -362,7 +362,7 @@ Error code: 404 Session not found
 
 Content type: application/json
 
-#### Data Model  
+#### Body  
 
 | Name           | Type        | Description                                  |
 | --------       | --------    | -------------------------------------------- |
@@ -412,7 +412,7 @@ Error code: 404 Session not found
 
 Response schema: application/json
 
-#### Data Model  
+#### Body  
 
 | Name                   | Type        | Description                                  |
 | --------               | --------    | ---------------------------------------      |
@@ -469,7 +469,7 @@ Error code: 404 Session not found
 
 Response schema: application/json
 
-#### Data Model  
+#### Body  
 
 | Name             | Type                     | Description                          |
 | --------         | --------                 | ------------------------------------ |
@@ -594,7 +594,7 @@ Error code: 404 Session not found
 
 Response schema: application/json
 
-#### Data Model     
+#### Body     
 
 | Name             | Type                     | Description                          |
 | --------         | --------                 | ------------------------------------ |
