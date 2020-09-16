@@ -94,6 +94,10 @@ This method retrieves information about the acquisition session.
 
 `BasicAuth`
 
+### Request
+
+Request body schema: application/json
+
 ### Path Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
