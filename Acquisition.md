@@ -271,6 +271,8 @@ Response schema: application/json
 | >>`InsufficientStorage`| enum | Not enough storage is available for the next exposure.|
 | >>`LowBattery`         | enum | The device has insufficient power and must be recharged.                          |
 | >>`Error`              | enum | An error has occurred and acquisition is unavailable.|
+| `lastImageId`         | string  | The id of the most recent image acquired. This property will be updated when an image is acquired and the state transitions to `NewImage`.|
+| `totalImages`         | number | The total number of images acquired so far in this session. This property will be updated when an image is acquired and the state transitions to `NewImage`. |
 
 *Please note that the frequency of calls to `Get Acquisition Status` may result in some states being missed, although this is relatively unimportant as the `AcquisitionStatus` will update with new values when the exposure is completed.*
 
@@ -334,8 +336,8 @@ Response schema: text/event-stream
 | >>`InsufficientStorage`| enum | Not enough storage is available for the next exposure.|
 | >>`LowBattery`         | enum | The device has insufficient power and must be recharged. |
 | >>`Error`              | enum | An error has occurred and acquisition is unavailable.|
-| >`lastImageId`         | string  | The id of the most recent image acquired. This property will be updated when an image is acquired and the state transitions to `NewImage`.|
-| >`totalImages`         | number | The total number of images acquired so far in this session. This property will be updated when an image is acquired and the state transitions to `NewImage`. |
+| `lastImageId`         | string  | The id of the most recent image acquired. This property will be updated when an image is acquired and the state transitions to `NewImage`.|
+| `totalImages`         | number | The total number of images acquired so far in this session. This property will be updated when an image is acquired and the state transitions to `NewImage`. |
 
 ## Get Acquisition Information
 
