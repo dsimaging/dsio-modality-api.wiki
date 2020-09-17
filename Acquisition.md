@@ -145,7 +145,7 @@ Request body schema: application/json
 | --------       | --------    | -------------    | ----------------------|
 | `sessionId`    | string      |  Yes             | The session id        |
 
-#### Body  
+#### Parameters  
 
 | Name           | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
