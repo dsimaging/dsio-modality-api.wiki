@@ -489,21 +489,22 @@ Response schema: application/json
 | >>`SHA256`       | enum                     | Type of encryption function            |
 | >`hash`          | string                   | The hash value                         |
 | `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor  |
-| >`modelName`     | string                   | Manufacturer's model name of the sensor|  | >`serialNumber`  | string                   | Sensor serial number                   |
+| >`modelName`     | string                   | Manufacturer's model name of the sensor|  
+| >`serialNumber`  | string                   | Serial number of the sensor|  
 | >`brand`         | string                   | Sensor branding information            |
 | >`family`        | string                   | Sensor product family                  |
 | >`size`          | number                   | Sensor size (0, 1, or 2)               |
 | >`width`         | number                   | Sensor width  (in pixels)              |
 | >`height`        | number                   | Sensor height (in pixels)              |
-| >`version`       | string     | Version of software running in the sensor            |
+| >`version`       | string     | Version of software running in the sensor           |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.                |
-| >`enable`       | boolean     | Enables or disables the current acquisition          |
-| >`rotation`     | number      | Amount in degrees that the sensor is rotated         |
-| >>`0`           | enum        | Anterior PA of the patient's maxilla                 |
-| >>`90`          | enum        | Bitewing on the patient's left side                  |
+| >`enable`       | boolean     | Enables or disables the current acquisition         |
+| >`rotation`     | number      | Amount in degrees that the sensor is rotated           |
+| >>`0`           | enum        | Anterior PA of the patient's maxilla               |
+| >>`90`          | enum        | Bitewing on the patient's left side             |
 | >>`180`         | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*|
-| >>`270`         | enum        | Bitewing on the patient's right side                 |
-| >`binning`      | string      | The binning mode used to acquire the image.          |
+| >>`270`         | enum        | Bitewing on the patient's right side            |
+| >`binning`      | string      | The binning mode used to acquire the image.           |
 | >>`Binned2x2`   | enum        | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.            |
 | >>`Unbinned`    | enum        | The operation of combining pixels to achieve smaller file images is not performed.   |
 | >`applyLut`     | boolean     | Apply contrast-optimizing map *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
@@ -618,26 +619,26 @@ Response schema: application/json
 | >`alg`           | string                   | Algorithm used to compute the hash     |
 | >>`MD5`          | enum                     | Type of encryption function            |
 | >>`SHA256`       | enum                     | Type of encryption function            |
-| >`hash`          | string                   | The hash value                         |
-| `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor  |
-| >`modelName`     | string                   | Manufacturer's model name of the sensor|  | >serialNumber  | string                   | Sensor serial number                   |
+| >`hash`          | string                   | The hash value                          |
+| `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor   |
+| >`modelName`     | string                   | Manufacturer's model name of the sensor|      | >`serialNumber`    | string                   | Sensor serial number                   |
 | >`brand`         | string                   | Sensor branding information            |
 | >`family`        | string                   | Sensor product family                  |
 | >`size`          | number                   | Sensor size (0, 1, or 2)               |
 | >`width`         | number                   | Sensor width  (in pixels)              |
 | >`height`        | number                   | Sensor height (in pixels)              |
-| >`version`       | string     | Version of software running in the sensor            |
+| >`version`       | string     | Version of software running in the sensor           |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.                |
-| >`enable`        | boolean     | Enables or disables the current acquisition         |
-| >`rotation`      | number      | Amount in degrees that the sensor is rotated        |
-| >>`0`            | enum        | Anterior PA of the patient's maxilla                |
-| >>`90`           | enum        | Bitewing on the patient's left side                 |
-| >>`180`          | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*      |
-| >>`270`          | enum        | Bitewing on the patient's right side                |
-| >`binning`       | string      | The binning mode used to acquire the image.         |
-| >>`Binned2x2`    | enum        | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.                                           |
-| >>`Unbinned`     | enum        | The operation of combining pixels to achieve smaller file images is not performed.    |
-| >`applyLut`      | boolean     | Apply contrast-optimizing map *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
+| >`enable`        | boolean    | Enables or disables the current acquisition         |
+| >`rotation`      | number     | Amount in degrees that the sensor is rotated           |
+| >>`0`            | enum       | Anterior PA of the patient's maxilla               |
+| >>`90`           | enum       | Bitewing on the patient's left side             |
+| >>`180`          | enum       | Anterior PA of the patient's mandible *(sensor is upside down)*      |
+| >>`270`          | enum       | Bitewing on the patient's right side            |
+| >`binning`       | string     | The binning mode used to acquire the image.           |
+| >>`Binned2x2`    | enum       | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.                                          |
+| >>`Unbinned`     | enum       | The operation of combining pixels to achieve smaller file images is not performed.    |
+| >`applyLut`      | boolean    | Apply contrast-optimizing map *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
 | `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of `AcquisitionInfo`)*.      |
 | `exposureInfo`   | string                   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.  |
 
