@@ -607,20 +607,20 @@ Response schema: application/json
 | `id`             | string                   | Id of image                          |
 | `width`          | number (integer)         | Width of image in pixels             |
 | `height`         | number (integer)         | Height of image in pixels|
-| `bitsPerPixel`   | number (integer)         | Number of bits used to represent each pixel         |
-| `bytesPerPixel`  | number (integer)         | Number of bytes required to store a pixel           |
+| `bitsPerPixel`   | number (integer)         | Number of bits used to represent each pixel              |
+| `bytesPerPixel`  | number (integer)         | Number of bytes required to store a pixel                    |
 | `pixelSizeX`     | number (float)           | Horizontal length of a pixel in mm    |
 | `pixelSizeY`     | number (float)           | Vertical length of a pixel in mm      |
 | `previewUrl`     | string                   | Url of a preview (thumbnail) image. *(This image may be compressed and resized to a smaller dimension.)*            |
-| `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.         |
-| `pixelDataUrl`   | string                   | Url to retrieve an unformatted byte stream of pixel data |
-| `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data    |
+| `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.              |
+| `pixelDataUrl`   | string                   | Url to retrieve an unformatted byte stream of pixel data      |
+| `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data         |
 | >`alg`           | string                   | Algorithm used to compute the hash     |
 | >>`MD5`          | enum                     | Type of encryption function            |
 | >>`SHA256`       | enum                     | Type of encryption function            |
 | >`hash`          | string                   | The hash value                         |
 | `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor  |
-| `modelName`     | string                   | Manufacturer's model name of the sensor |  | >`serialNumber`  | string                   | Sensor serial number                   |
+| >`modelName`     | string                   | Manufacturer's model name of the sensor|  | >serialNumber  | string                   | Sensor serial number                   |
 | >`brand`         | string                   | Sensor branding information            |
 | >`family`        | string                   | Sensor product family                  |
 | >`size`          | number                   | Sensor size (0, 1, or 2)               |
@@ -628,16 +628,16 @@ Response schema: application/json
 | >`height`        | number                   | Sensor height (in pixels)              |
 | >`version`       | string     | Version of software running in the sensor            |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.                |
-| >`enable`       | boolean     | Enables or disables the current acquisition          |
-| >`rotation`     | number      | Amount in degrees that the sensor is rotated         |
-| >>`0`           | enum        | Anterior PA of the patient's maxilla                 |
-| >>`90`          | enum        | Bitewing on the patient's left side                  |
-| >>`180`         | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*|
-| >>`270`         | enum        | Bitewing on the patient's right side                 |
-| >`binning`      | string      | The binning mode used to acquire the image.          |
-| >>`Binned2x2`   | enum        | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.            |
-| >>`Unbinned`    | enum        | The operation of combining pixels to achieve smaller file images is not performed.   |
-| >`applyLut`     | boolean     | Apply contrast-optimizing map *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
+| >`enable`        | boolean     | Enables or disables the current acquisition         |
+| >`rotation`      | number      | Amount in degrees that the sensor is rotated        |
+| >>`0`            | enum        | Anterior PA of the patient's maxilla                |
+| >>`90`           | enum        | Bitewing on the patient's left side                 |
+| >>`180`          | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*      |
+| >>`270`          | enum        | Bitewing on the patient's right side                |
+| >`binning`       | string      | The binning mode used to acquire the image.         |
+| >>`Binned2x2`    | enum        | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.                                           |
+| >>`Unbinned`     | enum        | The operation of combining pixels to achieve smaller file images is not performed.    |
+| >`applyLut`      | boolean     | Apply contrast-optimizing map *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
 | `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of `AcquisitionInfo`)*.      |
 | `exposureInfo`   | string                   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.  |
 
