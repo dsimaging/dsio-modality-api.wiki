@@ -619,7 +619,7 @@ Response schema: application/json
 | >>`MD5`          | enum                     | Type of encryption function            |
 | >>`SHA256`       | enum                     | Type of encryption function            |
 | >`hash`          | string                   | The hash value                         |
-| `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor |
+| `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor  |
 | >`modelName`     | string                   | Manufacturer's model name of the sensor|  | >`serialNumber`  | string                   | Sensor serial number                   |
 | >`brand`         | string                   | Sensor branding information            |
 | >`family`        | string                   | Sensor product family                  |
