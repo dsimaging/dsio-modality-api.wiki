@@ -13,11 +13,8 @@ This method creates an acquisition session using the supplied device. To start a
 
 `BasicAuth`
 
-### Request
 
-Request body schema: application/json
-
-#### Path Parameters
+### Path Parameters
 
 | Name           | Type        | Required?   |  Descrption               |
 | --------       | --------    | ----------- |  --------------------     |
@@ -94,11 +91,7 @@ This method retrieves information about the acquisition session.
 
 `BasicAuth`
 
-### Request
-
-Request body schema: application/json
-
-#### Path Parameter
+### Path Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
@@ -235,11 +228,8 @@ This method returns the current status of an exposure. Wait for `AcquisitionStat
 
 `BasicAuth`
 
-### Request
 
-Request body schema: application/json
-
-#### Path Parameter
+### Path Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
@@ -298,11 +288,7 @@ This method offers an alternative to polling the device for exposure status by u
 
 `BasicAuth`
 
-### Request
-
-Request body schema: application/json
-
-#### Path Parameter
+### Path Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
@@ -348,11 +334,7 @@ This method returns `acquisitionInfo` for the next exposure.
 
 `BasicAuth`
 
-### Request
-
-Request body schema: application/json
-
-#### Path Parameter
+### Path Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
@@ -451,11 +433,7 @@ This method returns detailed information, as described below, for every image ac
 
 `BasicAuth`
 
-### Request
-
-Request body schema: application/json
-
-#### Path Parameter
+### Path Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
@@ -582,11 +560,7 @@ This method returns detailed information, as described below, for a specific ima
 
 `BasicAuth`
 
-### Request
-
-Request body schema: application/json
-
-#### Path Parameters
+### Path Parameters
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
