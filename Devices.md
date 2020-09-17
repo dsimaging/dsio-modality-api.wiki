@@ -23,7 +23,7 @@ Success code: 200
 
 Response schema: application/json
 
-#### Data Model
+#### Parameters
  
 | Name           | Type                  | Description                              |
 | --------       | --------              | ---------------------------------------- |
@@ -76,7 +76,7 @@ Success code: 200
 
 Response schema: application/json
 
-#### Data Model
+#### Parameters
 
 | Name               | Type                  | Description                              |
 | --------           | --------              | ---------------------------------------- |
@@ -138,7 +138,7 @@ Success code: 200
 
 Response schema: application/json
 
-#### Data Model
+#### Parameters
 
 | Name            | Type     | Description                              |
 | --------        | -------- | ---------------------------------------- |
