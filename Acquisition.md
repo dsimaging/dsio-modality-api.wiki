@@ -620,7 +620,7 @@ Response schema: application/json
 | >>`SHA256`       | enum                     | Type of encryption function            |
 | >`hash`          | string                   | The hash value                         |
 | `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor  |
-| `modelName`     | string                   | Manufacturer's model name of the sensor|  | >`serialNumber`  | string                   | Sensor serial number                   |
+| `modelName`     | string                   | Manufacturer's model name of the sensor |  | >`serialNumber`  | string                   | Sensor serial number                   |
 | >`brand`         | string                   | Sensor branding information            |
 | >`family`        | string                   | Sensor product family                  |
 | >`size`          | number                   | Sensor size (0, 1, or 2)               |
