@@ -50,7 +50,7 @@ Response schema: application/json
 
 #### Body
 
-An object containing the acquisition `sessionid` to be used for acquisition calls.
+An object containing the acquisition `sessionid` to be used for acquisition calls. Most acquisition calls start with a path that includes the `sessionid`, as shown in the form: `acquisition/{deviceId}/{sessionId}`.
 
 | Name           | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
@@ -67,21 +67,6 @@ An object containing the acquisition `sessionid` to be used for acquisition call
   "deviceId": -987654321,
   "clientName": "OP4 Workstation"
 }
-```
-
-*Please keep in mind that most acquisition calls start with a path that includes the session ID, as shown in the form: `acquisition/{deviceId}/{sessionId}`.*
-
-Making a  `Get` call for `devices` produces the following sample response, indicating that a connected sensor is `Available` for acquisition:
-
-```
-[
-  {
-    "deviceId": -987654321,
-    "name": "Schick 33: 213402981",
-    "iconUrl": "string",
-    "status": "Available"
-  }
-]
 ```
 
 ## Get Acquisition Session
