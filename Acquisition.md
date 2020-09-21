@@ -209,6 +209,9 @@ Success code: 200 Successfully deleted session
 
 Error code: 404 Session not found
 
+#### Body 
+
+No data is returned.
 
 ## Get Acquisition Status
 
