@@ -17,7 +17,7 @@ This method creates an acquisition session using the supplied device. To start a
 
 Request body schema: application/json
 
-#### Body Parameters
+#### Parameters
 
 | Name           | Type        | Required?   |  Descrption               |
 | --------       | --------    | ----------- |  --------------------     |
@@ -50,7 +50,7 @@ Response schema: application/json
 
 #### Body
 
-An object containing the acquisition `sessionId` to be used for acquisition calls. 
+Contains the acquisition `sessionId` to be used for acquisition calls. 
 
 Most acquisition calls start with a path that includes the `sessionId`, as shown in the form: `acquisition/{deviceId}/{sessionId}`.
 
@@ -99,7 +99,7 @@ Response schema: application/json
 
 #### Body
 
-An object containing acquisition session information.
+Contains acquisition session information.
 
 | Name           | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
@@ -139,7 +139,7 @@ Request body schema: application/json
 | --------       | --------    | -------------    | ----------------------|
 | `sessionId`    | string      |  Yes             | The session id        |
 
-#### Request Body Parameters  
+#### Body   
 
 | Name           | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
@@ -391,7 +391,7 @@ Request body schema: application/json
 | --------       | --------    | -------------    | --------------------------|
 | `sessionId`    | string      |  Yes             | The session id            |
 
-#### Request Body Parameters
+#### Body
 
 | Name           | Type        | Description                                  |
 | --------       | --------    | -------------------------------------------- |
@@ -470,7 +470,7 @@ Response schema: application/json
 
 #### Body
 
-An array of objects describing acquired images where each object has the following properties.
+An array that describes the acquired images where each image has the following properties.
 
 | Name             | Type                     | Description                          |
 | --------         | --------                 | ------------------------------------ |
@@ -600,7 +600,7 @@ Response schema: application/json
 
 #### Body
 
-An object describing the image with the following properties.
+Describes the image with the following properties.
 
 | Name             | Type                     | Description                          |
 | --------         | --------                 | ------------------------------------ |
