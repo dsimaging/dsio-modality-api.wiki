@@ -23,6 +23,10 @@ Success code: 200
 
 Response schema: application/json
 
+#### Body
+
+An array of devices where each device contains the following properties.
+
 #### Parameters
  
 | Name           | Type                  | Description                              |
