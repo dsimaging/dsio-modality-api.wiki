@@ -13,8 +13,11 @@ This method creates an acquisition session using the supplied device. To start a
 
 `BasicAuth`
 
+### Request
 
-### Request Body
+Request body schema: application/json
+
+#### Request Body Parameters
 
 | Name           | Type        | Required?   |  Descrption               |
 | --------       | --------    | ----------- |  --------------------     |
@@ -145,7 +148,7 @@ Request body schema: application/json
 | --------       | --------    | -------------    | ----------------------|
 | `sessionId`    | string      |  Yes             | The session id        |
 
-#### Request Body  
+#### Request Body Parameters  
 
 | Name           | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
@@ -394,7 +397,7 @@ Request body schema: application/json
 | --------       | --------    | -------------    | --------------------------|
 | `sessionId`    | string      |  Yes             | The session id            |
 
-#### Request Body
+#### Request Body Parameters
 
 | Name           | Type        | Description                                  |
 | --------       | --------    | -------------------------------------------- |
@@ -471,7 +474,9 @@ Error code: 404 Session not found
 
 Response schema: application/json
 
-#### Body  
+#### Body
+
+An array of objects describing acquired images where each object has the following properties.
 
 | Name             | Type                     | Description                          |
 | --------         | --------                 | ------------------------------------ |
@@ -599,7 +604,9 @@ Error code: 404 Session not found
 
 Response schema: application/json
 
-#### Body     
+#### Body
+
+An object describing the image with the following properties.
 
 | Name             | Type                     | Description                          |
 | --------         | --------                 | ------------------------------------ |
