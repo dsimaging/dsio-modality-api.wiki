@@ -50,6 +50,8 @@ Response schema: application/json
 
 #### Body
 
+An object containing the acquisition `sessionid` to be used for acquisition calls.
+
 | Name           | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
 | `sessionId`    | string      | Unique id of the acquisition session     |
