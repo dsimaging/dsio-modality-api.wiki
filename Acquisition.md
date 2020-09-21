@@ -50,7 +50,7 @@ Response schema: application/json
 
 #### Body
 
-An object containing the acquisition `sessionid` to be used for acquisition calls. Most acquisition calls start with a path that includes the `sessionid`, as shown in the form: `acquisition/{deviceId}/{sessionId}`.
+An object containing the acquisition `sessionId` to be used for acquisition calls. Most acquisition calls start with a path that includes the `sessionId`, as shown in the form: `acquisition/{deviceId}/{sessionId}`.
 
 | Name           | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
