@@ -1,5 +1,17 @@
 # Overview
-The Intraoral Imaging Modality is a RESTful API that can be used to control the operation of intraoral sensors during image acquisition. The API is separated into two functional categories: 
+The Dentsply Sirona Intraoral Modality API is a RESTful API that can be used to detect and identify intraoral sensors and their USB or wireless interfaces and to initiate and manage image acquisition from those devices.
+
+The API is separated into two functional categories: 
 
 1. Devices: includes the methods for obtaining the status and information about connected sensors
 2. Images: includes the methods for creating and managing an image acquisition session.
+
+# Typical Use Cases
+
+The Dentsply Sirona Intraoral Modality API can be used for several purposes, including the following:
+
+* 	Recognize sensors that are available for image acquisition
+* 	Obtain detailed information regarding those devices
+* 	Create, control, and end image acquisition sessions
+* 	Monitor the status of exposure events
+* 	Retrieve all images, or a specific image, with extended information.
