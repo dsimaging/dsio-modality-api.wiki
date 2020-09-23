@@ -52,7 +52,7 @@ Response schema: application/json
 
 Contains the acquisition `sessionId` to be used for acquisition calls. 
 
-Most acquisition calls start with a path that includes the `sessionId`, as shown in the form: `acquisition/{deviceId}/{sessionId}`.
+Most acquisition calls start with a path that includes the `sessionId`, as shown in `acquisition/{sessionId}`.
 
 | Name           | Type        | Description                              |
 | --------       | --------    | ---------------------------------------- |
