@@ -356,7 +356,7 @@ Response schema: application/json
 | >`180`         | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*|
 | >`270`         | enum        | Bitewing on the patient's right side         |
 | `binning`      | string      | Combines pixels for a smaller file size image at lower resolution. When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution. |
-| `applyLut`     | boolean     | Apply contrast-optimizing map  *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)* |
+| `applyLut`     | boolean     | Applies or does not apply a contrast-optimizing map  *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)* |
 
 #### Example
 
@@ -402,7 +402,7 @@ Request body schema: application/json
 | >`180`         | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*|
 | >`270`         | enum        | Bitewing on the patient's right side         |
 | `binning`      | string      | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.|
-| `applyLut`     | boolean     | Apply contrast-optimizing map *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
+| `applyLut`     | boolean     | Applies or does not apply a contrast-optimizing map *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
 
 #### Example
 
