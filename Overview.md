@@ -14,6 +14,6 @@ The Dentsply Sirona Intraoral Modality API can be used for several purposes, inc
 
 * 	Recognize sensors that are available for image acquisition
 * 	Obtain detailed information regarding those devices
-* 	Create, control, and conclude image acquisition sessions
+* 	Create, control, and conclude an image acquisition session
 * 	Monitor the status of exposure events
 * 	Retrieve all images, or a specific image, with extended information.
