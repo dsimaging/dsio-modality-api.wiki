@@ -34,6 +34,7 @@ An array of devices where each device contains the following properties.
 | `deviceId`     | string                | Unique id of the device                  |
 | `name`         | string                | Descriptive name of the device           |
 | `iconUrl`      | string                | Url for an icon representing the device  |
+| `hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device  |
 | `status`       | string (DeviceStatus) | Describes the status of the device *(for additional details, please refer to  the list following this table.)*       |
 
 Device `status` can be indicated by the following:
@@ -53,6 +54,7 @@ The current status must be `Available` in order to use it for an acquisition. If
     "deviceId": -987654321,
     "name": "Schick 33: 213402981",
     "iconUrl": "string",
+    "hasSensor": "true",
     "status": "Available"
   }
 ]
@@ -123,6 +125,7 @@ Response schema: application/json
 | `deviceId`         | string                | Unique id of the device                  |
 | `name`             | string                | Descriptive name of the device           |
 | `iconUrl`          | string                | Url for an icon representing the device  |
+| `hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device  |
 | `status`           | string (DeviceStatus) | Describes the status of the device       |
 | `interfaceType`    | string                | Interface that connects the device to the system |
 | `modelName`        | string                | Manufacturer's model name of the device  |
@@ -143,6 +146,7 @@ Response schema: application/json
   "deviceId": -987654321,
   "name": "Schick 33: 213402981",
   "iconUrl": "http://example.com/api/devices/-987654321/icon.png",
+  "hasSensor": "true",
   "status": "Available",
   "interfaceType": "usb",
   "modelName": "Schick AE USB Interface",
