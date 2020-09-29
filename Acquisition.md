@@ -476,14 +476,14 @@ An array that describes the acquired images where each image has the following p
 | `id`             | string                   | Id of image                          |
 | `width`          | number (integer)         | Width of image in pixels             |
 | `height`         | number (integer)         | Height of image in pixels|
-| `bitsPerPixel`   | number (integer)         | Number of bits used to represent each pixel         |
-| `bytesPerPixel`  | number (integer)         | Number of bytes required to store a pixel               |
+| `bitsPerPixel`   | number (integer)         | Number of bits used to represent each pixel              |
+| `bytesPerPixel`  | number (integer)         | Number of bytes required to store a pixel                    |
 | `pixelSizeX`     | number (float)           | Horizontal length of a pixel in mm    |
 | `pixelSizeY`     | number (float)           | Vertical length of a pixel in mm      |
 | `previewUrl`     | string                   | Url of a preview (thumbnail) image. *(This image may be compressed and resized to a smaller dimension.)*            |
-| `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.         |
-| `pixelDataUrl`   | string                   | Url to retrieve an unformatted byte stream of pixel data |
-| `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data    |
+| `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.              |
+| `pixelDataUrl`   | string                   | Url to retrieve an unformatted byte stream of pixel data      |
+| `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data         |
 | >`alg`           | string                   | Algorithm used to compute the hash     |
 | >>`MD5`          | enum                     | Type of encryption function            |
 | >>`SHA256`       | enum                     | Type of encryption function            |
@@ -496,13 +496,13 @@ An array that describes the acquired images where each image has the following p
 | >`size`          | number                   | Sensor size (0, 1, or 2)               |
 | >`width`         | number                   | Sensor width  (in pixels)              |
 | >`height`        | number                   | Sensor height (in pixels)              |
-| >`version`       | string     | Version of software running in the sensor           |
+| >`version`       | string     | Version of software running in the sensor            |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.                |
-| >`enable`       | boolean     | Enables or disables the current acquisition         |
-| >`rotation`     | number      | Amount in degrees that the sensor is rotated           |
-| >>`0`           | enum        | Anterior PA of the patient's maxilla               |
-| >>`90`          | enum        | Bitewing on the patient's left side             |
-| >>`180`         | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*|
+| >`enable`       | boolean     | Enables or disables the current acquisition          |
+| >`rotation`     | number      | Amount in degrees that the sensor is rotated         |
+| >>`0`           | enum        | Anterior PA of the patient's maxilla                 |
+| >>`90`          | enum        | Bitewing on the patient's left side                  |
+| >>`180`         | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*            |
 | >>`270`         | enum        | Bitewing on the patient's right side            |
 | >`binning`      | string      | The binning mode used to acquire the image.           |
 | >>`Binned2x2`   | enum        | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.            |
@@ -617,15 +617,30 @@ Describes the image with the following properties.
 | >`alg`           | string                   | Algorithm used to compute the hash     |
 | >>`MD5`          | enum                     | Type of encryption function            |
 | >>`SHA256`       | enum                     | Type of encryption function            |
-| >`hash`          | string                   | The hash value                          |
-| `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor   |
-| >`modelName`     | string                   | Manufacturer's model name of the sensor|    
-| >`serialNumber`  | string                   | Serial number of the sensor| 
-| >`brand`         | string                   | Sensor branding information            |
-| >`family`        | string                   | Sensor product family                  |
-| >`size`          | number                   | Sensor size (0, 1, or 2)               |
-| >`width`         | number                   | Sensor width  (in pixels)              |
-| >`height`        | number                   | Sensor height (in pixels)              |
+| >`hash`          | string                   | The hash value                         |
+| `deviceInfo`                             | object (DeviceInfo)   | Detailed information about an intraoral device (sensor interface)  |
+| >`deviceId`     | string                | Unique id of the device                  |
+| >`name`         | string                | Descriptive name of the device           |
+| >`iconUrl`      | string                | Url for an icon representing the device  |
+| >`hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device  |
+| >`status`       | string (DeviceStatus) | Describes the status of the device. Device `status` can be indicated by the following:
+* `Available` - Device is available for an acquisition
+* `InUse` - Device is currently being used for an acquisition
+* `Unavailable` - Device is not available at this time
+* `Error` - Device encountered an unspecified error                                   |
+| >`interfaceType` | string                | Manufacturer's model name of the sensor  |   
+| >`modelName`     | string                | Manufacturer's model name of the sensor  |    
+| >`serialNumber`  | string                | Serial number of the sensor              | 
+| >`version`       | string                | Version of software running in the sensor| 
+| >`battery`       | object (BatteryInfo)  | Contains information about the current state of the battery in the device if applicable | The interface used to connect the device to the system. For example, a USB device may report usb, while a network based device may report *network*.
+| `sensorInfo`     | object (SensorInfo)   | Detailed information about the sensor   |
+| >`modelName`     | string                | Manufacturer's model name of the sensor|    
+| >`serialNumber`  | string                | Serial number of the sensor| 
+| >`brand`         | string                | Sensor branding information            |
+| >`family`        | string                | Sensor product family                  |
+| >`size`          | number                | Sensor size (0, 1, or 2)               |
+| >`width`         | number                | Sensor width  (in pixels)              |
+| >`height`        | number                | Sensor height (in pixels)              |
 | >`version`       | string     | Version of software running in the sensor           |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.                |
 | >`enable`        | boolean    | Enables or disables the current acquisition         |
