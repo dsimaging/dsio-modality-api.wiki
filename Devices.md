@@ -71,11 +71,17 @@ Subscribe to changes in the Device list using Server Sent Events (EventSource). 
 
 `BasicAuth`
 
+### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description               |
+| --------       | --------    | -------------    | --------------------------|
+| `sessionId`    | string      |  Yes             | The session id            |
+
 ### Response
 
 Success code: 200 Subscription started
 
-Session not found: 404
+Error code: 404 Session not found
 
 Response schema: text/event-stream
 
