@@ -58,6 +58,27 @@ The current status must be `Available` in order to use it for an acquisition. If
 ]
 ```
 
+
+## Subscribe to Device Events
+
+```
+GET /devices/subscribe
+```
+
+Subscribe to changes in the Device list using Server Sent Events (EventSource). The API service will send this event when a device is added, removed or changed. The event data consists of a `DeviceSummary` object indicating the device that changed. API consumers can update their own list accordingly, or retrieve an updated list of devices using the `GET /devices` method.
+
+### Authorization
+
+`BasicAuth`
+
+### Response
+
+Success code: 200 Subscription started
+
+Session not found: 404
+
+Response schema: text/event-stream
+
 ## Get Device Information
 
 `GET /devices/{deviceId}`
