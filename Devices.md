@@ -85,6 +85,12 @@ Error code: 404 Session not found
 
 Response schema: text/event-stream
 
+#### Body  
+
+| Name           | Type        | Description                                  |
+| --------       | --------    | ---------------------------------------      |
+| `data`         | object (`AcquisitionStatus`)     | Describes the state of the current exposure   |
+
 ## Get Device Information
 
 `GET /devices/{deviceId}`
