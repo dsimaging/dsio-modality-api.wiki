@@ -73,12 +73,6 @@ Subscribe to changes in the Device list using Server Sent Events (EventSource). 
 
 `BasicAuth`
 
-### Path Parameter
-
-| Parameter      | Type        |  Required?       | Description               |
-| --------       | --------    | -------------    | --------------------------|
-| `sessionId`    | string      |  Yes             | The session id            |
-
 ### Response
 
 Success code: 200 Subscription started
