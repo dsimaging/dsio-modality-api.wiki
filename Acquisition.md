@@ -19,12 +19,12 @@ Request body schema: application/json
 
 #### Parameters
 
-| Name               | Type        | Descrption                  |
-| --------           | --------    | --------------------        |
-| `deviceId`         | string      | Unique id of the device     |
-| `clientname`       | string      | Client-provided string that identifies the client that created the session.                                        |
-| `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                        |
-| `property name`    | object      |  Name of custom information |
+| Name               | Type        | Descrption                       |
+| --------           | --------    | --------------------             |
+| `deviceId`         | string      | Unique id of the device          |
+| `clientname`       | string      | Client-provided string that identifies the client that created the session.                                             |
+| `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                             |
+| `property name`    | object      |  Any name for custom information |
 
 #### Example
 
@@ -59,12 +59,13 @@ Contains the acquisition `sessionId` to be used for acquisition calls.
 
 Most acquisition calls start with a path that includes the `sessionId`, as shown in `acquisition/{sessionId}`.
 
-| Name           | Type        | Description                              |
-| --------       | --------    | ---------------------------------------- |
-| `sessionId`    | string      | Unique id of the acquisition session     |
-| `deviceId`     | string      | Unique id of the device                  |
-| `clientname`   | string      | Client-provided string that identifies the client that created the session  |
-
+| Name               | Type        | Description                              |
+| --------           | --------    | ---------------------------------------- |
+| `sessionId`        | string      | Unique id of the acquisition session     |
+| `deviceId`         | string      | Unique id of the device                  |
+| `clientname`       | string      | Client-provided string that identifies the client that created the session           |
+| `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                                     |
+| `property name`    | object      |  Any name for custom information         |
 
 #### Example
 
