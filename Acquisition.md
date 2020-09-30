@@ -66,7 +66,11 @@ Most acquisition calls start with a path that includes the `sessionId`, as shown
 {
   "sessionId": "be362e71-9c18-4f3c-a9ab-d536d7a8b4fd",
   "deviceId": -987654321,
-  "clientName": "OP4 Workstation"
+  "clientName": "OP4 Workstation",
+  "context": {
+    "property1": null,
+    "property2": null
+  }
 }
 ```
 
@@ -112,7 +116,11 @@ Contains acquisition session information.
 {
   "sessionId": "be362e71-9c18-4f3c-a9ab-d536d7a8b4fd",
   "deviceId": -987654321,
-  "clientName": "OP4 Workstation"
+  "clientName": "OP4 Workstation",
+  "context": {
+    "property1": null,
+    "property2": null
+  }
 }
 ```
 
@@ -174,9 +182,12 @@ Response schema: application/json
 
 ```
 {
-  "sessionId": "be362e71-9c18-4f3c-a9ab-d536d7a8b4fd",
   "deviceId": -987654321,
-  "clientName": "OP4 Workstation"
+  "clientName": "OP4 Workstation",
+  "context": {
+    "property1": null,
+    "property2": null
+  }
 }
 ```
 
@@ -364,7 +375,11 @@ Response schema: application/json
   "enable": true,
   "rotation": 90,
   "binning": "Unbinned",
-  "applyLut": true
+  "applyLut": true,
+  "context": {
+    "property1": null,
+    "property2": null
+  }
 }
 ```
 
@@ -410,7 +425,11 @@ Request body schema: application/json
   "enable": true,
   "rotation": 90,
   "binning": "Unbinned",
-  "applyLut": true
+  "applyLut": true,
+  "context": {
+    "property1": null,
+    "property2": null
+  }
 }
 ```
 
@@ -531,10 +550,25 @@ An array that describes the acquired images where each image has the following p
     "pixelSizeY": 0.015,
     "previewUrl": "http://example.com/api/acquisition/be362e71-9c18-4f3c-a9ab-d536d7a8b4fd/images/160c98f9-d188-4118-94c4-697161fd5caf/preview.jpg",
     "imageUrl": "http://example.com/api/acquisition/be362e71-9c18-4f3c-a9ab-d536d7a8b4fd/images/160c98f9-d188-4118-94c4-697161fd5caf/image.png",
-    "pixelDataUrl": "http://example.com/api/acquisition/be362e71-9c18-4f3c-a9ab-d536d7a8b4fd/images/160c98f9-d188-4118-94c4-697161fd5caf/pixels",
     "pixelHash": {
       "alg": "MD5",
       "hash": "536c36b632ea8256a50ec6396d4e7ea3"
+    },
+    "deviceInfo": {
+      "deviceId": -987654321,
+      "name": "Schick 33: 213402981",
+      "iconUrl": "http://example.com/api/devices/-987654321/icon.png",
+      "hasSensor": true,
+      "status": "Available",
+      "interfaceType": "usb",
+      "modelName": "Schick AE USB Interface",
+      "serialNumber": "34-05921813233",
+      "version": 1.2,
+      "battery": {
+        "hasBattery": true,
+        "percentRemaining": 78,
+        "level": "Good"
+      }
     },
     "sensorInfo": {
       "modelName": "Schick 33",
@@ -544,13 +578,18 @@ An array that describes the acquired images where each image has the following p
       "size": 2,
       "width": 2400,
       "height": 1708,
+      "supportsBinning": true,
       "version": 0.15
     },
     "acquisitionInfo": {
       "enable": true,
       "rotation": 90,
       "binning": "Unbinned",
-      "applyLut": true
+      "applyLut": true,
+      "context": {
+        "property1": null,
+        "property2": null
+      }
     },
     "lutInfo": {
       "gamma": 2.3,
@@ -561,6 +600,8 @@ An array that describes the acquired images where each image has the following p
       "maximumGray": 418
     },
     "exposureInfo": {
+      "min": -1,
+      "max": 1,
       "low": -0.5,
       "high": 0.5,
       "optimum": 0,
