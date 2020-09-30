@@ -3,7 +3,7 @@ This category refers to  one or more devices that are managed by the modality se
 
 In most use cases, the modality service may only need to expose a single device. Even a network device like the Schick WiFi can implement the service and expose itself as the one and only device. In another scenario, several devices may be managed by the service. For example, a PC workstation can have more than one USB remote connected and each USB remote would be exposed.
 
-The following methods, listed  and described below, provide extended information on the connected device, its status, and availability.
+The following methods, listed  and described below, provide extended information on the connected device, its status and availability.
 
 ## Get All Devices
 
