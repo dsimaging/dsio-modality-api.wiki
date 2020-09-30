@@ -25,7 +25,7 @@ Response schema: application/json
 
 #### Body
 
-An array of devices where each device contains the following properties.
+Returns a summary list of the devices that this service currently provides.
 
 #### Parameters
  
