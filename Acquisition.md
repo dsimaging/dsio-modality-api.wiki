@@ -24,7 +24,7 @@ Request body schema: application/json
 | `deviceId`         | string      | Unique id of the device          |
 | `clientname`       | string      | Client-provided string that identifies the client that created the session.                                             |
 | `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                             |
-| `property name`    | object      |  Any name for custom information |
+| >`property name`    | object      |  Any name for custom information |
 
 #### Example
 
@@ -65,7 +65,7 @@ Most acquisition calls start with a path that includes the `sessionId`, as shown
 | `deviceId`         | string      | Unique id of the device                  |
 | `clientname`       | string      | Client-provided string that identifies the client that created the session           |
 | `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                                     |
-| `property name`    | object      |  Any name for custom information         |
+| >`property name`    | object      |  Any name for custom information         |
 
 #### Example
 
