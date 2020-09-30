@@ -17,7 +17,7 @@ This method creates an acquisition session using the supplied device. To start a
 
 Request body schema: application/json
 
-#### Parameters
+#### Body
 
 | Name               | Type        | Descrption                       |
 | --------           | --------    | --------------------             |
