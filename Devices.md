@@ -119,17 +119,17 @@ Response schema: application/json
 | `deviceId`         | string                | Unique id of the device                  |
 | `name`             | string                | Descriptive name of the device           |
 | `iconUrl`          | string                | Url for an icon representing the device  |
-| `hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device  |
-| `status`           | string (DeviceStatus) | Describes the status of the device       |
-| `interfaceType`    | string                | Interface that connects the device to the system |
+| `hasSensor`        | boolean               | Flag indicating if a sensor is connected to this device          |
+| >`status`          | string (DeviceStatus) | Describes the status of the device. Device `status` can be indicated by the following: `Available` - device is available for an acquisition;  `InUse` - device is currently being used for an acquisition; `Unavailable` - device is not available at this time, and `Error` - device encountered an unspecified error                |
+| `interfaceType`    | string                | Interface that connects the device to the system               |
 | `modelName`        | string                | Manufacturer's model name of the device  |
 | `serialNumber`     | string                | Serial number of the device              |
 | `version`          | string                | Version of software running in the device|
 | `battery`          | object (BatteryInfo)  | Current battery status (if applicable)   |
-| >`hasbattery`      | boolean               | Flag indicating if the device is battery-powered   |
+| >`hasbattery`      | boolean               | Flag indicating if the device is battery-powered              |
 | >`percentRemaining`| number (float)        | Number in the range 0-100 indicating the percentage of battery power remaining |
 | >`level`           | string                | Coarse description of the battery power level. May be used to update a color scheme in the user interface.   |
-| >>`Low`            | enum                  | Battery level is low and should be recharged |
+| >>`Low`            | enum                  | Battery level is low and should be recharged            |
 | >>`Good`           | enum                  | Battery level is sufficient              |
 | >>`Full`           | enum                  | Battery level was recharged recently     |
 
