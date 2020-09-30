@@ -131,7 +131,7 @@ Response schema: application/json
 | >`level`           | string                | Coarse description of the battery power level. May be used to update a color scheme in the user interface.   |
 | >>`Low`            | enum                  | Battery level is low and should be recharged            |
 | >>`Good`           | enum                  | Battery level is sufficient              |
-| >>`Full`           | enum                  | Battery level was recharged recently     |
+| >>`Full`           | enum                  | Battery was recharged recently     |
 
 #### Example
 
