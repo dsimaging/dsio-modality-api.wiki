@@ -158,7 +158,7 @@ Response schema: application/json
 
 `GET /devices/{deviceId}/sensor`
 
-This method returns extended information about the connected sensor.
+This method returns extended information about the connected sensor. An empty response indicates that no sensor is connected.
 
 ### Authorization
 
