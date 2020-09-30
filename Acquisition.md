@@ -65,7 +65,7 @@ Most acquisition calls start with a path that includes the `sessionId`, as shown
 | `deviceId`         | string      | Unique id of the device                  |
 | `clientname`       | string      | Client-provided string that identifies the client that created the session           |
 | `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                                     |
-| >`property name`   | any         |  Name for custom information         |
+| >`property name`   | any         |  Name for custom information             |
 
 #### Example
 
@@ -111,11 +111,14 @@ Response schema: application/json
 
 Contains acquisition session information.
 
-| Name           | Type        | Description                              |
-| --------       | --------    | ---------------------------------------- |
-| `sessionId`    | string      | Unique id of the acquisition session     |
-| `deviceId`     | string      | Unique id of the device                  |
-| `clientname`   | string      | Client-provided string that identifies the client that created the session  |
+| Name               | Type        | Description                              |
+| --------           | --------    | ---------------------------------------- |
+| `sessionId`        | string      | Unique id of the acquisition session     |
+| `deviceId`         | string      | Unique id of the device                  |
+| `clientname`       | string      | Client-provided string that identifies the client that created the session  |
+| `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                                     |
+| >`property name`   | any         |  Name for custom information             |
+
 
 #### Example
 
@@ -155,10 +158,13 @@ Request body schema: application/json
 
 #### Body   
 
-| Name           | Type        | Description                              |
-| --------       | --------    | ---------------------------------------- |
-| `deviceId`     | string      | Unique id of the device                  |
-| `clientname`   | string      | Client-provided string that identifies the client that created the session  |
+| Name               | Type        | Description                              |
+| --------           | --------    | ---------------------------------------- |
+| `deviceId`         | string      | Unique id of the device                  |
+| `clientname`       | string      | Client-provided string that identifies the client that created the session  |
+| `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                                     |
+| >`property name`   | any         |  Name for custom information             |
+
 
 #### Example
 
@@ -179,11 +185,14 @@ Response schema: application/json
 
 #### Body  
 
-| Name           | Type        | Description                              |
-| --------       | --------    | ---------------------------------------- |
-| `sessionId`    | string      | Unique id of the acquisition session     |
-| `deviceId`     | string      | Unique id of the device                  |
-| `clientname`   | string      | Client-provided string that identifies the client that created the session  |
+| Name               | Type        | Description                              |
+| --------           | --------    | ---------------------------------------- |
+| `sessionId`        | string      | Unique id of the acquisition session     |
+| `deviceId`         | string      | Unique id of the device                  |
+| `clientname`       | string      | Client-provided string that identifies the client that created the session  |
+| `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                                     |
+| >`property name`   | any         |  Name for custom information             |
+
 
 #### Example
 
