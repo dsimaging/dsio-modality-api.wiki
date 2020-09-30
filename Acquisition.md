@@ -374,16 +374,18 @@ Response schema: application/json
 
 #### Body  
 
-| Name           | Type        | Description                                  |
-| --------       | --------    | -------------------------------------------- |
-| `enable`       | boolean     | Enables or disables the current acquisition  |
-| `rotation`     | number      | Amount in degrees that the sensor is rotated |
-| >`0`           | enum        | Anterior PA of the patient's maxilla         |
-| >`90`          | enum        | Bitewing on the patient's left side          |
-| >`180`         | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*|
-| >`270`         | enum        | Bitewing on the patient's right side         |
-| `binning`      | string      | Combines pixels for a smaller file size image at lower resolution. When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution. |
-| `applyLut`     | boolean     | Applies or does not apply a contrast-optimizing map.  *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)* |
+| Name            | Type        | Description                                  |
+| --------        | --------    | -------------------------------------------- |
+| `enable`        | boolean     | Enables or disables the current acquisition  |
+| `rotation`      | number      | Amount in degrees that the sensor is rotated |
+| >`0`            | enum        | Anterior PA of the patient's maxilla         |
+| >`90`           | enum        | Bitewing on the patient's left side          |
+| >`180`          | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*            |
+| >`270`          | enum        | Bitewing on the patient's right side         |
+| `binning`       | string      | Combines pixels for a smaller file size image at lower resolution. When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution. |
+| `applyLut`      | boolean     | Applies or does not apply a contrast-optimizing map.  *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)* |
+| `context`       | object      |  An arbitrary object that can be used to store custom information about an acquisition session. This data will be available in the `ImageInfo.acquisitionInfo` property of the resulting image.                    |
+| >`property name` | any        |  Name for custom information                  |
 
 #### Example
 
