@@ -19,17 +19,23 @@ Request body schema: application/json
 
 #### Parameters
 
-| Name           | Type        | Required?   |  Descrption               |
-| --------       | --------    | ----------- |  --------------------     |
-| `deviceId`     | string      | Yes         |  Unique id of the device  |
-| `clientname`   | string      | Yes         |  Client-provided string that identifies the client that created the session |
+| Name               | Type        | Descrption                  |
+| --------           | --------    | --------------------        |
+| `deviceId`         | string      | Unique id of the device     |
+| `clientname`       | string      | Client-provided string that identifies the client that created the session.                                        |
+| `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                        |
+| `property name`    | object      |  Name of custom information |
 
 #### Example
 
 ```
 {
   "deviceId": -987654321,
-  "clientName": "OP4 Workstation"
+  "clientName": "OP4 Workstation",
+  "context": {
+    "property1": null,
+    "property2": null
+  }
 }
 ```
 
