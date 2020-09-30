@@ -632,9 +632,9 @@ Describes the image with the following properties.
 | >>`hasBattery`           | boolean       | Flag indicating if the device is battery powered | 
 | >>`percentRemaining`     | number        | A number in the range 0-100 indicating the percentage of battery power remaining | 
 | >>`level`        | string                | A coarse description of the battery power level. May be used to update a color scheme in the user interface. | 
-| >>>`Low`         | enum     | The battery level is low and should be recharged.    | 
-| >>>`Good`        | enum     | The battery level is sufficient.                     | 
-| >>>`Full`        | enum     | The battery was recently recharged.                  | 
+| ->>`Low`         | enum     | The battery level is low and should be recharged.    | 
+| ->>`Good`        | enum     | The battery level is sufficient.                     | 
+| ->>`Full`        | enum     | The battery was recently recharged.                  | 
 | `sensorInfo`     | object (SensorInfo)   | Detailed information about the sensor   |
 | >`modelName`     | string                | Manufacturer's model name of the sensor |    
 | >`serialNumber`  | string                | Serial number of the sensor             | 
