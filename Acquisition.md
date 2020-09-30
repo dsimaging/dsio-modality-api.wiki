@@ -508,7 +508,7 @@ An array that describes the acquired images where each image has the following p
 | >>`Binned2x2`   | enum        | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.            |
 | >>`Unbinned`    | enum        | The operation of combining pixels to achieve smaller file images is not performed.   |
 | >`applyLut`     | boolean     | Apply contrast-optimizing map *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
-| `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of `AcquisitionInfo`)*. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation.            |
+| `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of `AcquisitionInfo`)*. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation.      |
 | >`gamma`          | number (double)          | Gamma value used in map |
 | >`slope`          | number (double)          | Slope value used in map |
 | >`offset`         | number (double)          | Offset value used in map |
@@ -623,7 +623,7 @@ Describes the image with the following properties.
 | >`name`         | string                | Descriptive name of the device           |
 | >`iconUrl`      | string                | Url for an icon representing the device  |
 | >`hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device  |
-| >`status`       | string (DeviceStatus) | Describes the status of the device. Device `status` can be indicated by the following: `Available` - Device is available for an acquisition;  `InUse` - Device is currently being used for an acquisition; `Unavailable` - Device is not available at this time, and `Error` - Device encountered an unspecified error              |
+| >`status`       | string (DeviceStatus) | Describes the status of the device. Device `status` can be indicated by the following: `Available` - device is available for an acquisition;  `InUse` - device is currently being used for an acquisition; `Unavailable` - device is not available at this time, and `Error` - device encountered an unspecified error              |
 | >`interfaceType` | string                | Manufacturer's model name of the sensor  |   
 | >`modelName`     | string                | Manufacturer's model name of the sensor  |    
 | >`serialNumber`  | string                | Serial number of the sensor              | 
@@ -643,7 +643,7 @@ Describes the image with the following properties.
 | >`rotation`      | number     | Amount in degrees that the sensor is rotated           |
 | >>`0`            | enum       | Anterior PA of the patient's maxilla               |
 | >>`90`           | enum       | Bitewing on the patient's left side                |
-| >>`180`          | enum       | Anterior PA of the patient's mandible *(sensor is upside down)*      |
+| >>`180`          | enum       | Anterior PA of the patient's mandible *(sensor is upside down)*             |
 | >>`270`          | enum       | Bitewing on the patient's right side               |
 | >`binning`       | string     | The binning mode used to acquire the image.        |
 | >>`Binned2x2`    | enum       | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.                                          |
