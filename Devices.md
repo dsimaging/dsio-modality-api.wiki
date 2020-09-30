@@ -11,7 +11,7 @@ The following methods, listed  and described below, provide extended information
 
 ### Description
 
-This method returns a summary list of the devices that this service currently provides, including their availability.
+Returns a summary list of the devices that this service currently provides, including their availability.
 
 ### Authorization
 
@@ -24,10 +24,6 @@ Success code: 200
 Response schema: application/json
 
 #### Body
-
-Returns a summary list of the devices that this service currently provides.
-
-#### Parameters
  
 | Name           | Type                  | Description                              |
 | --------       | --------              | ---------------------------------------- |
@@ -94,7 +90,7 @@ Response schema: text/event-stream
 
 `GET /devices/{deviceId}`
 
-This method returns information about the connected device.
+Returns information about the connected device.
 
 ### Authorization
 
@@ -112,7 +108,7 @@ Success code: 200
 
 Response schema: application/json
 
-#### Parameters
+#### Body
 
 | Name               | Type                  | Description                              |
 | --------           | --------              | ---------------------------------------- |
@@ -158,7 +154,7 @@ Response schema: application/json
 
 `GET /devices/{deviceId}/sensor`
 
-This method returns extended information about the connected sensor. An empty response indicates that no sensor is connected.
+Returns extended information about the connected sensor. An empty response indicates that no sensor is connected.
 
 ### Authorization
 
@@ -176,7 +172,7 @@ Success code: 200
 
 Response schema: application/json
 
-#### Parameters
+#### Body
 
 | Name            | Type     | Description                              |
 | --------        | -------- | ---------------------------------------- |
