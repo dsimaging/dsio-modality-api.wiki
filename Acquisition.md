@@ -355,7 +355,7 @@ Response schema: application/json
 | >`180`         | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*|
 | >`270`         | enum        | Bitewing on the patient's right side         |
 | `binning`      | string      | Combines pixels for a smaller file size image at lower resolution. When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution. |
-| `applyLut`     | boolean     | Applies or does not apply a contrast-optimizing map  *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)* |
+| `applyLut`     | boolean     | Applies or does not apply a contrast-optimizing map.  *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)* |
 
 #### Example
 
@@ -401,7 +401,7 @@ Request body schema: application/json
 | >`180`         | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*|
 | >`270`         | enum        | Bitewing on the patient's right side         |
 | `binning`      | string      | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.|
-| `applyLut`     | boolean     | Applies or does not apply a contrast-optimizing map *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
+| `applyLut`     | boolean     | Applies or does not apply a contrast-optimizing map. *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
 
 #### Example
 
@@ -429,7 +429,7 @@ Response body schema: application/json
 | >`180`         | enum        | Anterior PA of the patient's mandible *(sensor is upside down)*|
 | >`270`         | enum        | Bitewing on the patient's right side         |
 | `binning`      | string      | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.|
-| `applyLut`     | boolean     | Applies or does not apply a contrast-optimizing map *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
+| `applyLut`     | boolean     | Applies or does not apply a contrast-optimizing map. *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
 
 #### Example
 
@@ -507,7 +507,7 @@ An array that describes the acquired images where each image has the following p
 | >`binning`      | string      | The binning mode used to acquire the image.           |
 | >>`Binned2x2`   | enum        | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.            |
 | >>`Unbinned`    | enum        | The operation of combining pixels to achieve smaller file images is not performed.   |
-| >`applyLut`     | boolean     | Apply contrast-optimizing map *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
+| >`applyLut`     | boolean     | Apply contrast-optimizing map. *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
 | `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of `AcquisitionInfo`)*. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation.      |
 | >`gamma`          | number (double)          | Gamma value used in map |
 | >`slope`          | number (double)          | Slope value used in map |
@@ -654,59 +654,79 @@ Describes the image with the following properties.
 | >`binning`       | string     | The binning mode used to acquire the image.        |
 | >>`Binned2x2`    | enum       | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.                                          |
 | >>`Unbinned`     | enum       | The operation of combining pixels to achieve smaller file images is not performed.    |
-| >`applyLut`      | boolean    | Apply contrast-optimizing map *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
+| >`applyLut`      | boolean    | Apply contrast-optimizing map. *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
 | `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of `AcquisitionInfo`)*.      |
 | `exposureInfo`   | string                   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.  |
 
 #### Example
 
 ```
-[
-  {
-    "id": "160c98f9-d188-4118-94c4-697161fd5caf",
+{
+  "id": "160c98f9-d188-4118-94c4-697161fd5caf",
+  "width": 2400,
+  "height": 1708,
+  "bitsPerPixel": 12,
+  "bytesPerPixel": 2,
+  "pixelSizeX": 0.015,
+  "pixelSizeY": 0.015,
+  "previewUrl": "http://example.com/api/acquisition/be362e71-9c18-4f3c-a9ab-d536d7a8b4fd/images/160c98f9-d188-4118-94c4-697161fd5caf/preview.jpg",
+  "imageUrl": "http://example.com/api/acquisition/be362e71-9c18-4f3c-a9ab-d536d7a8b4fd/images/160c98f9-d188-4118-94c4-697161fd5caf/image.png",
+  "pixelHash": {
+    "alg": "MD5",
+    "hash": "536c36b632ea8256a50ec6396d4e7ea3"
+  },
+  "deviceInfo": {
+    "deviceId": -987654321,
+    "name": "Schick 33: 213402981",
+    "iconUrl": "http://example.com/api/devices/-987654321/icon.png",
+    "hasSensor": true,
+    "status": "Available",
+    "interfaceType": "usb",
+    "modelName": "Schick AE USB Interface",
+    "serialNumber": "34-05921813233",
+    "version": 1.2,
+    "battery": {
+      "hasBattery": true,
+      "percentRemaining": 78,
+      "level": "Good"
+    }
+  },
+  "sensorInfo": {
+    "modelName": "Schick 33",
+    "serialNumber": 213402981,
+    "brand": "Schick",
+    "family": "Synergy",
+    "size": 2,
     "width": 2400,
     "height": 1708,
-    "bitsPerPixel": 12,
-    "bytesPerPixel": 2,
-    "pixelSizeX": 0.015,
-    "pixelSizeY": 0.015,
-    "previewUrl": "http://example.com/api/acquisition/be362e71-9c18-4f3c-a9ab-d536d7a8b4fd/images/160c98f9-d188-4118-94c4-697161fd5caf/preview.jpg",
-    "imageUrl": "http://example.com/api/acquisition/be362e71-9c18-4f3c-a9ab-d536d7a8b4fd/images/160c98f9-d188-4118-94c4-697161fd5caf/image.png",
-    "pixelDataUrl": "http://example.com/api/acquisition/be362e71-9c18-4f3c-a9ab-d536d7a8b4fd/images/160c98f9-d188-4118-94c4-697161fd5caf/pixels",
-    "pixelHash": {
-      "alg": "MD5",
-      "hash": "536c36b632ea8256a50ec6396d4e7ea3"
-    },
-    "sensorInfo": {
-      "modelName": "Schick 33",
-      "serialNumber": 213402981,
-      "brand": "Schick",
-      "family": "Synergy",
-      "size": 2,
-      "width": 2400,
-      "height": 1708,
-      "version": 0.15
-    },
-    "acquisitionInfo": {
-      "enable": true,
-      "rotation": 90,
-      "binning": "Unbinned",
-      "applyLut": true
-    },
-    "lutInfo": {
-      "gamma": 2.3,
-      "slope": 65535,
-      "offset": 0,
-      "totalGrays": 4096,
-      "minimumGray": 3612,
-      "maximumGray": 418
-    },
-    "exposureInfo": {
-      "low": -0.5,
-      "high": 0.5,
-      "optimum": 0,
-      "value": -0.24723
+    "supportsBinning": true,
+    "version": 0.15
+  },
+  "acquisitionInfo": {
+    "enable": true,
+    "rotation": 90,
+    "binning": "Unbinned",
+    "applyLut": true,
+    "context": {
+      "property1": null,
+      "property2": null
     }
+  },
+  "lutInfo": {
+    "gamma": 2.3,
+    "slope": 65535,
+    "offset": 0,
+    "totalGrays": 4096,
+    "minimumGray": 3612,
+    "maximumGray": 418
+  },
+  "exposureInfo": {
+    "min": -1,
+    "max": 1,
+    "low": -0.5,
+    "high": 0.5,
+    "optimum": 0,
+    "value": -0.24723
   }
-]
+}
 ```
