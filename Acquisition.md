@@ -686,7 +686,7 @@ Describes the image with the following properties.
 | >`name`         | string                | Descriptive name of the device           |
 | >`iconUrl`      | string                | Url for an icon representing the device  |
 | >`hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device  |
-| >`status`       | string (DeviceStatus) | Describes the status of the device. Device `status` can be indicated by the following: <ul><li>`Available` - device is available for an acquisition; <li>`InUse` - device is currently being used for an acquisition; <li>`Unavailable` - device is not available at this time, and <li>`Error` - device encountered an unspecified error.</ul>              |
+| >`status`       | string (DeviceStatus) | Describes the status of the device. Device `status` can be indicated by the following: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>              |
 | >`interfaceType` | string                | Manufacturer's model name of the sensor  |   
 | >`modelName`     | string                | Manufacturer's model name of the sensor  |    
 | >`serialNumber`  | string                | Serial number of the sensor              | 
