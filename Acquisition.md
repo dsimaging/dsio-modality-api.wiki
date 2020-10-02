@@ -247,10 +247,11 @@ GET /acquisition/{sessionId}/status
 
 This method returns the current status of an exposure. Wait for `AcquisitionStatus` to report whether the sensor is waiting for an exposure (`Ready`) or if an exposure has taken place. 
 
+*Please note that the frequency of calls to `Get Acquisition Status` may result in some states being missed, although this is relatively unimportant as the `AcquisitionStatus` will update with new values when the exposure is completed.*
+
 ### Authorization
 
 `BasicAuth`
-
 
 ### Path Parameter
 
@@ -285,8 +286,6 @@ Response schema: application/json
 | >`NewImage`           | enum | An exposure has just completed and a new image is available.              |
 | `lastImageId`         | string  | The id of the most recent image acquired. This property will be updated when an image is acquired and the state transitions to `NewImage`.             |
 | `totalImages`         | number | The total number of images acquired so far in this session. This property will be updated when an image is acquired and the state transitions to `NewImage`.          |
-
-*Please note that the frequency of calls to `Get Acquisition Status` may result in some states being missed, although this is relatively unimportant as the `AcquisitionStatus` will update with new values when the exposure is completed.*
 
 #### Example
 
