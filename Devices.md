@@ -31,14 +31,7 @@ Response schema: application/json
 | `name`         | string                | Descriptive name of the device           |
 | `iconUrl`      | string                | Url for an icon representing the device  |
 | `hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device  |
-| `status`       | string (DeviceStatus) | Describes the status of the device *(for additional details, please refer to  the list following this table.)*       |
-
-Device `status` can be indicated by the following:
-
-* `Available` - Device is available for an acquisition
-* `InUse` - Device is currently being used for an acquisition
-* `Unavailable` - Device is not available at this time
-* `Error` - Device encountered an unspecified error
+| `status`       | string (DeviceStatus) | Describes the status of the device. Device `status` can be indicated by the following: `Available` - device is available for an acquisition;  `InUse` - device is currently being used for an acquisition; `Unavailable` - device is not available at this time, and `Error` - device encountered an unspecified error       |
 
 The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.
 
