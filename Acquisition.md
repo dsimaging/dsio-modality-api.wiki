@@ -492,7 +492,7 @@ An array that describes the acquired images where each image has the following p
 | >`size`          | number                   | Sensor size (0, 1, or 2)               |
 | >`width`         | number                   | Sensor width  (in pixels)              |
 | >`height`        | number                   | Sensor height (in pixels)              |
-| >`supportsBinning`| boolean                 | Flag indicating if the sensor supports Binning (see `AcquisitionInfo`)           |
+| >`supportsBinning`| boolean                 | Flag indicating if the sensor supports Binning (see `AcquisitionInfo`) |
 | >`version`       | string     | Version of software running in the sensor            |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.                |
 | >`enable`        | boolean    | Enables or disables the current acquisition. *Please note that a client may enable acquisition, but the device may not be ready or able to perform an acquisition (i.e., no sensor connected). See `AcquisitionStatus` to determine exposure readiness.*            |
@@ -502,7 +502,7 @@ An array that describes the acquired images where each image has the following p
 | >>`Unbinned`    | enum        | The operation of combining pixels to achieve smaller file images is not performed.   |
 | >`applyLut`     | boolean     | Apply contrast-optimizing map. When this value is `true`, the image will be enhanced with a nonlinear map described by `LutInfo`.     |
 | >`context`       | object     |  An arbitrary object that can be used to store custom information about an acquisition session. This data will be available in the `ImageInfo.acquisitionInfo` property of the resulting image.                    |
-| `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of `AcquisitionInfo`)*. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation.      |
+| `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation *(please refer to the `applyLut` property of `AcquisitionInfo`)*. |
 | >`gamma`          | number (double)          | Gamma value used in map |
 | >`slope`          | number (double)          | Slope value used in map |
 | >`offset`         | number (double)          | Offset value used in map |
@@ -663,7 +663,7 @@ Describes the image with the following properties.
 | >`binning`       | string     | The binning mode used to acquire the image.        |
 | >>`Binned2x2`    | enum       | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.                                          |
 | >>`Unbinned`     | enum       | The operation of combining pixels to achieve smaller file images is not performed.    |
-| >`applyLut`      | boolean    | Apply contrast-optimizing map. When this value is `true`, the image will be enhanced with a nonlinear map described by `LutInfo`.     |
+| >`applyLut`      | boolean    | Describes the lookup table (LUT) mapping applied to an image. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation *(please refer to the `applyLut` property of `AcquisitionInfo`)*.     |
 | >`context`       | object      |  An arbitrary object that can be used to store custom information about an acquisition session. This data will be available in the `ImageInfo.acquisitionInfo` property of the resulting image.                    |
 | `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of `AcquisitionInfo`)*.      |
 | `exposureInfo`   | string                   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.  |
