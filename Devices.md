@@ -170,6 +170,7 @@ Response schema: application/json
 | `size`          | number   | Sensor size (0, 1, or 2)                 |
 | `width`         | number   | Sensor width  (in pixels)                |
 | `height`        | number   | Sensor height (in pixels)                |
+| `supportsBinning`  | boolean   | Flag indicating if the sensor supports Binning (see `AcquisitionInfo`)           |
 | `version`       | string   | Version of software running in the sensor|
 
 #### Example
@@ -183,6 +184,7 @@ Response schema: application/json
   "size": 2,
   "width": 2400,
   "height": 1708,
+  "supportsBinning": true,
   "version": 0.15
 }
 ```
