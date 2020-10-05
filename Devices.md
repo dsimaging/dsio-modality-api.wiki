@@ -1,8 +1,6 @@
 # Devices
 This category refers to  one or more devices that are managed by the modality service. Each device represents the combination of a control unit (for example, a USB remote or WiFi interface) and an optionally connected and interchangeable sensor (for example, a Schick or Xios sensor). When we say *optionally* we mean that the sensor can be changed for another sensor without the need for the modality to describe a different device.
 
-In most use cases, the modality service may only need to expose a single device. Even a network device like the Intraoral Sensor Wallbox can implement the service and expose itself as the one and only device. In another scenario, several devices may be managed by the service. For example, a PC workstation can have more than one USB remote connected and each USB remote would be exposed.
-
 The following methods, listed  and described below, provide extended information on the connected device, its status and availability.
 
 ## Get All Devices
@@ -64,8 +62,6 @@ Subscribe to changes in the Device list using Server Sent Events (EventSource). 
 
 Success code: 200 Subscription started
 
-Error code: 404 Session not found
-
 Response schema: text/event-stream
 
 #### Body  
@@ -73,9 +69,9 @@ Response schema: text/event-stream
 | Name           | Type        | Description                                       |
 | --------       | --------    | ---------------------------------------           |
 | `data`         | object      | Describes changes in connected devices            |
-| >`added`       | object (DeviceSummary) | Summary information about a device     |
-| >`removed`     | object (DeviceSummary) | Summary information about a device     |
-| >`changed`     | object (DeviceSummary) | Summary information about a device     |
+| >`added`       | object (DeviceSummary) | Summary information about a device that was just added.     |
+| >`removed`     | object (DeviceSummary) | Summary information about a device that was just removed.    |
+| >`changed`     | object (DeviceSummary) | Summary information about a device that has was changed.    |
 
 ## Get Device Information
 
