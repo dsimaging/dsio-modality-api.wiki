@@ -272,18 +272,7 @@ Response schema: application/json
 | Name                  | Type        | Description                                  |
 | --------              | --------    | ---------------------------------------      |
 | `ready`               | boolean     | Indicates exposure readiness of the sensor. Use this property to update the user with information regarding exposure readiness.       |
-| `state`               | string      | The state of the current exposure.           |
-| >`Error`              | enum | An error has occurred and acquisition is unavailable.|
-| >`LowBattery`         | enum | The device has insufficient power and must be recharged. | >`InsufficientStorage`| enum | Not enough storage is available for the next exposure.|
-| >`NoHardware`         | enum | The device is no longer detected or is no longer connected.              |
-| >`NoSensor`           | enum | No sensor is connected to the device.                 |                      
-| >`Initializing`       | enum | The device is initializing the sensor and preparing for an exposure.            |
-| >`NoAcquisitionInfo`  | enum | The initial state in preparation for, and transition to, image exposure.         |
-| >`Ready`              | enum | The device is ready for an exposure.                |
-| >`Reading`            | enum | An exposure occurred and the sensor is being read.  |
-| >`Processing`         | enum | The device is processing image data received from the sensor.                 |
-| >`Storing`            | enum | The device is storing image data.                   |
-| >`NewImage`           | enum | An exposure has just completed and a new image is available.              |
+| `state`               | string      | The state of the current exposure. <ul><li>`Error` - An error has occurred and acquisition is unavailable. <li>`LowBattery` - The device has insufficient power and must be recharged. <li>`InsufficientStorage` - Not enough storage is available for the next exposure. <li>`NoHardware` - The device is no longer detected or is no longer connected. <li>`NoSensor` - No sensor is connected to the device. <li>`Initializing` - The device is initializing the sensor and preparing for an exposure. <li>`NoAcquisitionInfo` - The initial state in preparation for, and transition to, image exposure. <li>`Ready` - The device is ready for an exposure. <li>`Reading` - An exposure occurred and the sensor is being read. <li>`Processing` - The device is processing image data received from the sensor. <li>`Storing` - The device is storing image data. <li>`NewImage` - An exposure has just completed and a new image is available. </ul>
 | `lastImageId`         | string  | The id of the most recent image acquired. This property will be updated when an image is acquired and the state transitions to `NewImage`.             |
 | `totalImages`         | number | The total number of images acquired so far in this session. This property will be updated when an image is acquired and the state transitions to `NewImage`.          |
 
