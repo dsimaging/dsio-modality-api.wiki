@@ -498,6 +498,7 @@ An array that describes the acquired images where each image has the following p
 | >`size`          | number                   | Sensor size (0, 1, or 2)               |
 | >`width`         | number                   | Sensor width  (in pixels)              |
 | >`height`        | number                   | Sensor height (in pixels)              |
+| >`supportsBinning`| boolean                 | Flag indicating if the sensor supports Binning            |
 | >`version`       | string     | Version of software running in the sensor            |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.                |
 | >`enable`       | boolean     | Enables or disables the current acquisition          |
@@ -665,6 +666,7 @@ Describes the image with the following properties.
 | >`size`          | number                | Sensor size (0, 1, or 2)                |
 | >`width`         | number                | Sensor width  (in pixels)               |
 | >`height`        | number                | Sensor height (in pixels)               |
+| >`supportsBinning`| boolean                 | Flag indicating if the sensor supports Binning            |
 | >`version`       | string     | Version of software running in the sensor          |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.              |
 | >`enable`        | boolean    | Enables or disables the current acquisition        |
