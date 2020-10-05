@@ -474,7 +474,6 @@ An array that describes the acquired images where each image has the following p
 | `pixelSizeY`     | number (float)           | Vertical length of a pixel in mm      |
 | `previewUrl`     | string                   | Url of a preview (thumbnail) image. *(This image may be compressed and resized to a smaller dimension.)*            |
 | `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.              |
-| `pixelDataUrl`   | string                   | Url to retrieve an unformatted byte stream of pixel data      |
 | `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data         |
 | >`alg`           | string                   | Algorithm used to compute the hash     |
 | >>`MD5`          | enum                     | Type of encryption function            |
@@ -625,7 +624,6 @@ Describes the image with the following properties.
 | `pixelSizeY`     | number (float)           | Vertical length of a pixel in mm      |
 | `previewUrl`     | string                   | Url of a preview (thumbnail) image. *(This image may be compressed and resized to a smaller dimension.)*            |
 | `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.              |
-| `pixelDataUrl`   | string                   | Url to retrieve an unformatted byte stream of pixel data      |
 | `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data         |
 | >`alg`           | string                   | Algorithm used to compute the hash   |
 | >>`MD5`          | enum                     | Type of encryption function          |
