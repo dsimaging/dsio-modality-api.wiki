@@ -492,7 +492,7 @@ An array that describes the acquired images where each image has the following p
 | >`size`          | number                   | Sensor size (0, 1, or 2)               |
 | >`width`         | number                   | Sensor width  (in pixels)              |
 | >`height`        | number                   | Sensor height (in pixels)              |
-| >`supportsBinning`| boolean                 | Flag indicating if the sensor supports Binning            |
+| >`supportsBinning`| boolean                 | Flag indicating if the sensor supports Binning (see `AcquisitionInfo`)           |
 | >`version`       | string     | Version of software running in the sensor            |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.                |
 | >`enable`        | boolean    | Enables or disables the current acquisition. *Please note that a client may enable acquisition, but the device may not be ready or able to perform an acquisition (i.e., no sensor connected). See `AcquisitionStatus` to determine exposure readiness.*            |
