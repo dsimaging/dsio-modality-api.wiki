@@ -500,7 +500,7 @@ An array that describes the acquired images where each image has the following p
 | >`binning`      | string      | The binning mode used to acquire the image.           |
 | >>`Binned2x2`   | enum        | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.            |
 | >>`Unbinned`    | enum        | The operation of combining pixels to achieve smaller file images is not performed.   |
-| >`applyLut`     | boolean     | Apply contrast-optimizing map. *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
+| >`applyLut`     | boolean     | Apply contrast-optimizing map. When this value is true, the image will be enhanced with a nonlinear map described by `LutInfo`.     |
 | >`context`       | object     |  An arbitrary object that can be used to store custom information about an acquisition session. This data will be available in the `ImageInfo.acquisitionInfo` property of the resulting image.                    |
 | `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of `AcquisitionInfo`)*. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation.      |
 | >`gamma`          | number (double)          | Gamma value used in map |
