@@ -472,7 +472,7 @@ An array that describes the acquired images where each image has the following p
 | >`name`         | string                | Descriptive name of the device           |
 | >`iconUrl`      | string                | Url for an icon representing the device  |
 | >`hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device  |
-| >`status`       | string (DeviceStatus) | Describes the status of the device. Device `status` can be indicated by the following: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>              |
+| >`status`       | string (DeviceStatus) | Describes the status of the device. Device `status` can be indicated by the following: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.              |
 | >`interfaceType` | string                | Manufacturer's model name of the sensor  |   
 | >`modelName`     | string                | Manufacturer's model name of the sensor  |    
 | >`serialNumber`  | string                | Serial number of the sensor              | 
