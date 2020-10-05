@@ -24,7 +24,6 @@ Request body schema: application/json
 | `deviceId`         | string      | Unique id of the device          |
 | `clientname`       | string      | Client-provided string that identifies the client that created the session.                                             |
 | `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                             |
-| >`property name`    | any        |  Name for custom information     |
 
 #### Example
 
@@ -32,10 +31,7 @@ Request body schema: application/json
 {
   "deviceId": -987654321,
   "clientName": "OP4 Workstation",
-  "context": {
-    "property1": null,
-    "property2": null
-  }
+  "context": null 
 }
 ```
 
@@ -65,7 +61,6 @@ Most acquisition calls start with a path that includes the `sessionId`, as shown
 | `deviceId`         | string      | Unique id of the device                  |
 | `clientname`       | string      | Client-provided string that identifies the client that created the session           |
 | `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                                     |
-| >`property name`   | any         |  Name for custom information             |
 
 #### Example
 
@@ -74,10 +69,7 @@ Most acquisition calls start with a path that includes the `sessionId`, as shown
   "sessionId": "be362e71-9c18-4f3c-a9ab-d536d7a8b4fd",
   "deviceId": -987654321,
   "clientName": "OP4 Workstation",
-  "context": {
-    "property1": null,
-    "property2": null
-  }
+  "context": null 
 }
 ```
 
