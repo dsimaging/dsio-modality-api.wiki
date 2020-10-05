@@ -495,13 +495,13 @@ An array that describes the acquired images where each image has the following p
 | >`supportsBinning`| boolean                 | Flag indicating if the sensor supports Binning            |
 | >`version`       | string     | Version of software running in the sensor            |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.                |
-| >`enable`       | boolean     | Enables or disables the current acquisition          |
-| `rotation`       | number      | Amount in degrees that the sensor is rotated. Enum: <ul><li>`0` - Anterior PA of the patient's maxilla <li>`90` - Bitewing on the patient's left side <li>`180` - Anterior PA of the patient's mandible *(sensor is upside down)* <li>`270` - Bitewing on the patient's right side </ul> |
+| >`enable`        | boolean    | Enables or disables the current acquisition. *Please note that a client may enable acquisition, but the device may not be ready or able to perform an acquisition (i.e., no sensor connected). See `AcquisitionStatus` to determine exposure readiness.*            |
+| `rotation`       | number     | Amount in degrees that the sensor is rotated. Enum: <ul><li>`0` - Anterior PA of the patient's maxilla <li>`90` - Bitewing on the patient's left side <li>`180` - Anterior PA of the patient's mandible *(sensor is upside down)* <li>`270` - Bitewing on the patient's right side </ul> |
 | >`binning`      | string      | The binning mode used to acquire the image.           |
 | >>`Binned2x2`   | enum        | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.            |
 | >>`Unbinned`    | enum        | The operation of combining pixels to achieve smaller file images is not performed.   |
 | >`applyLut`     | boolean     | Apply contrast-optimizing map. *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
-| >`context`       | object      |  An arbitrary object that can be used to store custom information about an acquisition session. This data will be available in the `ImageInfo.acquisitionInfo` property of the resulting image.                    |
+| >`context`       | object     |  An arbitrary object that can be used to store custom information about an acquisition session. This data will be available in the `ImageInfo.acquisitionInfo` property of the resulting image.                    |
 | `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of `AcquisitionInfo`)*. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation.      |
 | >`gamma`          | number (double)          | Gamma value used in map |
 | >`slope`          | number (double)          | Slope value used in map |
@@ -655,10 +655,10 @@ Describes the image with the following properties.
 | >`size`          | number                | Sensor size (0, 1, or 2)                |
 | >`width`         | number                | Sensor width  (in pixels)               |
 | >`height`        | number                | Sensor height (in pixels)               |
-| >`supportsBinning`| boolean                 | Flag indicating if the sensor supports Binning            |
+| >`supportsBinning`| boolean              | Flag indicating if the sensor supports Binning. (see *AcquisitionInfo*)            |
 | >`version`       | string     | Version of software running in the sensor          |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.              |
-| >`enable`        | boolean    | Enables or disables the current acquisition        |
+| >`enable`        | boolean    | Enables or disables the current acquisition. *Please note that a client may enable acquisition, but the device may not be ready or able to perform an acquisition (i.e., no sensor connected). See `AcquisitionStatus` to determine exposure readiness.*        |
 | `rotation`       | number      | Amount in degrees that the sensor is rotated. Enum: <ul><li>`0` - Anterior PA of the patient's maxilla <li>`90` - Bitewing on the patient's left side <li>`180` - Anterior PA of the patient's mandible *(sensor is upside down)* <li>`270` - Bitewing on the patient's right side </ul> |
 | >`binning`       | string     | The binning mode used to acquire the image.        |
 | >>`Binned2x2`    | enum       | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.                                          |
