@@ -334,7 +334,7 @@ Response schema: application/json
 
 | Name            | Type        | Description                                  |
 | --------        | --------    | -------------------------------------------- |
-| `enable`        | boolean     | Enables or disables the current acquisition  |
+| `enable`        | boolean     | Enables or disables the current acquisition.  *Please noNote that a client may enable acquisition, but the device may not be ready or able to perform an acquisition (i.e., no sensor connected). See `AcquisitionStatus` to determine exposure readiness.*  |
 | `rotation`      | number      | Amount in degrees that the sensor is rotated. Enum: <ul><li>`0` - Anterior PA of the patient's maxilla <li>`90` - Bitewing on the patient's left side <li>`180` - Anterior PA of the patient's mandible *(sensor is upside down)* <li>`270` - Bitewing on the patient's right side </ul> |
 | `binning`       | string      | Combines pixels for a smaller file size image at lower resolution. When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution. |
 | `applyLut`      | boolean     | Applies or does not apply a contrast-optimizing map.  *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)* |
