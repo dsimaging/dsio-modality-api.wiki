@@ -19,7 +19,7 @@ Request body schema: application/json
 
 #### Body
 
-| Name               | Type        | Descrption                       |
+| Name               | Type        | Description                       |
 | --------           | --------    | --------------------             |
 | `deviceId`         | string      | Unique id of the device          |
 | `clientname`       | string      | Client-provided string that identifies the client that created the session.                                             |
@@ -117,8 +117,6 @@ Contains acquisition session information.
 | `deviceId`         | string      | Unique id of the device                  |
 | `clientname`       | string      | Client-provided string that identifies the client that created the session  |
 | `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                                     |
-| >`property name`   | any         |  Name for custom information             |
-
 
 #### Example
 
@@ -127,10 +125,7 @@ Contains acquisition session information.
   "sessionId": "be362e71-9c18-4f3c-a9ab-d536d7a8b4fd",
   "deviceId": -987654321,
   "clientName": "OP4 Workstation",
-  "context": {
-    "property1": null,
-    "property2": null
-  }
+  "context": null
 }
 ```
 
@@ -163,8 +158,6 @@ Request body schema: application/json
 | `deviceId`         | string      | Unique id of the device                  |
 | `clientname`       | string      | Client-provided string that identifies the client that created the session  |
 | `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                                     |
-| >`property name`   | any         |  Name for custom information             |
-
 
 #### Example
 
@@ -172,6 +165,7 @@ Request body schema: application/json
 {
   "deviceId": -987654321,
   "clientName": "OP4 Workstation"
+  "context": null
 }
 ```
 
@@ -191,8 +185,6 @@ Response schema: application/json
 | `deviceId`         | string      | Unique id of the device                  |
 | `clientname`       | string      | Client-provided string that identifies the client that created the session  |
 | `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                                     |
-| >`property name`   | any         |  Name for custom information             |
-
 
 #### Example
 
@@ -200,10 +192,7 @@ Response schema: application/json
 {
   "deviceId": -987654321,
   "clientName": "OP4 Workstation",
-  "context": {
-    "property1": null,
-    "property2": null
-  }
+  "context": null
 }
 ```
 
@@ -372,7 +361,6 @@ Response schema: application/json
 | `binning`       | string      | Combines pixels for a smaller file size image at lower resolution. When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution. |
 | `applyLut`      | boolean     | Applies or does not apply a contrast-optimizing map.  *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)* |
 | `context`       | object      |  An arbitrary object that can be used to store custom information about an acquisition session. This data will be available in the `ImageInfo.acquisitionInfo` property of the resulting image.                    |
-| >`property name` | any        |  Name for custom information                  |
 
 #### Example
 
@@ -382,10 +370,7 @@ Response schema: application/json
   "rotation": 90,
   "binning": "Unbinned",
   "applyLut": true,
-  "context": {
-    "property1": null,
-    "property2": null
-  }
+  "context": null
 }
 ```
 
@@ -424,7 +409,6 @@ Request body schema: application/json
 | `binning`        | string      | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.|
 | `applyLut`       | boolean     | Applies or does not apply a contrast-optimizing map. *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*  |
 | `context`        | object      |  An arbitrary object that can be used to store custom information about an acquisition session. This data will be available in the `ImageInfo.acquisitionInfo` property of the resulting image.                    |
-| >`property name` | any         |  Name for custom information                 |
 
 #### Example
 
@@ -434,10 +418,7 @@ Request body schema: application/json
   "rotation": 90,
   "binning": "Unbinned",
   "applyLut": true,
-  "context": {
-    "property1": null,
-    "property2": null
-  }
+  "context": null
 }
 ```
 
@@ -458,7 +439,6 @@ Response body schema: application/json
 | `binning`        | string      | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.|
 | `applyLut`       | boolean     | Applies or does not apply a contrast-optimizing map. *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*  |
 | `context`        | object      |  An arbitrary object that can be used to store custom information about an acquisition session. This data will be available in the `ImageInfo.acquisitionInfo` property of the resulting image.                    |
-| >`property name` | any         |  Name for custom information                 |
 
 #### Example
 
@@ -467,7 +447,8 @@ Response body schema: application/json
   "enable": true,
   "rotation": 90,
   "binning": "Unbinned",
-  "applyLut": true
+  "applyLut": true,
+  "context": null
 }
 ```
 
@@ -537,6 +518,7 @@ An array that describes the acquired images where each image has the following p
 | >>`Binned2x2`   | enum        | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.            |
 | >>`Unbinned`    | enum        | The operation of combining pixels to achieve smaller file images is not performed.   |
 | >`applyLut`     | boolean     | Apply contrast-optimizing map. *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
+| >`context`       | object      |  An arbitrary object that can be used to store custom information about an acquisition session. This data will be available in the `ImageInfo.acquisitionInfo` property of the resulting image.                    |
 | `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of `AcquisitionInfo`)*. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation.      |
 | >`gamma`          | number (double)          | Gamma value used in map |
 | >`slope`          | number (double)          | Slope value used in map |
@@ -596,10 +578,7 @@ An array that describes the acquired images where each image has the following p
       "rotation": 90,
       "binning": "Unbinned",
       "applyLut": true,
-      "context": {
-        "property1": null,
-        "property2": null
-      }
+      "context": null
     },
     "lutInfo": {
       "gamma": 2.3,
@@ -706,6 +685,7 @@ Describes the image with the following properties.
 | >>`Binned2x2`    | enum       | Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution.                                          |
 | >>`Unbinned`     | enum       | The operation of combining pixels to achieve smaller file images is not performed.    |
 | >`applyLut`      | boolean    | Apply contrast-optimizing map. *(Please note that not all sensors support binning and a `true` value may have no effect if unsupported.)*     |
+| >`context`       | object      |  An arbitrary object that can be used to store custom information about an acquisition session. This data will be available in the `ImageInfo.acquisitionInfo` property of the resulting image.                    |
 | `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image *(refer to the `applyLut` property of `AcquisitionInfo`)*.      |
 | `exposureInfo`   | string                   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.  |
 
@@ -758,10 +738,7 @@ Describes the image with the following properties.
     "rotation": 90,
     "binning": "Unbinned",
     "applyLut": true,
-    "context": {
-      "property1": null,
-      "property2": null
-    }
+    "context": null 
   },
   "lutInfo": {
     "gamma": 2.3,
