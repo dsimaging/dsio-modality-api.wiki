@@ -69,9 +69,9 @@ Response schema: text/event-stream
 | Name           | Type        | Description                                       |
 | --------       | --------    | ---------------------------------------           |
 | `data`         | object      | Describes changes in connected devices            |
-| >`added`       | object (DeviceSummary) | Summary information about a device that was just added.     |
+| >`added`       | object (DeviceSummary) | Summary information about a device that was just added.      |
 | >`removed`     | object (DeviceSummary) | Summary information about a device that was just removed.    |
-| >`changed`     | object (DeviceSummary) | Summary information about a device that has was changed.    |
+| >`changed`     | object (DeviceSummary) | Summary information about a device that was changed.         |
 
 ## Get Device Information
 
