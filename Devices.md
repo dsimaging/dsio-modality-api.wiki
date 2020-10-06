@@ -66,7 +66,7 @@ Response schema: text/event-stream
 
 #### Body
 
-Go to [DeviceSummary](#DeviceSummary) for information about this object.
+Go to <a href="DeviceSummary"></a> for information about this object.
 
 ## Get Device Information
 
