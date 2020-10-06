@@ -66,14 +66,7 @@ Response schema: text/event-stream
 
 #### Body
 
-Go to [DeviceSummary](#DeviceSummary)
-
-| Name           | Type        | Description                                       |
-| --------       | --------    | ---------------------------------------           |
-| `data`         | object      | Describes changes in connected devices            |
-| >`added`       | object (DeviceSummary) | Summary information about a device that was just added.      |
-| >`removed`     | object (DeviceSummary) | Summary information about a device that was just removed.    |
-| >`changed`     | object (DeviceSummary) | Summary information about a device that was changed.         |
+Go to [DeviceSummary](#DeviceSummary) for information about this object.
 
 ## Get Device Information
 
@@ -194,7 +187,7 @@ Response schema: application/json
 ## Models
 To reduce repetition in the documentation, complex objects are collected in this section. 
 
-### <a name="DeviceSummary"></a> Device Summary Object
+### <a name="DeviceSummary"></a> DeviceSummary Object
 
 | Name           | Type        | Description                                       |
 | --------       | --------    | ---------------------------------------           |
