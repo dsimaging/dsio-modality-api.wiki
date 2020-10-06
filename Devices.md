@@ -194,6 +194,8 @@ To reduce repetition in the documentation, complex objects are collected in this
 
 ### <a name="BatteryInfo"></a> BatteryInfo Object
 
+| Name               | Type                  | Description                                               |
+| --------           | --------              | ---------------------------------------                   |
 | `battery`          | object (BatteryInfo)  | Current battery status (if applicable)                    |
 | >`hasbattery`      | boolean               | Flag indicating if the device is battery-powered          |
 | >`percentRemaining`| number (float)        | Number in the range 0-100 indicating the percentage of battery power remaining |
