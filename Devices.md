@@ -45,7 +45,7 @@ Response schema: application/json
 ]
 ```
 
-## Subscribe to Device Events <a name="SubscribeToDeviceEvents">
+## Subscribe to Device Events <a name="SubscribeToDeviceEvents"></a>
 
 ```
 GET /devices/subscribe
@@ -69,7 +69,7 @@ Response schema: text/event-stream
 | --------       | --------    | ---------------------------------------           |
 | `data`         | object      | Describes changes in connected devices. Go to <a href="#DeviceSummary">DeviceSummary</a> for information about this object.           |
 
-## Get Device Information
+## Get Device Information <a name="GetDeviceInformation"></a>
 
 `GET /devices/{deviceId}`
 
@@ -205,4 +205,4 @@ To reduce repetition in the documentation, complex objects are collected in this
 | >>`Good`           | enum                  | Battery level is sufficient                               |
 | >>`Full`           | enum                  | Battery was recharged recently                            |
 
-<a href="#BatteryInfo">Back to Top</a>
+<a href="#GetDeviceInformation">Back to Top</a>
