@@ -268,7 +268,7 @@ Response schema: application/json
 }
 ```
 
-## Subscribe to Acquisition Status Events
+## Subscribe to Acquisition Status Events <a name="SubscribeToAcquisitionStatusEvents"></a>
 
 ```
 GET /acquisition/{sessionId}/status/subscribe
@@ -747,8 +747,7 @@ To reduce repetition in the documentation, complex objects are collected in this
 | >`lastImageId`         | string  | The id of the most recent image acquired. This property will be updated when an image is acquired and the state transitions to `NewImage`.              |
 | >`totalImages`         | number | The total number of images acquired so far in this session. This property will be updated when an image is acquired and the state transitions to `NewImage`.           |
 
-<a href="#AcquisitionStatus">Back to Top</a>
-
+<a href="#SubscribeToAcquisitionStatusEvents">Back to Top</a>
 
 
 [DeviceInfo]
