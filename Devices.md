@@ -188,3 +188,15 @@ Response schema: application/json
   "version": 0.15
 }
 ```
+
+## Models
+To reduce repetition in the documentation, complex objects are collected in this section. 
+
+[DeviceSummary]
+[BatteryInfo]
+[AcquisitionStatus]
+[DeviceInfo]
+[SensorInfo]
+[AcquistionInfo]
+[LutInfo]
+[ExposureInfo]
