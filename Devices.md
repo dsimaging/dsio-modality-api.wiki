@@ -182,7 +182,7 @@ Response schema: application/json
 ## Models
 To reduce the repetition of extremely long descriptions in the documentation, complex objects are collected in this section.  
 
-### <a name="DeviceSummary"></a> DeviceSummary Object
+### <a name="DeviceSummary"></a> DeviceSummary
 
 | Name           | Type        | Description                                                             |
 | --------       | --------    | ---------------------------------------                                 |
@@ -193,7 +193,7 @@ To reduce the repetition of extremely long descriptions in the documentation, co
 
 <a href="#SubscribeToDeviceEvents">Back to Top</a>
 
-### <a name="BatteryInfo"></a> BatteryInfo Object
+### <a name="BatteryInfo"></a> BatteryInfo
 
 | Name               | Type                  | Description                                               |
 | --------           | --------              | ---------------------------------------                   |
