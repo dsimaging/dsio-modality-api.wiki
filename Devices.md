@@ -66,7 +66,7 @@ Response schema: text/event-stream
 
 #### Body
 
-Go to [DeviceSummary](#DeviceSummary)
+Go to [DeviceSummary](###DeviceSummary)
 
 | Name           | Type        | Description                                       |
 | --------       | --------    | ---------------------------------------           |
