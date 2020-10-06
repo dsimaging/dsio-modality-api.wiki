@@ -766,7 +766,19 @@ To reduce repetition in the documentation, complex objects are collected in this
 
 <a href="#BatteryInfo">Back to Top</a>
 
-[AcquisitionStatus]
+### <a name="AcquisitionStatus"></a> AcquisitionStatus Object
+
+| Name                   | Type        | Description                                  |
+| --------               | --------    | ---------------------------------------      |
+| `data`                 | object (AcquisitionStatus)   | Describes the state of the current exposure         |
+| >`ready`               | boolean     | Indicates exposure readiness of the sensor. Use this property to update the user with information regarding exposure readiness.       |
+| `state`               | string      | The state of the current exposure. Enum: <ul><li>`Error` - An error has occurred and acquisition is unavailable. <li>`LowBattery` - The device has insufficient power and must be recharged. <li>`InsufficientStorage` - Not enough storage is available for the next exposure. <li>`NoHardware` - The device is no longer detected or is no longer connected. <li>`NoSensor` - No sensor is connected to the device. <li>`Initializing` - The device is initializing the sensor and preparing for an exposure. <li>`NoAcquisitionInfo` - The initial state in preparation for, and transition to, image exposure. <li>`Ready` - The device is ready for an exposure. <li>`Reading` - An exposure occurred and the sensor is being read. <li>`Processing` - The device is processing image data received from the sensor. <li>`Storing` - The device is storing image data. <li>`NewImage` - An exposure has just completed and a new image is available. </ul>
+| >`lastImageId`         | string  | The id of the most recent image acquired. This property will be updated when an image is acquired and the state transitions to `NewImage`.              |
+| >`totalImages`         | number | The total number of images acquired so far in this session. This property will be updated when an image is acquired and the state transitions to `NewImage`.           |
+
+<a href="#AcquisitionStatus">Back to Top</a>
+
+
 
 [DeviceInfo]
 
