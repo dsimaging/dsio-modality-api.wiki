@@ -193,7 +193,6 @@ To reduce repetition in the documentation, complex objects are collected in this
 
 <a href="#DeviceSummary">Back to Top</a>
 
-
 ### <a name="BatteryInfo"></a> BatteryInfo Object
 
 | Name               | Type                  | Description                                               |
@@ -206,6 +205,7 @@ To reduce repetition in the documentation, complex objects are collected in this
 | >>`Good`           | enum                  | Battery level is sufficient                               |
 | >>`Full`           | enum                  | Battery was recharged recently                            |
 
+<a href="#BatteryInfo">Back to Top</a>
 
 [AcquisitionStatus]
 
