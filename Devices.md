@@ -67,7 +67,7 @@ Response schema: text/event-stream
 
 | Name           | Type        | Description                                       |
 | --------       | --------    | ---------------------------------------           |
-| `data`         | object      | Describes changes in connected devices. Please refer to <a href="#DeviceSummary">DeviceSummary</a> for information about this object.           |
+| `data`         | object      | Describes changes in connected devices. Please refer to <a href="#DeviceSummary">DeviceSummary</a> for detailed information about this object.           |
 
 ## Get Device Information <a name="GetDeviceInformation"></a>
 
@@ -104,7 +104,7 @@ Response schema: application/json
 | `modelName`        | string                | Manufacturer's model name of the device  |
 | `serialNumber`     | string                | Serial number of the device              |
 | `version`          | string                | Version of software running in the device|
-| `battery`          | object (BatteryInfo)  | Current battery status (if applicable). Please refer to <a href="#BatteryInfo">BatteryInfo</a> for information about this object.   |
+| `battery`          | object (BatteryInfo)  | Current battery status (if applicable). Please refer to <a href="#BatteryInfo">BatteryInfo</a> for detailed information about this object.   |
 
 #### Example
 
