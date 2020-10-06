@@ -66,7 +66,7 @@ Response schema: text/event-stream
 
 #### Body
 
-Go to [DeviceSummary](###DeviceSummary)
+Go to [DeviceSummary](#DeviceSummary)
 
 | Name           | Type        | Description                                       |
 | --------       | --------    | ---------------------------------------           |
@@ -194,7 +194,7 @@ Response schema: application/json
 ## Models
 To reduce repetition in the documentation, complex objects are collected in this section. 
 
-### <a name="DeviceSummary"></a>DeviceSummary
+### <a name="DeviceSummary"></a> Device Summary Object
 
 | Name           | Type        | Description                                       |
 | --------       | --------    | ---------------------------------------           |
