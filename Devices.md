@@ -104,7 +104,7 @@ Response schema: application/json
 | `modelName`        | string                | Manufacturer's model name of the device  |
 | `serialNumber`     | string                | Serial number of the device              |
 | `version`          | string                | Version of software running in the device|
-| `battery`          | object (BatteryInfo)  | Current battery status (if applicable). Go to <a href="#BatteryUnfo">BatteryInfo</a> for information about this object.   |
+| `battery`          | object (BatteryInfo)  | Current battery status (if applicable). Go to <a href="#BatteryInfo">BatteryInfo</a> for information about this object.   |
 
 #### Example
 
@@ -184,9 +184,9 @@ To reduce repetition in the documentation, complex objects are collected in this
 
 ### <a name="DeviceSummary"></a> DeviceSummary Object
 
-| Name           | Type        | Description                                       |
-| --------       | --------    | ---------------------------------------           |
-| `data`         | object      | Describes changes in connected devices            |
+| Name           | Type        | Description                                                             |
+| --------       | --------    | ---------------------------------------                                 |
+| `data`         | object      | Describes changes in connected devices                                  |
 | >`added`       | object (DeviceSummary) | Summary information about a device that was just added.      |
 | >`removed`     | object (DeviceSummary) | Summary information about a device that was just removed.    |
 | >`changed`     | object (DeviceSummary) | Summary information about a device that was changed.         |
@@ -194,13 +194,13 @@ To reduce repetition in the documentation, complex objects are collected in this
 
 ### <a name="BatteryInfo"></a> BatteryInfo Object
 
-| `battery`          | object (BatteryInfo)  | Current battery status (if applicable)   |
-| >`hasbattery`      | boolean               | Flag indicating if the device is battery-powered              |
+| `battery`          | object (BatteryInfo)  | Current battery status (if applicable)                    |
+| >`hasbattery`      | boolean               | Flag indicating if the device is battery-powered          |
 | >`percentRemaining`| number (float)        | Number in the range 0-100 indicating the percentage of battery power remaining |
 | >`level`           | string                | Coarse description of the battery power level. May be used to update a color scheme in the user interface.           |
-| >>`Low`            | enum                  | Battery level is low and should be recharged            |
-| >>`Good`           | enum                  | Battery level is sufficient              |
-| >>`Full`           | enum                  | Battery was recharged recently     |
+| >>`Low`            | enum                  | Battery level is low and should be recharged              |
+| >>`Good`           | enum                  | Battery level is sufficient                               |
+| >>`Full`           | enum                  | Battery was recharged recently                            |
 
 
 [AcquisitionStatus]
