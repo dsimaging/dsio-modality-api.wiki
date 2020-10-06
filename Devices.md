@@ -206,15 +206,3 @@ To reduce repetition in the documentation, complex objects are collected in this
 | >>`Full`           | enum                  | Battery was recharged recently                            |
 
 <a href="#BatteryInfo">Back to Top</a>
-
-[AcquisitionStatus]
-
-[DeviceInfo]
-
-[SensorInfo]
-
-[AcquistionInfo]
-
-[LutInfo]
-
-[ExposureInfo]
