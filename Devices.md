@@ -180,7 +180,7 @@ Response schema: application/json
 ```
 
 ## Models
-To reduce the repetition of extremely long descriptions in the documentation, complex objects are collected in this section.  
+To reduce the repetition of long descriptions in the documentation, complex objects are collected in this section.  
 
 ### <a name="DeviceSummary"></a> DeviceSummary
 
