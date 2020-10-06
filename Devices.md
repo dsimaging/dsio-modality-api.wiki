@@ -191,6 +191,8 @@ To reduce repetition in the documentation, complex objects are collected in this
 | >`removed`     | object (DeviceSummary) | Summary information about a device that was just removed.    |
 | >`changed`     | object (DeviceSummary) | Summary information about a device that was changed.         |
 
+<a href="#DeviceSummary">Back to Top</a>
+
 
 ### <a name="BatteryInfo"></a> BatteryInfo Object
 
