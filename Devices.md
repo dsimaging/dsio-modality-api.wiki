@@ -68,8 +68,6 @@ Response schema: text/event-stream
 
 Go to [DeviceSummary](#DeviceSummary) for information about this object.
 
-Go to [DeviceSummary]:http://sw.schicknt.com/gitea/Sidexis/ds-io-modality-api-docs/wiki/Devices#user-content-DeviceSummary "DeviceSummary Object"
-
 ## Get Device Information
 
 `GET /devices/{deviceId}`
