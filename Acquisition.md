@@ -737,31 +737,6 @@ Describes the image with the following properties.
 ## Models
 To reduce repetition in the documentation, complex objects are collected in this section. 
 
-### <a name="DeviceSummary"></a> DeviceSummary Object
-
-| Name           | Type        | Description                                                             |
-| --------       | --------    | ---------------------------------------                                 |
-| `data`         | object      | Describes changes in connected devices                                  |
-| >`added`       | object (DeviceSummary) | Summary information about a device that was just added.      |
-| >`removed`     | object (DeviceSummary) | Summary information about a device that was just removed.    |
-| >`changed`     | object (DeviceSummary) | Summary information about a device that was changed.         |
-
-<a href="#DeviceSummary">Back to Top</a>
-
-### <a name="BatteryInfo"></a> BatteryInfo Object
-
-| Name               | Type                  | Description                                               |
-| --------           | --------              | ---------------------------------------                   |
-| `battery`          | object (BatteryInfo)  | Current battery status (if applicable)                    |
-| >`hasbattery`      | boolean               | Flag indicating if the device is battery-powered          |
-| >`percentRemaining`| number (float)        | Number in the range 0-100 indicating the percentage of battery power remaining |
-| >`level`           | string                | Coarse description of the battery power level. May be used to update a color scheme in the user interface.           |
-| >>`Low`            | enum                  | Battery level is low and should be recharged              |
-| >>`Good`           | enum                  | Battery level is sufficient                               |
-| >>`Full`           | enum                  | Battery was recharged recently                            |
-
-<a href="#BatteryInfo">Back to Top</a>
-
 ### <a name="AcquisitionStatus"></a> AcquisitionStatus Object
 
 | Name                   | Type        | Description                                  |
