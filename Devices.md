@@ -64,7 +64,9 @@ Success code: 200 Subscription started
 
 Response schema: text/event-stream
 
-#### Body  
+#### Body
+
+[DeviceSummary][]
 
 | Name           | Type        | Description                                       |
 | --------       | --------    | ---------------------------------------           |
@@ -193,10 +195,25 @@ Response schema: application/json
 To reduce repetition in the documentation, complex objects are collected in this section. 
 
 [DeviceSummary]
+
+| Name           | Type        | Description                                       |
+| --------       | --------    | ---------------------------------------           |
+| `data`         | object      | Describes changes in connected devices            |
+| >`added`       | object (DeviceSummary) | Summary information about a device that was just added.      |
+| >`removed`     | object (DeviceSummary) | Summary information about a device that was just removed.    |
+| >`changed`     | object (DeviceSummary) | Summary information about a device that was changed.         |
+
+
 [BatteryInfo]
+
 [AcquisitionStatus]
+
 [DeviceInfo]
+
 [SensorInfo]
+
 [AcquistionInfo]
+
 [LutInfo]
+
 [ExposureInfo]
