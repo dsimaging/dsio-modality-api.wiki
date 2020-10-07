@@ -744,7 +744,7 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | >`iconUrl`      | string                | Url for an icon representing the device  |
 | >`hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device       |
 | >`status`       | string (DeviceStatus) | Describes the status of the device. Device `status` can be indicated by the following: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.              |
-| >`interfaceType` | string                | Manufacturer's model name of the sensor  |   
+| >`interfaceType` | string                | The interface used to connect the device to the system. For example, a USB device may report *usb*, while a network-based device may report *network*.  |   
 | >`modelName`     | string                | Manufacturer's model name of the sensor  |    
 | >`serialNumber`  | string                | Serial number of the sensor              | 
 | >`version`       | string                | Version of software running in the sensor| 
