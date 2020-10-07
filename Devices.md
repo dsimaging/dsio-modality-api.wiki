@@ -45,7 +45,7 @@ Response schema: application/json
 ]
 ```
 
-## Subscribe to Device Events <a name="SubscribeToDeviceEvents"></a>
+## Subscribe to Device Events 
 
 ```
 GET /devices/subscribe
@@ -67,9 +67,9 @@ Response schema: text/event-stream
 
 | Name           | Type        | Description                                       |
 | --------       | --------    | ---------------------------------------           |
-| `data`         | object      | Describes changes in connected devices. Please refer to <a href="#DeviceSummary">DeviceSummary</a> for detailed information about this object.           |
+| `data`         | object      | Describes changes in connected devices. Please refer to <a href="#DeviceSummary">DeviceSummary</a> <a name="DeviceSummarySubscribeToDeviceEvents"></a>for detailed information about this object.           |
 
-## Get Device Information <a name="GetDeviceInformation"></a>
+## Get Device Information 
 
 `GET /devices/{deviceId}`
 
@@ -104,7 +104,7 @@ Response schema: application/json
 | `modelName`        | string                | Manufacturer's model name of the device  |
 | `serialNumber`     | string                | Serial number of the device              |
 | `version`          | string                | Version of software running in the device|
-| `battery`          | object (BatteryInfo)  | Current battery status (if applicable). Please refer to <a href="#BatteryInfo">BatteryInfo</a> for detailed information about this object.   |
+| `battery`          | object (BatteryInfo)  | Current battery status (if applicable). Please refer to <a href="#BatteryInfo"><a name="SubscribeToDeviceEvents"></a>BatteryInfo</a> <a name="BatteryInfoGetDeviceInformation"></a>for detailed information about this object.   |
 
 #### Example
 
@@ -191,7 +191,7 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | >`removed`     | object (DeviceSummary) | Summary information about a device that was just removed.    |
 | >`changed`     | object (DeviceSummary) | Summary information about a device that was changed.         |
 
-<a href="#SubscribeToDeviceEvents">Back to Top</a>
+<a href="#DeviceSummarySubscribeToDeviceEvents">Back to Subscribe to Device Events</a>
 
 ### <a name="BatteryInfo"></a> BatteryInfo
 
@@ -205,4 +205,4 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | >>`Good`           | enum                  | Battery level is sufficient                               |
 | >>`Full`           | enum                  | Battery was recharged recently                            |
 
-<a href="#GetDeviceInformation">Back to Top</a>
+<a href="#BatteryInfoGetDeviceInformation">Back to Get Device Information</a>
