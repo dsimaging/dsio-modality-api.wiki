@@ -458,12 +458,12 @@ An array that describes the acquired images where each image has the following p
 | `pixelSizeY`     | number (float)           | Vertical length of a pixel in mm      |
 | `previewUrl`     | string                   | Url of a preview (thumbnail) image. *(This image may be compressed and resized to a smaller dimension.)*                         |
 | `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.              |
-| `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data. Go to <a href="#HashInfo">HashInfo</a> <a name="HashInfoGetAllImages"></a>for information about this object. |
-| `deviceInfo`     | object (DeviceInfo)   | Detailed information about an intraoral device (sensor interface). Go to <a href="#DeviceInfo">DeviceInfo</a> <a name="DeviceInfoGetAllImages"></a>for information about this object. |
-| `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor. Go to <a href="#SensorInfo">SensorInfo</a> <a name="SensorInfoGetAllImages"></a>for information about this object.            |
-| `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure. Go to <a href="#AcquisitionInfo">AcquisitionInfo</a> <a name="AcquisitionInfoGetAllImages"></a>for information about this object.      |
-| `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image. Go to <a href="#LutInfo">LutInfo</a> <a name="LutInfoGetAllImages"></a>for information about this object. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation *(please refer to the `applyLut` property of `AcquisitionInfo`)*.|
-| `exposureInfo`    | object (ExposureInfo)   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality. Go to <a href="#ExposureInfo">ExposureInfo</a> <a name="ExposureInfoGetAllImages"></a>for information about this object.   |
+| `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data. Go to <a href="#HashInfo">HashInfo</a> for information about this object. |
+| `deviceInfo`     | object (DeviceInfo)   | Detailed information about an intraoral device (sensor interface). Go to <a href="#DeviceInfo">DeviceInfo</a> for information about this object. |
+| `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor. Go to <a href="#SensorInfo">SensorInfo</a> for information about this object.            |
+| `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure. Go to <a href="#AcquisitionInfo">AcquisitionInfo</a> for information about this object.      |
+| `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image. Go to <a href="#LutInfo">LutInfo</a> for information about this object. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation *(please refer to the `applyLut` property of `AcquisitionInfo`)*.|
+| `exposureInfo`    | object (ExposureInfo)   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality. Go to <a href="#ExposureInfo">ExposureInfo</a> for information about this object.   |
 
 #### Example
 
@@ -718,7 +718,7 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | >>`SHA256`       | enum                     | Type of encryption function            |
 | >`hash`          | string                   | The hash value                         |
 
-<a href="#HashInfoGetAllImages">Back to Get All Images</a>
+<a href="#GetAllImages">Back to Get All Images</a>
 
 ### <a name="DeviceInfo"></a> DeviceInfo
 
@@ -742,7 +742,7 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | ->>`Good`        | enum     | The battery level is sufficient.                     | 
 | ->>`Full`        | enum     | The battery was recently recharged.                  | 
 
-<a href="#DeviceInfoGetAllImages">Back to Get All Images</a>
+<a href="#GetAllImages">Back to Get All Images</a>
 
 ### <a name="SensorInfo"></a> SensorInfo
 
@@ -759,7 +759,7 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | >`supportsBinning`| boolean                 | Flag indicating if the sensor supports Binning (see `AcquisitionInfo`) |
 | >`version`       | string     | Version of software running in the sensor            |
 
-<a href="#SensorInfoGetAllImages">Back to Get All Images</a>
+<a href="#GetAllImages">Back to Get All Images</a>
 
 ### <a name="AcquisitionInfo"></a> AcquisitionInfo
 
@@ -774,7 +774,7 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | >`applyLut`     | boolean     | Apply contrast-optimizing map. When this value is `true`, the image will be enhanced with a nonlinear map described by `LutInfo`.     |
 | >`context`       | object     |  An arbitrary object that can be used to store custom information about an acquisition session. This data will be available in the `ImageInfo.acquisitionInfo` property of the resulting image.                    |
 
-<a href="#AcquisitionInfoGetAllImages">Back to Get All Images</a>
+<a href="#GetAllImages">Back to Get All Images</a>
 
 ### <a name="LutInfo"></a> LutInfo
 
@@ -788,7 +788,7 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | >`minimumGray`   | number (integer)         | Minimum gray value in original (unmapped) image              |
 | >`maximumGray`   | number (integer)         | Maximum gray value in original (unmapped) image              |
 
-<a href="#LutInfoGetAllImages">Back to Get All Images</a>
+<a href="#GetAllImages">Back to Get All Images</a>
 
 ### <a name="ExposureInfo"></a> ExposureInfo
 
@@ -802,7 +802,7 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | >`optimum`| number (double)         | optimal value for a good exposure in the range [low, high] |
 | >`value`  | number (double)         | Measured exposure value               |
 
-<a href="#ExposureInfoGetAllImages">Back to Get All Images</a>
+<a href="#GetAllImages">Back to Get All Images</a>
 
 
 
