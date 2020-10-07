@@ -734,9 +734,11 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 <a href="#SubscribeToAcquisitionStatusEvents">Back to Top</a>
 
 
-### DeviceInfo <a name="DeviceInfo"></a> DeviceInfo
+### <a name="DeviceInfo"></a> DeviceInfo
 
-| `deviceInfo`                             | object (DeviceInfo)   | Detailed information about an intraoral device (sensor interface)  |
+| Name            | Type                  | Description                          |
+| --------        | --------              | ------------------------------------ |
+| `deviceInfo`                            | object (DeviceInfo)   | Detailed information about an intraoral device (sensor interface)  |
 | >`deviceId`     | string                | Unique id of the device                  |
 | >`name`         | string                | Descriptive name of the device           |
 | >`iconUrl`      | string                | Url for an icon representing the device  |
