@@ -463,7 +463,7 @@ An array that describes the acquired images where each image has the following p
 | `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor. Go to <a href="#SensorInfo">SensorInfo</a> for information about this object.            |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure. Go to <a href="#AcquisitionInfo">AcquisitionInfo</a> for information about this object.      |
 | `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image. Go to <a href="#LutInfo">LutInfo</a> for information about this object. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation *(please refer to the `applyLut` property of `AcquisitionInfo`)*.|
-| `exposureInfo`    | string                  | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality. Go to <a href="#ExposureInfo">ExposureInfo</a> for information about this object.   |
+| `exposureInfo`    | object (ExposureInfo)   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality. Go to <a href="#ExposureInfo">ExposureInfo</a> for information about this object.   |
 
 #### Example
 
