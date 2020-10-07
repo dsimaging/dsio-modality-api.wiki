@@ -777,7 +777,7 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | >`offset`        | number (double)          | Offset value used in map |
 | >`totalGrays`    | number (integer)         | Total number of gray values in original (unmapped) image   |
 | >`minimumGray`   | number (integer)         | Minimum gray value in original (unmapped) image              |
-| >`maximumGray`     number (integer)         | Maximum gray value in original (unmapped) image              |
+| >`maximumGray`   | number (integer)         | Maximum gray value in original (unmapped) image              |
 
 <a href="#GetAllImages">Back to Top</a>
 
