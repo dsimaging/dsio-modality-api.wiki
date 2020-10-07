@@ -458,16 +458,12 @@ An array that describes the acquired images where each image has the following p
 | `pixelSizeY`     | number (float)           | Vertical length of a pixel in mm      |
 | `previewUrl`     | string                   | Url of a preview (thumbnail) image. *(This image may be compressed and resized to a smaller dimension.)*                                  |
 | `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.              |
-| `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data          |
-| >`alg`           | string                   | Algorithm used to compute the hash     |
-| >>`MD5`          | enum                     | Type of encryption function            |
-| >>`SHA256`       | enum                     | Type of encryption function            |
-| >`hash`          | string                   | The hash value                         |
+| `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data. Go to <a href="#HashInfo">HashInfo</a> for information about this object.                |
 | `deviceInfo`                                | object (DeviceInfo)   | Detailed information about an intraoral device (sensor interface). Go to <a href="#DeviceInfo">DeviceInfo</a> for information about this object.  |
-| `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor. Go to <a href="#SensorInfo">SensorInfo</a> for information about this object.             |
+| `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor. Go to <a href="#SensorInfo">SensorInfo</a> for information about this object.                |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure. Go to <a href="#AcquisitionInfo">AcquisitionInfo</a> for information about this object.      |
 | `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image. Go to <a href="#LutInfo">LutInfo</a> for information about this object. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation *(please refer to the `applyLut` property of `AcquisitionInfo`)*.|
-| `exposureInfo`    | string                   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.  |
+| `exposureInfo`    | string                  | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.  |
 
 #### Example
 
@@ -710,6 +706,19 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | >`totalImages`         | number | The total number of images acquired so far in this session. This property will be updated when an image is acquired and the state transitions to `NewImage`.           |
 
 <a href="#SubscribeToAcquisitionStatusEvents">Back to Top</a>
+
+
+### <a name="HashInfo"></a> HashInfo
+
+ Name              | Type                     | Description                            |
+| --------         | --------                 | ------------------------------------   |
+| `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data          |
+| >`alg`           | string                   | Algorithm used to compute the hash     |
+| >>`MD5`          | enum                     | Type of encryption function            |
+| >>`SHA256`       | enum                     | Type of encryption function            |
+| >`hash`          | string                   | The hash value                         |
+
+<a href="#GetAllImages">Back to Top</a>
 
 ### <a name="DeviceInfo"></a> DeviceInfo
 
