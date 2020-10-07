@@ -737,7 +737,7 @@ Describes the image with the following properties.
 ## Models
 To reduce the repetition of long descriptions in the documentation, complex objects are collected in this section. 
 
-### <a name="AcquisitionStatus"></a> AcquisitionStatus Object
+### <a name="AcquisitionStatus"></a> AcquisitionStatus 
 
 | Name                   | Type        | Description                                  |
 | --------               | --------    | ---------------------------------------      |
