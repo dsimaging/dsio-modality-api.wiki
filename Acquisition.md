@@ -794,7 +794,7 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 
 | Name              | Type                     | Description                          |
 | --------          | --------                 | ------------------------------------ |
-| `exposureInfo`    | string                   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.   |
+| `exposureInfo`    | object (ExposureInfo)    | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.   |
 | >`min`    | number (double)         | Minimum value of the exposure scale                           |
 | >`max`    | number (double)         | Maximum value of the exposure scale                           |
 | >`low`    | number (double)         | Low end of the optimal exposure range                         |
