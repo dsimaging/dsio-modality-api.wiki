@@ -418,7 +418,7 @@ Response body schema: application/json
 }
 ```
 
-## Get All Images
+## Get All Images <a name="GetAllImages"></a>
 
 ```
 GET /acquisition/{sensorId}/images
@@ -463,23 +463,7 @@ An array that describes the acquired images where each image has the following p
 | >>`MD5`          | enum                     | Type of encryption function            |
 | >>`SHA256`       | enum                     | Type of encryption function            |
 | >`hash`          | string                   | The hash value                         |
-| `deviceInfo`                             | object (DeviceInfo)   | Detailed information about an intraoral device (sensor interface)  |
-| >`deviceId`     | string                | Unique id of the device                  |
-| >`name`         | string                | Descriptive name of the device           |
-| >`iconUrl`      | string                | Url for an icon representing the device  |
-| >`hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device  |
-| >`status`       | string (DeviceStatus) | Describes the status of the device. Device `status` can be indicated by the following: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.              |
-| >`interfaceType` | string                | Manufacturer's model name of the sensor  |   
-| >`modelName`     | string                | Manufacturer's model name of the sensor  |    
-| >`serialNumber`  | string                | Serial number of the sensor              | 
-| >`version`       | string                | Version of software running in the sensor| 
-| >`battery`       | object (BatteryInfo)  | Contains information about the current state of the battery in the device if applicable | The interface used to connect the device to the system. For example, a USB device may report *usb*, while a network-based device may report *network*.
-| >>`hasBattery`           | boolean       | Flag indicating if the device is battery powered | 
-| >>`percentRemaining`     | number        | A number in the range 0-100 indicating the percentage of battery power remaining | 
-| >>`level`        | string                | A coarse description of the battery power level. May be used to update a color scheme in the user interface. | 
-| ->>`Low`         | enum     | The battery level is low and should be recharged.    | 
-| ->>`Good`        | enum     | The battery level is sufficient.                     | 
-| ->>`Full`        | enum     | The battery was recently recharged.                  | 
+| `deviceInfo`                             | object (DeviceInfo)   | Detailed information about an intraoral device (sensor interface). Go to <a href="#DeviceInfo">AcquisitionStatus</a> for information about this object.  |
 | `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor  |
 | >`modelName`     | string                   | Manufacturer's model name of the sensor|  
 | >`serialNumber`  | string                   | Serial number of the sensor|  
@@ -750,7 +734,29 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 <a href="#SubscribeToAcquisitionStatusEvents">Back to Top</a>
 
 
-[DeviceInfo]
+### DeviceInfo <a name="DeviceInfo"></a> DeviceInfo
+
+| `deviceInfo`                             | object (DeviceInfo)   | Detailed information about an intraoral device (sensor interface)  |
+| >`deviceId`     | string                | Unique id of the device                  |
+| >`name`         | string                | Descriptive name of the device           |
+| >`iconUrl`      | string                | Url for an icon representing the device  |
+| >`hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device       |
+| >`status`       | string (DeviceStatus) | Describes the status of the device. Device `status` can be indicated by the following: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.              |
+| >`interfaceType` | string                | Manufacturer's model name of the sensor  |   
+| >`modelName`     | string                | Manufacturer's model name of the sensor  |    
+| >`serialNumber`  | string                | Serial number of the sensor              | 
+| >`version`       | string                | Version of software running in the sensor| 
+| >`battery`       | object (BatteryInfo)  | Contains information about the current state of the battery in the device if applicable | The interface used to connect the device to the system. For example, a USB device may report *usb*, while a network-based device may report *network*.
+| >>`hasBattery`           | boolean       | Flag indicating if the device is battery powered            | 
+| >>`percentRemaining`     | number        | A number in the range 0-100 indicating the percentage of battery power remaining | 
+| >>`level`        | string                | A coarse description of the battery power level. May be used to update a color scheme in the user interface. | 
+| ->>`Low`         | enum     | The battery level is low and should be recharged.    | 
+| ->>`Good`        | enum     | The battery level is sufficient.                     | 
+| ->>`Full`        | enum     | The battery was recently recharged.                  | 
+
+<a href="#GetAllImages">Back to Top</a>
+
+
 
 [SensorInfo]
 
