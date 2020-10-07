@@ -464,15 +464,9 @@ An array that describes the acquired images where each image has the following p
 | >>`SHA256`       | enum                     | Type of encryption function            |
 | >`hash`          | string                   | The hash value                         |
 | `deviceInfo`                                | object (DeviceInfo)   | Detailed information about an intraoral device (sensor interface). Go to <a href="#DeviceInfo">DeviceInfo</a> for information about this object.  |
-| `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor. Go to <a href="#SensorInfo">SensorInfo</a> for information about this object.                |
+| `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor. Go to <a href="#SensorInfo">SensorInfo</a> for information about this object.             |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure. Go to <a href="#AcquisitionInfo">AcquisitionInfo</a> for information about this object.      |
-| `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation *(please refer to the `applyLut` property of `AcquisitionInfo`)*.|
-| >`gamma`          | number (double)          | Gamma value used in map |
-| >`slope`          | number (double)          | Slope value used in map |
-| >`offset`         | number (double)          | Offset value used in map |
-| >`totalGrays`     | number (integer)         | Total number of gray values in original (unmapped) image   |
-| >`minimumGray`    | number (integer)         | Minimum gray value in original (unmapped) image |
-| >`maximumGray`    | number (integer)         | Maximum gray value in original (unmapped) image |
+| `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image. Go to <a href="#LutInfo">LutInfo</a> for information about this object. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation *(please refer to the `applyLut` property of `AcquisitionInfo`)*.|
 | `exposureInfo`    | string                   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.  |
 
 #### Example
@@ -717,7 +711,6 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 
 <a href="#SubscribeToAcquisitionStatusEvents">Back to Top</a>
 
-
 ### <a name="DeviceInfo"></a> DeviceInfo
 
 | Name            | Type                  | Description                          |
@@ -774,8 +767,19 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 
 <a href="#GetAllImages">Back to Top</a>
 
+### <a name="LutInfo"></a> LutInfo
 
-[LutInfo]
+| Name             | Type                     | Description                            |
+| --------         | --------                 | ------------------------------------   |
+| `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation *(please refer to the `applyLut` property of `AcquisitionInfo`)*.|
+| >`gamma`         | number (double)          | Gamma value used in map |
+| >`slope`         | number (double)          | Slope value used in map |
+| >`offset`        | number (double)          | Offset value used in map |
+| >`totalGrays`    | number (integer)         | Total number of gray values in original (unmapped) image   |
+| >`minimumGray`   | number (integer)         | Minimum gray value in original (unmapped) image              |
+| >`maximumGray`     number (integer)         | Maximum gray value in original (unmapped) image              |
+
+<a href="#GetAllImages">Back to Top</a>
 
 [ExposureInfo]
 
