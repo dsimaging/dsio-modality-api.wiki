@@ -463,7 +463,7 @@ An array that describes the acquired images where each image has the following p
 | >>`MD5`          | enum                     | Type of encryption function            |
 | >>`SHA256`       | enum                     | Type of encryption function            |
 | >`hash`          | string                   | The hash value                         |
-| `deviceInfo`                             | object (DeviceInfo)   | Detailed information about an intraoral device (sensor interface). Go to <a href="#DeviceInfo">AcquisitionStatus</a> for information about this object.  |
+| `deviceInfo`                             | object (DeviceInfo)   | Detailed information about an intraoral device (sensor interface). Go to <a href="#DeviceInfo">DeviceInfo</a> for information about this object.  |
 | `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor  |
 | >`modelName`     | string                   | Manufacturer's model name of the sensor|  
 | >`serialNumber`  | string                   | Serial number of the sensor|  
