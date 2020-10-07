@@ -452,18 +452,18 @@ An array that describes the acquired images where each image has the following p
 | `id`             | string                   | Id of image                          |
 | `width`          | number (integer)         | Width of image in pixels             |
 | `height`         | number (integer)         | Height of image in pixels|
-| `bitsPerPixel`   | number (integer)         | Number of bits used to represent each pixel               |
-| `bytesPerPixel`  | number (integer)         | Number of bytes required to store a pixel                 |
+| `bitsPerPixel`   | number (integer)         | Number of bits used to represent each pixel              |
+| `bytesPerPixel`  | number (integer)         | Number of bytes required to store a pixel                    |
 | `pixelSizeX`     | number (float)           | Horizontal length of a pixel in mm    |
 | `pixelSizeY`     | number (float)           | Vertical length of a pixel in mm      |
-| `previewUrl`     | string                   | Url of a preview (thumbnail) image. *(This image may be compressed and resized to a smaller dimension.)*                                  |
+| `previewUrl`     | string                   | Url of a preview (thumbnail) image. *(This image may be compressed and resized to a smaller dimension.)*                         |
 | `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.              |
-| `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data. Go to <a href="#HashInfo">HashInfo</a> for information about this object.                |
-| `deviceInfo`                                | object (DeviceInfo)   | Detailed information about an intraoral device (sensor interface). Go to <a href="#DeviceInfo">DeviceInfo</a> for information about this object.  |
-| `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor. Go to <a href="#SensorInfo">SensorInfo</a> for information about this object.                |
+| `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data. Go to <a href="#HashInfo">HashInfo</a> for information about this object. |
+| `deviceInfo`     | object (DeviceInfo)   | Detailed information about an intraoral device (sensor interface). Go to <a href="#DeviceInfo">DeviceInfo</a> for information about this object. |
+| `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor. Go to <a href="#SensorInfo">SensorInfo</a> for information about this object.            |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure. Go to <a href="#AcquisitionInfo">AcquisitionInfo</a> for information about this object.      |
 | `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image. Go to <a href="#LutInfo">LutInfo</a> for information about this object. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation *(please refer to the `applyLut` property of `AcquisitionInfo`)*.|
-| `exposureInfo`    | string                  | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.  |
+| `exposureInfo`    | string                  | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality. Go to <a href="#ExposureInfo">ExposureInfo</a> for information about this object.   |
 
 #### Example
 
@@ -790,8 +790,19 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 
 <a href="#GetAllImages">Back to Top</a>
 
-[ExposureInfo]
+### <a name="ExposureInfo"></a> ExposureInfo
 
+| Name              | Type                     | Description                          |
+| --------          | --------                 | ------------------------------------ |
+| `exposureInfo`    | string                   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.   |
+| >`min`    | number (double)         | Minimum value of the exposure scale                           |
+| >`max`    | number (double)         | Maximum value of the exposure scale                           |
+| >`low`    | number (double)         | Low end of the optimal exposure range                         |
+| >`high`   | number (double)         | High end of the optimal exposure range                         |
+| >`optimum`| number (double)         | optimal value for a good exposure in the range [low, high] |
+| >`value`  | number (double)         | Measured exposure value               |
+
+<a href="#GetAllImages">Back to Top</a>
 
 
 
