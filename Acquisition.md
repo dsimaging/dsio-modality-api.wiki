@@ -537,7 +537,7 @@ An array that describes the acquired images where each image has the following p
 ]
 ```
 
-## Get Image 
+## Get Image <a name="GetImage"></a>
 
 ```
 GET /acquisition/{sensorId}/images/{imageId}
@@ -579,11 +579,7 @@ Describes the image with the following properties.
 | `pixelSizeY`     | number (float)           | Vertical length of a pixel in mm      |
 | `previewUrl`     | string                   | Url of a preview (thumbnail) image. *(This image may be compressed and resized to a smaller dimension.)*            |
 | `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.              |
-| `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data         |
-| >`alg`           | string                   | Algorithm used to compute the hash   |
-| >>`MD5`          | enum                     | Type of encryption function          |
-| >>`SHA256`       | enum                     | Type of encryption function          |
-| >`hash`          | string                   | The hash value                       |
+| `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data. Go to <a href="#HashInfo">HashInfo</a> for information about this object. |
 | `deviceInfo`                             | object (DeviceInfo)   | Detailed information about an intraoral device (sensor interface)  |
 | >`deviceId`     | string                | Unique id of the device                  |
 | >`name`         | string                | Descriptive name of the device           |
@@ -718,7 +714,7 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | >>`SHA256`       | enum                     | Type of encryption function            |
 | >`hash`          | string                   | The hash value                         |
 
-<a href="#GetAllImages">Back to Get All Images</a>
+<a href="#GetAllImages">Back to Get All Images</a> or to <a href="#GetImage">Get Image</a>
 
 ### <a name="DeviceInfo"></a> DeviceInfo
 
