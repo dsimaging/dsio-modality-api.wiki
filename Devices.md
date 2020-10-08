@@ -191,7 +191,7 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | >`removed`     | object (DeviceSummary) | Summary information about a device that was just removed.    |
 | >`changed`     | object (DeviceSummary) | Summary information about a device that was changed.         |
 
-<a href="#SubscribeToDeviceEvents">Back to Subscribe to Device Events</a>
+Back to <a href="#SubscribeToDeviceEvents">Subscribe to Device Events</a>
 
 ### <a name="BatteryInfo"></a> BatteryInfo
 
@@ -205,4 +205,4 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | >>`Good`           | enum                  | Battery level is sufficient                               |
 | >>`Full`           | enum                  | Battery was recharged recently                            |
 
-<a href="#GetDeviceInformation">Back to Get Device Information</a>
+Back to <a href="#GetDeviceInformation">Get Device Information</a>
