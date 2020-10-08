@@ -581,16 +581,7 @@ Describes the image with the following properties.
 | `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.              |
 | `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data. Go to <a href="#HashInfo">HashInfo</a> for information about this object. |
 | `deviceInfo`     | object (DeviceInfo)   | Detailed information about an intraoral device (sensor interface). Go to <a href="#DeviceInfo">DeviceInfo</a> for information about this object. |
-| `sensorInfo`     | object (SensorInfo)   | Detailed information about the sensor   |
-| >`modelName`     | string                | Manufacturer's model name of the sensor |    
-| >`serialNumber`  | string                | Serial number of the sensor             | 
-| >`brand`         | string                | Sensor branding information             |
-| >`family`        | string                | Sensor product family                   |
-| >`size`          | number                | Sensor size (0, 1, or 2)                |
-| >`width`         | number                | Sensor width  (in pixels)               |
-| >`height`        | number                | Sensor height (in pixels)               |
-| >`supportsBinning`| boolean              | Flag indicating if the sensor supports Binning. (see *AcquisitionInfo*)            |
-| >`version`       | string     | Version of software running in the sensor          |
+| `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor. Go to <a href="#SensorInfo">SensorInfo</a> for information about this object.            |
 | `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.              |
 | >`enable`        | boolean    | Enables or disables the current acquisition. *Please note that a client may enable acquisition, but the device may not be ready or able to perform an acquisition (i.e., no sensor connected). See `AcquisitionStatus` to determine exposure readiness.*        |
 | `rotation`       | number      | Amount in degrees that the sensor is rotated, starting   clockwise with the cable exiting south, as viewed from the X-ray source. Enum: <ul><li>`0` - Anterior PA of the patient's maxilla <li>`90` - Bitewing on the patient's left side <li>`180` - Anterior PA of the patient's mandible *(sensor is upside down)* <li>`270` - Bitewing on the patient's right side </ul> |
@@ -739,7 +730,7 @@ Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get
 | >`supportsBinning`| boolean                 | Flag indicating if the sensor supports Binning (see `AcquisitionInfo`) |
 | >`version`       | string     | Version of software running in the sensor            |
 
-<a href="#GetAllImages">Back to Get All Images</a>
+Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get Image</a>
 
 ### <a name="AcquisitionInfo"></a> AcquisitionInfo
 
