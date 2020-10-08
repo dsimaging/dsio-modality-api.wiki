@@ -290,8 +290,6 @@ This method offers an alternative to polling the device for exposure status by u
 
 Success code: 200 Subscription started
 
-Error code: 404 Session not found
-
 Response schema: text/event-stream
 
 #### Body  
