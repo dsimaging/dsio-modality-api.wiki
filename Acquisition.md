@@ -669,7 +669,7 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | >`lastImageId`         | string  | The id of the most recent image acquired. This property will be updated when an image is acquired and the state transitions to `NewImage`.              |
 | >`totalImages`         | number | The total number of images acquired so far in this session. This property will be updated when an image is acquired and the state transitions to `NewImage`.           |
 
-<a href="#SubscribeToAcquisitionStatusEvents">Back to Subscribe to Acquisition Status Events</a>
+Back to <a href="#SubscribeToAcquisitionStatusEvents">Subscribe to Acquisition Status Events</a>
 
 
 ### <a name="HashInfo"></a> HashInfo
