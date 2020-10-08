@@ -752,7 +752,7 @@ Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get
 | >`minimumGray`   | number (integer)         | Minimum gray value in original (unmapped) image              |
 | >`maximumGray`   | number (integer)         | Maximum gray value in original (unmapped) image              |
 
-<a href="#GetAllImages">Back to Get All Images</a>
+Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get Image</a>
 
 ### <a name="ExposureInfo"></a> ExposureInfo
 
