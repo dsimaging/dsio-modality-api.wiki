@@ -68,9 +68,9 @@ Response schema: text/event-stream
 | Name           | Type        | Description                                       |
 | --------       | --------    | ---------------------------------------           |
 | `data`         | object      | Describes changes in connected devices.           |
-| >`added`       | object (DeviceSummary) | Summary information about a device that was just added. Please refer to <a href="#DeviceSummary">DeviceSummary</a> for detailed information about this object.    |
-| >`removed`     | object (DeviceSummary) | Summary information about a device that was just removed. Please refer to <a href="#DeviceSummary">DeviceSummary</a> for detailed information about this object.    |
-| >`changed`     | object (DeviceSummary) | Summary information about a device that was changed. Please refer to <a href="#DeviceSummary">DeviceSummary</a> for detailed information about this object.       |
+| >`added`       | object <a href="#DeviceSummary">(DeviceSummary)</a> | Summary information about a device that was just added. Please refer to <a href="#DeviceSummary">DeviceSummary</a> for detailed information about this object.    |
+| >`removed`     | object <a href="#DeviceSummary">(DeviceSummary)</a> | Summary information about a device that was just removed. Please refer to <a href="#DeviceSummary">DeviceSummary</a> for detailed information about this object.    |
+| >`changed`     | object <a href="#DeviceSummary">(DeviceSummary)</a> | Summary information about a device that was changed. Please refer to <a href="#DeviceSummary">DeviceSummary</a> for detailed information about this object.       |
 
 ## Get Device Information <a name="GetDeviceInformation"></a>
 
