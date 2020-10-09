@@ -296,7 +296,7 @@ Response schema: text/event-stream
 
 | Name                   | Type        | Description                                  |
 | --------               | --------    | ---------------------------------------      |
-| `data`                 | object <a href="#AcquisitionStatus">(AcquisitionStatus)</a>   | Describes the state of the current exposure. Go to <a href="#AcquisitionStatus">AcquisitionStatus</a> for information about this object.             |
+| `data`                 | object <a href="#AcquisitionStatus">(AcquisitionStatus)</a>   | Describes the state of the current exposure.        |
 
 ## Get Acquisition Information
 
@@ -454,14 +454,14 @@ An array that describes the acquired images where each image has the following p
 | `bytesPerPixel`  | number (integer)         | Number of bytes required to store a pixel                    |
 | `pixelSizeX`     | number (float)           | Horizontal length of a pixel in mm    |
 | `pixelSizeY`     | number (float)           | Vertical length of a pixel in mm      |
-| `previewUrl`     | string                   | Url of a preview (thumbnail) image. *(This image may be compressed and resized to a smaller dimension.)*                         |
+| `previewUrl`     | string                   | Url of a preview (thumbnail) image. *(This image may be compressed and resized to a smaller dimension.)*         |
 | `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.            |
-| `pixelHash`      | object <a href="#HashInfo">(HashInfo)</a>        | A hash used to verify the integrity of pixel data. Go to <a href="#HashInfo">HashInfo</a> for information about this object. |
-| `deviceInfo`     | object <a href="#DeviceInfo">(DeviceInfo)</a>   | Detailed information about an intraoral device (sensor interface). Go to <a href="#DeviceInfo">DeviceInfo</a> for information about this object. |
-| `sensorInfo`     | object <a href="#SensorInfo">(SensorInfo)</a>      | Detailed information about the sensor. Go to <a href="#SensorInfo">SensorInfo</a> for information about this object.            |
-| `acquisitionInfo`| object <a href="#AcquisitionInfo">(AcquisitionInfo)</a> | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure. Go to <a href="#AcquisitionInfo">AcquisitionInfo</a> for information about this object.            |
-| `lutInfo`        | object <a href="#LutInfo">(LutInfo)</a>         | Describes the lookup table (LUT) mapping applied to an image. Go to <a href="#LutInfo">LutInfo</a> for information about this object. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation *(please refer to the `applyLut` property of `AcquisitionInfo`)*.|
-| `exposureInfo`    | object <a href="#ExposureInfo">(ExposureInfo)</a>   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality. Go to <a href="#ExposureInfo">ExposureInfo</a> for information about this object.   |
+| `pixelHash`      | object <a href="#HashInfo">(HashInfo)</a>    | A hash used to verify the integrity of pixel data.  |
+| `deviceInfo`     | object <a href="#DeviceInfo">(DeviceInfo)</a>| Detailed information about an intraoral device (sensor interface).  |
+| `sensorInfo`     | object <a href="#SensorInfo">(SensorInfo)</a> | Detailed information about the sensor.             |
+| `acquisitionInfo`| object <a href="#AcquisitionInfo">(AcquisitionInfo)</a> | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.             |
+| `lutInfo`        | object <a href="#LutInfo">(LutInfo)</a>         | Describes the lookup table (LUT) mapping applied to an image.  Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation *(please refer to the `applyLut` property of `AcquisitionInfo`)*.|
+| `exposureInfo`    | object <a href="#ExposureInfo">(ExposureInfo)</a>   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.    |
 
 #### Example
 
