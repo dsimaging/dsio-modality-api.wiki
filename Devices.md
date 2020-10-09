@@ -67,7 +67,10 @@ Response schema: text/event-stream
 
 | Name           | Type        | Description                                       |
 | --------       | --------    | ---------------------------------------           |
-| `data`         | object      | Describes changes in connected devices. Please refer to <a href="#DeviceSummary">DeviceSummary</a> for detailed information about this object.          |
+| `data`         | object      | Describes changes in connected devices.           |
+| >`added`       | object (DeviceSummary) | Summary information about a device that was just added. Please refer to <a href="#DeviceSummary">DeviceSummary</a> for detailed information about this object.    |
+| >`removed`     | object (DeviceSummary) | Summary information about a device that was just removed. Please refer to <a href="#DeviceSummary">DeviceSummary</a> for detailed information about this object.    |
+| >`changed`     | object (DeviceSummary) | Summary information about a device that was changed. Please refer to <a href="#DeviceSummary">DeviceSummary</a> for detailed information about this object.       |
 
 ## Get Device Information <a name="GetDeviceInformation"></a>
 
@@ -184,12 +187,13 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 
 ### <a name="DeviceSummary"></a> DeviceSummary
 
-| Name           | Type        | Description                                                             |
-| --------       | --------    | ---------------------------------------                                 |
-| `data`         | object      | Describes changes in connected devices                                  |
-| >`added`       | object (DeviceSummary) | Summary information about a device that was just added.      |
-| >`removed`     | object (DeviceSummary) | Summary information about a device that was just removed.    |
-| >`changed`     | object (DeviceSummary) | Summary information about a device that was changed.         |
+| Name            | Type                  | Description                                                  |
+| --------        | --------              | ---------------------------------------                      |
+| >`deviceId`     | string                | Unique id of the device                                      |
+| >`name`         | string                | Descriptive name of the device                               |
+| >`iconUrl`      | string                | Url for an icon representing the device                      |
+| >`hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device      |
+| >`status`       | string (DeviceStatus) | Describes the status of the device. Device `status` can be indicated by the following: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.          |
 
 Back to <a href="#SubscribeToDeviceEvents">Subscribe to Device Events</a>
 
