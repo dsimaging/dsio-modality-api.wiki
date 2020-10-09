@@ -189,11 +189,11 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 
 | Name            | Type                  | Description                                                  |
 | --------        | --------              | ---------------------------------------                      |
-| >`deviceId`     | string                | Unique id of the device                                      |
-| >`name`         | string                | Descriptive name of the device                               |
-| >`iconUrl`      | string                | Url for an icon representing the device                      |
-| >`hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device      |
-| >`status`       | string (DeviceStatus) | Describes the status of the device. Device `status` can be indicated by the following: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.          |
+| >>`deviceId`     | string                | Unique id of the device                                      |
+| >>`name`         | string                | Descriptive name of the device                               |
+| >>`iconUrl`      | string                | Url for an icon representing the device                      |
+| >>`hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device      |
+| >>`status`       | string (DeviceStatus) | Describes the status of the device. Device `status` can be indicated by the following: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.          |
 
 Back to <a href="#SubscribeToDeviceEvents">Subscribe to Device Events</a>
 
