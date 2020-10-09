@@ -697,7 +697,7 @@ Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get
 | >`battery`       | object (BatteryInfo)  | Contains information about the current state of the battery in the device, if applicable. | The interface used to connect the device to the system. For example, a USB device may report *usb*, while a network-based device may report *network*.
 | >>`hasBattery`           | boolean       | Flag indicating if the device is battery powered            | 
 | >>`percentRemaining`     | number        | A number in the range 0-100 indicating the percentage of battery power remaining | 
-| >>`level`        | string                | A coarse description of the battery power level and may be used to update a color scheme in the user interface. The following battery status conditions are available. Enum: <ul><li> `Low` - battery level is low and should be recharged <li> `Good` - battery level is sufficient <li> `Full` - battery was recently recharged. </ul>| 
+| >>`level`        | string                | A coarse description of the battery power level that may be used to update a color scheme in the user interface. The following battery status conditions are available. Enum: <ul><li> `Low` - battery level is low and should be recharged <li> `Good` - battery level is sufficient <li> `Full` - battery was recently recharged. </ul>| 
 
 Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get Image</a>
 
