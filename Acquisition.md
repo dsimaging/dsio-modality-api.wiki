@@ -675,7 +675,7 @@ Back to <a href="#SubscribeToAcquisitionStatusEvents">Subscribe to Acquisition S
  Name              | Type                     | Description                            |
 | --------         | --------                 | ------------------------------------   |
 | `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data         |
-| >`alg`           | string                   | Algorithm used to compute the hash. Two types of encryption functions are available: <ul><li>`MD5`<li>`SHA256`</ul>    |
+| >`alg`           | string                   | Algorithm used to compute the hash. Two types of encryption functions are available. Enum: <ul><li>`MD5`<li>`SHA256`</ul>    |
 | >`hash`          | string                   | The hash value                         |
 
 Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get Image</a>
@@ -697,10 +697,7 @@ Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get
 | >`battery`       | object (BatteryInfo)  | Contains information about the current state of the battery in the device, if applicable. | The interface used to connect the device to the system. For example, a USB device may report *usb*, while a network-based device may report *network*.
 | >>`hasBattery`           | boolean       | Flag indicating if the device is battery powered            | 
 | >>`percentRemaining`     | number        | A number in the range 0-100 indicating the percentage of battery power remaining | 
-| >>`level`        | string                | A coarse description of the battery power level. May be used to update a color scheme in the user interface. | 
-| ->>`Low`         | enum     | The battery level is low and should be recharged.    | 
-| ->>`Good`        | enum     | The battery level is sufficient.                     | 
-| ->>`Full`        | enum     | The battery was recently recharged.                  | 
+| >>`level`        | string                | A coarse description of the battery power level and may be used to update a color scheme in the user interface. The following battery status conditions are available. Enum: <ul><li> `Low` - The battery level is low and should be recharged <li> `Good` - The battery level is sufficient <li> `Full` - The battery was recently recharged. </ul>| 
 
 Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get Image</a>
 
