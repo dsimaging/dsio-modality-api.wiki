@@ -19,11 +19,11 @@ Request body schema: application/json
 
 #### Body
 
-| Name               | Type        | Description                       |
+| Name               | Type        | Description                      |
 | --------           | --------    | --------------------             |
 | `deviceId`         | string      | Unique id of the device          |
-| `clientname`       | string      | Client-provided string that identifies the client that created the session.                                             |
-| `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                             |
+| `clientname`       | string      | Client-provided string that identifies the client that created the session.                                        |
+| `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.               |
 
 #### Example
 
@@ -296,7 +296,7 @@ Response schema: text/event-stream
 
 | Name                   | Type        | Description                                  |
 | --------               | --------    | ---------------------------------------      |
-| `data`                 | object (AcquisitionStatus)   | Describes the state of the current exposure. Go to <a href="#AcquisitionStatus">AcquisitionStatus</a> for information about this object.             |
+| `data`                 | object <a href="#AcquisitionStatus">(AcquisitionStatus)</a>   | Describes the state of the current exposure. Go to <a href="#AcquisitionStatus">AcquisitionStatus</a> for information about this object.             |
 
 ## Get Acquisition Information
 
@@ -455,11 +455,11 @@ An array that describes the acquired images where each image has the following p
 | `pixelSizeX`     | number (float)           | Horizontal length of a pixel in mm    |
 | `pixelSizeY`     | number (float)           | Vertical length of a pixel in mm      |
 | `previewUrl`     | string                   | Url of a preview (thumbnail) image. *(This image may be compressed and resized to a smaller dimension.)*                         |
-| `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.              |
+| `imageUrl`       | string                   | Url of the image. The image returned from this url will be represented as a standard uncompressed image format, such as, PNG or TIFF.            |
 | `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data. Go to <a href="#HashInfo">HashInfo</a> for information about this object. |
 | `deviceInfo`     | object (DeviceInfo)   | Detailed information about an intraoral device (sensor interface). Go to <a href="#DeviceInfo">DeviceInfo</a> for information about this object. |
 | `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor. Go to <a href="#SensorInfo">SensorInfo</a> for information about this object.            |
-| `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure. Go to <a href="#AcquisitionInfo">AcquisitionInfo</a> for information about this object.      |
+| `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure. Go to <a href="#AcquisitionInfo">AcquisitionInfo</a> for information about this object.            |
 | `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image. Go to <a href="#LutInfo">LutInfo</a> for information about this object. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation *(please refer to the `applyLut` property of `AcquisitionInfo`)*.|
 | `exposureInfo`    | object (ExposureInfo)   | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality. Go to <a href="#ExposureInfo">ExposureInfo</a> for information about this object.   |
 
