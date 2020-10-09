@@ -200,9 +200,7 @@ Back to <a href="#SubscribeToDeviceEvents">Subscribe to Device Events</a>
 | `battery`          | object (BatteryInfo)  | Current battery status (if applicable)                    |
 | >`hasbattery`      | boolean               | Flag indicating if the device is battery-powered          |
 | >`percentRemaining`| number (float)        | Number in the range 0-100 indicating the percentage of battery power remaining |
-| >`level`           | string                | Coarse description of the battery power level. May be used to update a color scheme in the user interface.           |
-| >>`Low`            | enum                  | Battery level is low and should be recharged              |
-| >>`Good`           | enum                  | Battery level is sufficient                               |
-| >>`Full`           | enum                  | Battery was recharged recently                            |
+| >`level`           | string                | A coarse description of the battery power level that may be used to update a color scheme in the user interface. The following battery status conditions are available. Enum: <ul><li>`Low` -  battery level is low and should be recharged <li>`Good` - battery level is sufficient <li>`Full - 
+battery was recharged recently</ul>          |
 
 Back to <a href="#GetDeviceInformation">Get Device Information</a>
