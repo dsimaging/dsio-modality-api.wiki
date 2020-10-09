@@ -675,9 +675,7 @@ Back to <a href="#SubscribeToAcquisitionStatusEvents">Subscribe to Acquisition S
  Name              | Type                     | Description                            |
 | --------         | --------                 | ------------------------------------   |
 | `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data         |
-| >`alg`           | string                   | Algorithm used to compute the hash     |
-| >>`MD5`          | enum                     | Type of encryption function            |
-| >>`SHA256`       | enum                     | Type of encryption function            |
+| >`alg`           | string                   | Algorithm used to compute the hash. Two types of encryption functions are available: <ul><li>`MD5`<li>`SHA256`</ul>    |
 | >`hash`          | string                   | The hash value                         |
 
 Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get Image</a>
