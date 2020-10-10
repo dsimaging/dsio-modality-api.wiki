@@ -102,7 +102,7 @@ Response schema: application/json
 | `name`             | string                | Descriptive name of the device           |
 | `iconUrl`          | string                | Url for an icon representing the device  |
 | `hasSensor`        | boolean               | Flag indicating if a sensor is connected to this device          |
-| `status`           | string (DeviceStatus) | Describes the status of the device. Device `status` can be indicated by the following: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>       |
+| `status`           | string (DeviceStatus) | Describes the status of the device. Enum: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>       |
 | `interfaceType`    | string                | Interface that connects the device to the system               |
 | `modelName`        | string                | Manufacturer's model name of the device  |
 | `serialNumber`     | string                | Serial number of the device              |
@@ -193,7 +193,7 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | >>`name`         | string                | Descriptive name of the device                               |
 | >>`iconUrl`      | string                | Url for an icon representing the device                      |
 | >>`hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device      |
-| >>`status`       | string (DeviceStatus) | Describes the status of the device. Device `status` can be indicated by the following: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.          |
+| >>`status`       | string (DeviceStatus) | Describes the status of the device. Enum: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.          |
 
 Back to <a href="#SubscribeToDeviceEvents">Subscribe to Device Events</a>
 
@@ -204,6 +204,6 @@ Back to <a href="#SubscribeToDeviceEvents">Subscribe to Device Events</a>
 | `battery`          | object (BatteryInfo)  | Current battery status (if applicable)                    |
 | >`hasbattery`      | boolean               | Flag indicating if the device is battery-powered          |
 | >`percentRemaining`| number (float)        | Number in the range 0-100 indicating the percentage of battery power remaining |
-| >>`level`        | string                | A coarse description of the battery power level that may be used to update a color scheme in the user interface. The following battery status conditions are available. Enum: <ul><li> `Low` - battery level is low and should be recharged <li> `Good` - battery level is sufficient <li> `Full` - battery was recently recharged. </ul>| 
+| >>`level`        | string                | A coarse description of the battery power level that may be used to update a color scheme in the user interface. Enum: <ul><li> `Low` - battery level is low and should be recharged <li> `Good` - battery level is sufficient <li> `Full` - battery was recently recharged. </ul>| 
 
 Back to <a href="#GetDeviceInformation">Get Device Information</a>
