@@ -43,7 +43,7 @@ Success code:
 Error codes:
 * 400 Invalid request
 * 404 Device not found
-* 409 Device in use
+* 409 Device is in use
 * 500 Internal error
 * 507 Not enough storage available
 
@@ -165,7 +165,9 @@ Request body schema: application/json
 
 Success code: 200 Session was successfully updated
 
-Error code: 404 Session not found
+Error codes:
+* 404 Device not found
+* 409 Device is in use
 
 Response schema: application/json
 
