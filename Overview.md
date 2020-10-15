@@ -4,7 +4,7 @@ The Dentsply Sirona Intraoral Modality API is a RESTful API that can be used to 
 The API is separated into two functional categories: 
 
 1. Devices: includes the methods for obtaining the status and information about connected sensors
-2. Images: includes the methods for creating and managing an image acquisition session.
+2. Acquisition: includes the methods for creating and managing an image acquisition session.
 
 The API can be used as described in this documentation without the presence of Sidexis software.
 
