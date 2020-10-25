@@ -24,7 +24,7 @@ Each API call described in the documentation is divided into several sections. L
 
 API calls are described on either the Devices or the Acquisition page of the documentation. If you are looking for methods that obtain the status and information about connected sensors, you will find them on the `Devices` page. For methods that create and manage an image acquisition session, these are described on the `Acquisition` page.
 
-### API Method
+### Methods
 
 In this section you can find a brief introduction of what each API method does and how it can be used. The methods supported by the DS Intraoral Modality can be categorized by the following actions:
 
@@ -40,3 +40,29 @@ The verbs `GET`, `POST`, `PUT`, and `DELETE` represent different ways in which a
 To refine the request further, choose either the devices or the acquisition path, and any additional routes, described by the API, to complete the request, as in the following example for the Get Sensor Information method: 
 
 `https://localhost:43809/api/v1/devices/deviceId/sensor`
+
+### Authorization
+
+This section contains a list of authorization methods that support and validate API requests.
+
+### Requests
+
+Several methods include a request body, sometimes referred to as a payload, as an object in the form of JSON data. The following methods include a request body:
+
+1. `POST` – Create Acquisition Session
+2. `PUT` – Update Acquisition Session
+3. `PUT` – Update Acquisition Information.
+
+Additional information is supplied in the Body section.
+
+### Path Parameters
+
+Some methods require path parameters. A common path parameter for acquisition methods is the `sessionId`, which is part of the endpoint needed for actions such as retrieving information about an image acquisition session:
+
+```
+(GET /acquisition/{sessionId}) 
+```
+
+In another example, a `sessionId` and an `imageId` are both required parameters when requesting detailed information about a particular image in the current acquisition session:
+
+`(GET /acquisition/{sensorId}/images/{imageId})`
