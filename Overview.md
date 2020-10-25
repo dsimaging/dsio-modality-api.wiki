@@ -22,7 +22,7 @@ The Dentsply Sirona Intraoral Modality API can be used for several purposes, inc
 
 Each API call described in the documentation is divided into several sections. Let's look at those more closely. 
 
-API calls are described on either the Devices or the Acquisition page of the documentation. If you are looking for methods that obtain the status and information about connected sensors, you will find them on the `Devices` page. For methods that create and manage an image acquisition session, these are described on the `Acquisition` page.
+API calls are described on either the `Devices` or the `Acquisition` page of the documentation. If you are looking for methods that obtain the status and information about connected sensors, you will find them on the `Devices` page. For methods that create and manage an image acquisition session, these are described on the `Acquisition` page.
 
 ### Methods
 
