@@ -59,9 +59,8 @@ Additional information is supplied in the Body section.
 
 Some methods require path parameters. A common path parameter for acquisition methods is the `sessionId`, which is part of the endpoint needed for actions such as retrieving information about an image acquisition session:
 
-```
-(GET /acquisition/{sessionId}) 
-```
+`(GET /acquisition/{sessionId})`
+
 In another example, a `sessionId` and an `imageId` are both required parameters when requesting detailed information about a particular image in the current acquisition session:
 
 `(GET /acquisition/{sensorId}/images/{imageId})`
