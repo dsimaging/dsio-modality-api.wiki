@@ -35,8 +35,8 @@ In this section you can find a brief introduction of what each API method does a
 
 The verbs GET, POST, PUT, and DELETE represent different ways in which an API method can accomplish a specific task. Each request also requires a base URL, which includes the version of the REST API, forming the following as an example: 
 
-https://localhost:43809/api/v1 
+`https://localhost:43809/api/v1` 
 
 To refine the request further, choose either the devices or the acquisition path, and any additional routes, described by the API, to complete the request, as in the following example for the Get Sensor Information method: 
 
-https://localhost:43809/api/v1/devices/deviceId/sensor  
+`https://localhost:43809/api/v1/devices/deviceId/sensor  `
