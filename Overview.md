@@ -62,7 +62,6 @@ Some methods require path parameters. A common path parameter for acquisition me
 ```
 (GET /acquisition/{sessionId}) 
 ```
-
 In another example, a `sessionId` and an `imageId` are both required parameters when requesting detailed information about a particular image in the current acquisition session:
 
 `(GET /acquisition/{sensorId}/images/{imageId})`
