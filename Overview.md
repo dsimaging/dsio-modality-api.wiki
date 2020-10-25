@@ -17,3 +17,26 @@ The Dentsply Sirona Intraoral Modality API can be used for several purposes, inc
 * 	Create, control, and delete an image acquisition session
 * 	Monitor the status of exposure events
 * 	Retrieve all images, or a specific image, with extended information.
+
+## Document Structure
+
+Each API call described in the documentation is divided into several sections. Let's look at those more closely. 
+
+API calls are described on either the Devices or the Acquisition page of the documentation. If you are looking for methods that obtain the status and information about connected sensors, you will find them on the `Devices` page. For methods that create and manage an image acquisition session, these are described on the `Acquisition` page.
+
+### API Method
+
+In this section you can find a brief introduction of what each API method does and how it can be used. The methods supported by the DS Intraoral Modality can be categorized by the following actions:
+
+1. `GET` – Retrieves information about devices, images, or events
+2. `POST` – Creates an acquisition session using the connected device
+3. `PUT` – Enables image acquisition when acquisition information is available
+4. `DELETE` – Deletes the session and its images to make the device available again.
+
+The verbs GET, POST, PUT, and DELETE represent different ways in which an API method can accomplish a specific task. Each request also requires a base URL, which includes the version of the REST API, forming the following as an example: 
+
+https://localhost:43809/api/v1 
+
+To refine the request further, choose either the devices or the acquisition path, and any additional routes, described by the API, to complete the request, as in the following example for the Get Sensor Information method: 
+
+https://localhost:43809/api/v1/devices/deviceId/sensor  
