@@ -25,7 +25,7 @@ Response schema: application/json
 
 | Type                                            | Description                              |
 | --------                                        | ---------------------------------------- |
-| array <a href="#DeviceInfo">(DeviceInfo)</a>    | Detailed device information              |
+| `array` <a href="#DeviceInfo">(DeviceInfo)</a>    | Detailed device information              |
 
 #### Example
 
@@ -99,7 +99,7 @@ Response schema: application/json
 
 | Type                                            | Description                              |
 | --------                                        | ---------------------------------------- |
-| array <a href="#DeviceInfo">(DeviceInfo)</a>    | Detailed device information              |
+| `array` <a href="#DeviceInfo">(DeviceInfo)</a>    | Detailed device information              |
 
 #### Example
 
