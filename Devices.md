@@ -28,7 +28,7 @@ Response schema: application/json
 | `deviceId`     | string                | Unique id of the device                  |
 | `name`         | string                | Descriptive name of the device           |
 | `iconUrl`      | string                | Url for an icon representing the device  |
-| `hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device  |
+| `hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device      |
 | `status`       | string (DeviceStatus) | Describes the status of the device. Enum: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul> The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.       |
 
 #### Example
@@ -41,6 +41,11 @@ Response schema: application/json
     "iconUrl": "string",
     "hasSensor": "true",
     "status": "Available"
+    "interfaceType": "usb",
+    "modelName": "Schick AE USB Interface",
+    "serialNumber": "34-05921813233",
+    "version": 1.2,
+    "battery": null
   }
 ]
 ```
@@ -101,7 +106,7 @@ Response schema: application/json
 | `deviceId`         | string                | Unique id of the device                  |
 | `name`             | string                | Descriptive name of the device           |
 | `iconUrl`          | string                | Url for an icon representing the device  |
-| `hasSensor`        | boolean               | Flag indicating if a sensor is connected to this device          |
+| `hasSensor`        | boolean               | Flag indicating if a sensor is connected to this device       |
 | `status`           | string (DeviceStatus) | Describes the status of the device. Enum: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>       |
 | `interfaceType`    | string                | Interface that connects the device to the system               |
 | `modelName`        | string                | Manufacturer's model name of the device  |
@@ -189,20 +194,19 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 
 | Name            | Type                  | Description                          |
 | --------        | --------              | ------------------------------------ |
-| `deviceInfo`                            | object (DeviceInfo)   | Detailed information about an intraoral device (sensor interface)  |
-| >`deviceId`     | string                | Unique id of the device                  |
-| >`name`         | string                | Descriptive name of the device           |
-| >`iconUrl`      | string                | Url for an icon representing the device  |
-| >`hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device       |
-| >`status`       | string (DeviceStatus) | Describes the status of the device. Enum: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.              |
-| >`interfaceType` | string                | The interface used to connect the device to the system. For example, a USB device may report *usb*, while a network-based device may report *network*.  |   
-| >`modelName`     | string                | Manufacturer's model name of the device   |    
-| >`serialNumber`  | string                | Serial number of the device               | 
-| >`version`       | string                | Version of software running in the device | 
-| >`battery`       | object (BatteryInfo)  | Contains information about the current state of the battery in the device, if applicable. | The interface used to connect the device to the system. For example, a USB device may report *usb*, while a network-based device may report *network*.
-| >>`hasBattery`           | boolean       | Flag indicating if the device is battery powered            | 
-| >>`percentRemaining`     | number        | A number in the range 0-100 indicating the percentage of battery power remaining | 
-| >>`level`        | string                | A coarse description of the battery power level that may be used to update a color scheme in the user interface. The following battery status conditions are available. Enum: <ul><li> `Low` - battery level is low and should be recharged <li> `Good` - battery level is sufficient <li> `Full` - battery was recently recharged. </ul>| 
+| `deviceId`     | string                | Unique id of the device                  |
+| `name`         | string                | Descriptive name of the device           |
+| `iconUrl`      | string                | Url for an icon representing the device  |
+| `hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device       |
+| `status`       | string (DeviceStatus) | Describes the status of the device. Enum: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.              |
+| `interfaceType` | string                | The interface used to connect the device to the system. For example, a USB device may report *usb*, while a network-based device may report *network*.  |   
+| `modelName`     | string                | Manufacturer's model name of the device   |    
+| `serialNumber`  | string                | Serial number of the device               | 
+| `version`       | string                | Version of software running in the device | 
+| `battery`       | object (BatteryInfo)  | Contains information about the current state of the battery in the device, if applicable. | The interface used to connect the device to the system. For example, a USB device may report *usb*, while a network-based device may report *network*.
+| >`hasBattery`           | boolean       | Flag indicating if the device is battery powered            | 
+| >`percentRemaining`     | number        | A number in the range 0-100 indicating the percentage of battery power remaining | 
+| >`level`        | string                | A coarse description of the battery power level that may be used to update a color scheme in the user interface. The following battery status conditions are available. Enum: <ul><li> `Low` - battery level is low and should be recharged <li> `Good` - battery level is sufficient <li> `Full` - battery was recently recharged. </ul>| 
 
 Back to <a href="#SubscribeToDeviceEvents">Subscribe to Device Events</a>
 
@@ -211,9 +215,8 @@ Back to <a href="#SubscribeToDeviceEvents">Subscribe to Device Events</a>
 
 | Name               | Type                  | Description                                               |
 | --------           | --------              | ---------------------------------------                   |
-| `battery`          | object (BatteryInfo)  | Current battery status (if applicable)                    |
-| >`hasbattery`      | boolean               | Flag indicating if the device is battery-powered          |
-| >`percentRemaining`| number (float)        | Number in the range 0-100 indicating the percentage of battery power remaining |
-| >>`level`        | string                | A coarse description of the battery power level that may be used to update a color scheme in the user interface. Enum: <ul><li> `Low` - battery level is low and should be recharged <li> `Good` - battery level is sufficient <li> `Full` - battery was recently recharged. </ul>| 
+| `hasbattery`       | boolean               | Flag indicating if the device is battery-powered          |
+| `percentRemaining` | number (float)        | Number in the range 0-100 indicating the percentage of battery power remaining |
+| >`level`           | string                | A coarse description of the battery power level that may be used to update a color scheme in the user interface. Enum: <ul><li> `Low` - battery level is low and should be recharged <li> `Good` - battery level is sufficient <li> `Full` - battery was recently recharged. </ul>| 
 
 Back to <a href="#GetDeviceInformation">Get Device Information</a>
