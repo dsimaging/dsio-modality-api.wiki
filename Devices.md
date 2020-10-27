@@ -69,9 +69,9 @@ Response schema: text/event-stream
 | Name           | Type        | Description                                       |
 | --------       | --------    | ---------------------------------------           |
 | `data`         | object      | Describes changes in connected devices.           |
-| >`added`       | object <a href="#DeviceInfo">(DeviceInfo)</a> | Detailed information about an intraoral device (sensor interface) that was just added.      |
-| >`removed`     | object <a href="#DeviceInfo">(DeviceInfo)</a> | Detailed information about an intraoral device (sensor interface)  that was just removed.    |
-| >`changed`     | object <a href="#DeviceInfo">(DeviceInfo)</a> | Detailed information about an intraoral device (sensor interface)  that was changed.         |
+| >`added`       | object <a href="#DeviceInfo">(DeviceInfo)</a> | Detailed information about an intraoral device (sensor interface) that was just added      |
+| >`removed`     | object <a href="#DeviceInfo">(DeviceInfo)</a> | Detailed information about an intraoral device (sensor interface)  that was just removed    |
+| >`changed`     | object <a href="#DeviceInfo">(DeviceInfo)</a> | Detailed information about an intraoral device (sensor interface)  that was changed         |
 
 ## Get Device Information <a name="GetDeviceInformation"></a>
 
