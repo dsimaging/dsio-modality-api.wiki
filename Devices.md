@@ -195,4 +195,4 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | >`percentRemaining`     | number        | A number in the range 0-100 indicating the percentage of battery power remaining | 
 | >`level`        | string                | A coarse description of the battery power level that may be used to update a color scheme in the user interface. The following battery status conditions are available. Enum: <ul><li> `Low` - battery level is low and should be recharged <li> `Good` - battery level is sufficient <li> `Full` - battery was recently recharged. </ul>| 
 
-Back to <a href="#SubscribeToDeviceEvents">Subscribe to Device Events</a> or <a href="#GetAllDevices">Get All Devices</a> or <a href="GetDeviceInformation">Get Device Information</a>
+Back to <a href="#SubscribeToDeviceEvents">Subscribe to Device Events</a> or <a href="#GetAllDevices">Get All Devices</a> or <a href="#GetDeviceInformation">Get Device Information</a>
