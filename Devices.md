@@ -3,7 +3,7 @@ This category refers to  one or more devices that are managed by the modality se
 
 The following methods, listed and described below, provide extended information on the connected device, its status and availability.
 
-## Get All Devices
+## Get All Devices <a name="GetAllDevices"></a>
 
 `GET /devices`
 
@@ -196,14 +196,3 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | >`level`        | string                | A coarse description of the battery power level that may be used to update a color scheme in the user interface. The following battery status conditions are available. Enum: <ul><li> `Low` - battery level is low and should be recharged <li> `Good` - battery level is sufficient <li> `Full` - battery was recently recharged. </ul>| 
 
 Back to <a href="#SubscribeToDeviceEvents">Subscribe to Device Events</a> or <a href="#GetAllDevices">Get All Devices</a> or <a href="GetDeviceInformation">Get Device Information</a>
-
-
-### <a name="BatteryInfo"></a> BatteryInfo
-
-| Name               | Type                  | Description                                               |
-| --------           | --------              | ---------------------------------------                   |
-| `hasbattery`       | boolean               | Flag indicating if the device is battery-powered          |
-| `percentRemaining` | number (float)        | Number in the range 0-100 indicating the percentage of battery power remaining |
-| >`level`           | string                | A coarse description of the battery power level that may be used to update a color scheme in the user interface. Enum: <ul><li> `Low` - battery level is low and should be recharged <li> `Good` - battery level is sufficient <li> `Full` - battery was recently recharged. </ul>| 
-
-Back to <a href="#GetDeviceInformation">Get Device Information</a>
