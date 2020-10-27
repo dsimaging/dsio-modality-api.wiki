@@ -51,7 +51,7 @@ Response schema: application/json
 GET /devices/subscribe
 ```
 
-Subscribe to changes in the Device list using Server Sent Events (EventSource). The API service will send this event when a device is added, removed or changed. The event data consists of a `DeviceSummary` object indicating the device that changed. API consumers can update their own list accordingly, or retrieve an updated list of devices using the `GET /devices` method.
+Subscribe to changes in the Device list using Server Sent Events (EventSource). The API service will send this event when a device is added, removed or changed. The event data consists of a `DeviceInfo` object indicating the device that changed. API consumers can update their own list accordingly, or retrieve an updated list of devices using the `GET /devices` method.
 
 ### Authorization
 
@@ -68,9 +68,9 @@ Response schema: text/event-stream
 | Name           | Type        | Description                                       |
 | --------       | --------    | ---------------------------------------           |
 | `data`         | object      | Describes changes in connected devices.           |
-| >`added`       | object <a href="#DeviceInfo">(DeviceSummary)</a> | Detailed information about an intraoral device (sensor interface) that was just added.      |
-| >`removed`     | object <a href="#DeviceInfo">(DeviceSummary)</a> | Detailed information about an intraoral device (sensor interface)  that was just removed.    |
-| >`changed`     | object <a href="#DeviceInfo">(DeviceSummary)</a> | Detailed information about an intraoral device (sensor interface)  that was changed.         |
+| >`added`       | object <a href="#DeviceInfo">(DeviceInfo)</a> | Detailed information about an intraoral device (sensor interface) that was just added.      |
+| >`removed`     | object <a href="#DeviceInfo">(DeviceInfo)</a> | Detailed information about an intraoral device (sensor interface)  that was just removed.    |
+| >`changed`     | object <a href="#DeviceInfo">(DeviceInfo)</a> | Detailed information about an intraoral device (sensor interface)  that was changed.         |
 
 ## Get Device Information <a name="GetDeviceInformation"></a>
 
