@@ -664,22 +664,20 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 
 | Name                   | Type        | Description                                  |
 | --------               | --------    | ---------------------------------------      |
-| `data`                 | object (AcquisitionStatus)   | Describes the state of the current exposure         |
-| >`ready`               | boolean     | Indicates exposure readiness of the sensor. Use this property to update the user with information regarding exposure readiness.       |
+| `ready`               | boolean     | Indicates exposure readiness of the sensor. Use this property to update the user with information regarding exposure readiness.       |
 | `state`               | string      | The state of the current exposure. Enum: <ul><li>`Error` - an error has occurred and acquisition is unavailable <li>`LowBattery` - device has insufficient power and must be recharged <li>`InsufficientStorage` - not enough storage is available for the next exposure <li>`NoHardware` - device is no longer detected or is no longer connected. <li>`NoSensor` - no sensor is connected to the device <li>`Initializing` - device is initializing the sensor and preparing for an exposure <li>`NoAcquisitionInfo` - initial state in preparation for, and transition to, image exposure <li>`Ready` - device is ready for an exposure <li>`Reading` - an exposure occurred and the sensor is being read <li>`Processing` - device is processing image data received from the sensor <li>`Storing` - device is storing image data <li>`NewImage` - an exposure has just completed and a new image is available. </ul>
-| >`lastImageId`         | string  | The id of the most recent image acquired. This property will be updated when an image is acquired and the state transitions to `NewImage`.              |
-| >`totalImages`         | number | The total number of images acquired so far in this session. This property will be updated when an image is acquired and the state transitions to `NewImage`.           |
+| `lastImageId`         | string  | The id of the most recent image acquired. This property will be updated when an image is acquired and the state transitions to `NewImage`.              |
+| `totalImages`         | number | The total number of images acquired so far in this session. This property will be updated when an image is acquired and the state transitions to `NewImage`.           |
 
 Back to <a href="#SubscribeToAcquisitionStatusEvents">Subscribe to Acquisition Status Events</a>
 
 
 ### <a name="HashInfo"></a> HashInfo
 
- Name              | Type                     | Description                            |
-| --------         | --------                 | ------------------------------------   |
-| `pixelHash`      | object (HashInfo)        | A hash used to verify the integrity of pixel data         |
-| >`alg`           | string                   | Algorithm used to compute the hash. Two types of encryption functions are available. Enum: <ul><li>`MD5`<li>`SHA256`.</ul>    |
-| >`hash`          | string                   | The hash value                         |
+ Name             | Type                    | Description                            |
+| --------        | --------                | ------------------------------------   |
+| `alg`           | string                  | Algorithm used to compute the hash. Two types of encryption functions are available. Enum: <ul><li>`MD5`<li>`SHA256`.</ul>    |
+| `hash`          | string                  | The hash value                         |
 
 Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get Image</a>
 
@@ -687,20 +685,19 @@ Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get
 
 | Name            | Type                  | Description                          |
 | --------        | --------              | ------------------------------------ |
-| `deviceInfo`                            | object (DeviceInfo)   | Detailed information about an intraoral device (sensor interface)  |
-| >`deviceId`     | string                | Unique id of the device                  |
-| >`name`         | string                | Descriptive name of the device           |
-| >`iconUrl`      | string                | Url for an icon representing the device  |
-| >`hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device       |
-| >`status`       | string (DeviceStatus) | Describes the status of the device. Enum: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.              |
-| >`interfaceType` | string                | The interface used to connect the device to the system. For example, a USB device may report *usb*, while a network-based device may report *network*.  |   
-| >`modelName`     | string                | Manufacturer's model name of the device   |    
-| >`serialNumber`  | string                | Serial number of the device               | 
-| >`version`       | string                | Version of software running in the device | 
-| >`battery`       | object (BatteryInfo)  | Contains information about the current state of the battery in the device, if applicable. | The interface used to connect the device to the system. For example, a USB device may report *usb*, while a network-based device may report *network*.
-| >>`hasBattery`           | boolean       | Flag indicating if the device is battery powered            | 
-| >>`percentRemaining`     | number        | A number in the range 0-100 indicating the percentage of battery power remaining | 
-| >>`level`        | string                | A coarse description of the battery power level that may be used to update a color scheme in the user interface. The following battery status conditions are available. Enum: <ul><li> `Low` - battery level is low and should be recharged <li> `Good` - battery level is sufficient <li> `Full` - battery was recently recharged. </ul>| 
+| `deviceId`      | string                | Unique id of the device                  |
+| `name`          | string                | Descriptive name of the device           |
+| `iconUrl`       | string                | Url for an icon representing the device  |
+| `hasSensor`     | boolean               | Flag indicating if a sensor is connected to this device       |
+| `status`        | string (DeviceStatus) | Describes the status of the device. Enum: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.              |
+| `interfaceType` | string                | The interface used to connect the device to the system. For example, a USB device may report *usb*, while a network-based device may report *network*. |   
+| `modelName`     | string                | Manufacturer's model name of the device   |    
+| `serialNumber`  | string                | Serial number of the device               | 
+| `version`       | string                | Version of software running in the device | 
+| `battery`       | object (BatteryInfo)  | Contains information about the current state of the battery in the device, if applicable. | The interface used to connect the device to the system. For example, a USB device may report *usb*, while a network-based device may report *network*.
+| >`hasBattery`           | boolean       | Flag indicating if the device is battery powered            | 
+| >`percentRemaining`     | number        | A number in the range 0-100 indicating the percentage of battery power remaining | 
+| >`level`        | string                | A coarse description of the battery power level that may be used to update a color scheme in the user interface. The following battery status conditions are available. Enum: <ul><li> `Low` - battery level is low and should be recharged <li> `Good` - battery level is sufficient <li> `Full` - battery was recently recharged. </ul>| 
 
 Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get Image</a>
 
@@ -708,16 +705,15 @@ Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get
 
 | Name             | Type                     | Description                            |
 | --------         | --------                 | ------------------------------------   |
-| `sensorInfo`     | object (SensorInfo)      | Detailed information about the sensor  |
-| >`modelName`     | string                   | Manufacturer's model name of the sensor|  
-| >`serialNumber`  | string                   | Serial number of the sensor|  
-| >`brand`         | string                   | Sensor branding information            |
-| >`family`        | string                   | Sensor product family                  |
-| >`size`          | number                   | Sensor size (0, 1, or 2)               |
-| >`width`         | number                   | Sensor width  (in pixels)              |
-| >`height`        | number                   | Sensor height (in pixels)              |
-| >`supportsBinning`| boolean                 | Flag indicating if the sensor supports Binning (see `AcquisitionInfo`) |
-| >`version`       | string     | Version of software running in the sensor            |
+| `modelName`     | string                   | Manufacturer's model name of the sensor|  
+| `serialNumber`  | string                   | Serial number of the sensor|  
+| `brand`         | string                   | Sensor branding information            |
+| `family`        | string                   | Sensor product family                  |
+| `size`          | number                   | Sensor size (0, 1, or 2)               |
+| `width`         | number                   | Sensor width  (in pixels)              |
+| `height`        | number                   | Sensor height (in pixels)              |
+| `supportsBinning`| boolean                 | Flag indicating if the sensor supports Binning (see `AcquisitionInfo`) |
+| `version`       | string     | Version of software running in the sensor            |
 
 Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get Image</a>
 
@@ -725,12 +721,11 @@ Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get
 
 | Name             | Type                     | Description                            |
 | --------         | --------                 | ------------------------------------   |
-| `acquisitionInfo`| object (AcquisitionInfo) | Provides information regarding an acquisition. `AcquisitionInfo` must be provided prior to each exposure.                |
-| >`enable`        | boolean    | Enables or disables the current acquisition. *Please note that a client may enable acquisition, but the device may not be ready or able to perform an acquisition (i.e., no sensor connected). See `AcquisitionStatus` to determine exposure readiness.*            |
+| `enable`        | boolean    | Enables or disables the current acquisition. *Please note that a client may enable acquisition, but the device may not be ready or able to perform an acquisition (i.e., no sensor connected). See `AcquisitionStatus` to determine exposure readiness.*            |
 | `rotation`       | number     | Amount in degrees that the sensor is rotated, starting   clockwise with the cable exiting south, as viewed from the X-ray source. Enum: <ul><li>`0` - Anterior PA of the patient's maxilla <li>`90` - Bitewing on the patient's left side <li>`180` - Anterior PA of the patient's mandible *(sensor is upside down)* <li>`270` - Bitewing on the patient's right side. </ul> |
-| >`binning`      | string      | The binning mode used to acquire the image. Enum: <ul><li>`Binned2x2` - Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution. <li>`Unbinned` - The operation of combining pixels to achieve smaller file images is not performed.</ul>         |
-| >`applyLut`     | boolean     | Apply contrast-optimizing map. When this value is `true`, the image will be enhanced with a nonlinear map described by `LutInfo`.     |
-| >`context`       | object     |  An arbitrary object that can be used to store custom information about an acquisition session. This data will be available in the `ImageInfo.acquisitionInfo` property of the resulting image.                    |
+| `binning`      | string      | The binning mode used to acquire the image. Enum: <ul><li>`Binned2x2` - Combines pixels for a smaller file size image at lower resolution.  When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution. <li>`Unbinned` - The operation of combining pixels to achieve smaller file images is not performed.</ul>         |
+| `applyLut`     | boolean     | Apply contrast-optimizing map. When this value is `true`, the image will be enhanced with a nonlinear map described by `LutInfo`.     |
+| `context`       | object     |  An arbitrary object that can be used to store custom information about an acquisition session. This data will be available in the `ImageInfo.acquisitionInfo` property of the resulting image.                    |
 
 Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get Image</a>
 
@@ -738,13 +733,12 @@ Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get
 
 | Name             | Type                     | Description                            |
 | --------         | --------                 | ------------------------------------   |
-| `lutInfo`        | object (LutInfo)         | Describes the lookup table (LUT) mapping applied to an image. Images acquired by this service may be mapped using a non-linear LUT in order to provide an image suitable for presentation *(please refer to the `applyLut` property of `AcquisitionInfo`)*.|
-| >`gamma`         | number (double)          | Gamma value used in map |
-| >`slope`         | number (double)          | Slope value used in map |
-| >`offset`        | number (double)          | Offset value used in map |
-| >`totalGrays`    | number (integer)         | Total number of gray values in original (unmapped) image   |
-| >`minimumGray`   | number (integer)         | Minimum gray value in original (unmapped) image              |
-| >`maximumGray`   | number (integer)         | Maximum gray value in original (unmapped) image              |
+| `gamma`         | number (double)          | Gamma value used in map |
+| `slope`         | number (double)          | Slope value used in map |
+| `offset`        | number (double)          | Offset value used in map |
+| `totalGrays`    | number (integer)         | Total number of gray values in original (unmapped) image   |
+| `minimumGray`   | number (integer)         | Minimum gray value in original (unmapped) image              |
+| `maximumGray`   | number (integer)         | Maximum gray value in original (unmapped) image              |
 
 Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get Image</a>
 
@@ -752,13 +746,12 @@ Back to <a href="#GetAllImages">Get All Images</a> or to <a href="#GetImage">Get
 
 | Name              | Type                     | Description                          |
 | --------          | --------                 | ------------------------------------ |
-| `exposureInfo`    | object (ExposureInfo)    | Describes the quality of the exposure. If the value is higher than  optimal, the user could reduce the X-ray exposure to improve image quality. Likewise, if the value is lower than the optimal, the user could increase the X-ray exposure to improve image quality.   |
-| >`min`    | number (double)         | Minimum value of the exposure scale                           |
-| >`max`    | number (double)         | Maximum value of the exposure scale                           |
-| >`low`    | number (double)         | Low end of the optimal exposure range                         |
-| >`high`   | number (double)         | High end of the optimal exposure range                         |
-| >`optimum`| number (double)         | optimal value for a good exposure in the range [low, high] |
-| >`value`  | number (double)         | Measured exposure value               |
+| `min`     | number (double)         | Minimum value of the exposure scale           |
+| `max`     | number (double)         | Maximum value of the exposure scale           |
+| `low`     | number (double)         | Low end of the optimal exposure range         |
+| `high`    | number (double)         | High end of the optimal exposure range        |
+| `optimum` | number (double)         | optimal value for a good exposure in the range [low, high] |
+| `value`   | number (double)         | Measured exposure value               |
 
 Back to <a href="#GetAllImages">Back to Get All Images</a> or to <a href="#GetImage">Get Image</a>
 
