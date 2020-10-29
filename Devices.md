@@ -9,7 +9,7 @@ The following methods, listed and described below, provide extended information 
 
 ### Description
 
-Returns an array of devices, including detailed information about them.
+Returns an array of devices, if more than one is connected, including detailed information about them.
 
 ### Authorization
 
@@ -23,8 +23,8 @@ Response schema: application/json
 
 #### Body
 
-| Type                                            | Description                              |
-| --------                                        | ---------------------------------------- |
+| Type                                            | Description                                                       |
+| --------                                        | ----------------------------------------------------------------- |
 | `array` <a href="#DeviceInfo">(DeviceInfo)</a>  | Detailed information about an intraoral device (sensor interface) |
 
 #### Example
