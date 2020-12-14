@@ -31,7 +31,6 @@ Request body schema: application/json
 {
   "deviceId": -987654321,
   "clientName": "OP4 Workstation",
-  "createdOn": "11-01-2020",
   "context": null 
 }
 ```
@@ -61,7 +60,7 @@ Most acquisition calls start with a path that includes the `sessionId`, as shown
 | `sessionId`        | string      | Unique id of the acquisition session     |
 | `deviceId`         | string      | Unique id of the device                  |
 | `clientname`       | string      | Client-provided string that identifies the client that created the session           |
-| `createdOn`        | string      |  Timestamp indicating the time that the session was created.
+| `createdOn`        | string      |  Timestamp indicating the time that the session was created.             |
 | `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                                     |
 
 #### Example
@@ -71,6 +70,7 @@ Most acquisition calls start with a path that includes the `sessionId`, as shown
   "sessionId": "be362e71-9c18-4f3c-a9ab-d536d7a8b4fd",
   "deviceId": -987654321,
   "clientName": "OP4 Workstation",
+  "createdOn": "11-01-2020",
   "context": null 
 }
 ```
@@ -110,7 +110,7 @@ Contains acquisition session information.
 | `sessionId`        | string      | Unique id of the acquisition session     |
 | `deviceId`         | string      | Unique id of the device                  |
 | `clientname`       | string      | Client-provided string that identifies the client that created the session  |
-| `createdOn`        | string      |  Timestamp indicating the time that the session was created.
+| `createdOn`        | string      |  Timestamp indicating the time that the session was created.             |
 | `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                                     |
 
 #### Example
@@ -182,7 +182,7 @@ Response schema: application/json
 | `sessionId`        | string      | Unique id of the acquisition session     |
 | `deviceId`         | string      | Unique id of the device                  |
 | `clientname`       | string      | Client-provided string that identifies the client that created the session  |
-| `createdOn`        | string      |  Timestamp indicating the time that the session was created.
+| `createdOn`        | string      |  Timestamp indicating the time that the session was created.             |
 | `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                                     |
 
 #### Example
@@ -457,7 +457,7 @@ An array that describes the acquired images where each image has the following p
 | Name             | Type                     | Description                          |
 | --------         | --------                 | ------------------------------------ |
 | `id`             | string                   | Id of image                          |
-| `createdOn`      | string                   | Timestamp indicating the time that the session was created.
+| `createdOn`      | string                   | Timestamp indicating the time that the session was created.|
 | `width`          | number (integer)         | Width of image in pixels             |
 | `height`         | number (integer)         | Height of image in pixels|
 | `bitsPerPixel`   | number (integer)         | Number of bits used to represent each pixel              |
@@ -580,6 +580,7 @@ Describes the image with the following properties.
 | Name             | Type                     | Description                          |
 | --------         | --------                 | ------------------------------------ |
 | `id`             | string                   | Id of image                          |
+| `createdOn`      | string                   |  Timestamp indicating the time that the session was created.
 | `width`          | number (integer)         | Width of image in pixels             |
 | `height`         | number (integer)         | Height of image in pixels|
 | `bitsPerPixel`   | number (integer)         | Number of bits used to represent each pixel    |
@@ -601,6 +602,7 @@ Describes the image with the following properties.
 ```
 {
   "id": "160c98f9-d188-4118-94c4-697161fd5caf",
+  "createdOn": "11-01-2020",
   "width": 2400,
   "height": 1708,
   "bitsPerPixel": 12,
