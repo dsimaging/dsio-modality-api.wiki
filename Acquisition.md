@@ -23,6 +23,7 @@ Request body schema: application/json
 | --------           | --------    | --------------------             |
 | `deviceId`         | string      | Unique id of the device          |
 | `clientname`       | string      | Client-provided string that identifies the client that created the session.                                        |
+| `createdOn`        | string      |  Timestamp indicating the time that the session was created.
 | `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.               |
 
 #### Example
@@ -31,6 +32,7 @@ Request body schema: application/json
 {
   "deviceId": -987654321,
   "clientName": "OP4 Workstation",
+  "createdOn": "11-01-2020",
   "context": null 
 }
 ```
