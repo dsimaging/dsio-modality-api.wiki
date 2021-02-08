@@ -4,7 +4,7 @@ This is a quick overview of the basic API operations needed to acquire an image.
 
 ## Service Endpoint
 
-First you must identify the endpoint address for the Intraoral Device Modality API that you wish to use. For example, the Sensor Plugin commonly installs with the default endpoint: `https://localhost:43809/api/v1`. All API calls will be formed by pre-pending the endpoint with the relative API call identified in the documentation.
+First you must identify the endpoint address for the Intraoral Device Modality API that you wish to use. For example, the Sensor Plugin commonly installs with the default endpoint: `https://localhost:43809/api/dsio/modality/v1`. All API calls will be formed by pre-pending the endpoint with the relative API call identified in the documentation.
 
 ## API Calls
 
