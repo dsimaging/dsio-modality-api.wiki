@@ -3,11 +3,11 @@
 We can document how to use the API using this Wiki. We probably should have sections like this:
 
 - Introduction
-  - [Overview](http://sw.schicknt.com/gitea/Sidexis/ds-io-modality-api-docs/wiki/Overview)
-  - [Features](http://sw.schicknt.com/gitea/Sidexis/ds-io-modality-api-docs/wiki/Features)
-  - [Devices](http://sw.schicknt.com/gitea/Sidexis/ds-io-modality-api-docs/wiki/Devices)
-  - [Acquisition](http://sw.schicknt.com/gitea/Sidexis/ds-io-modality-api-docs/wiki/Acquisition)
-  - [Authorization](http://sw.schicknt.com/gitea/Sidexis/ds-io-modality-api-docs/wiki/Authorization)
+  - [Overview](Overview)
+  - [Features](Features)
+  - [Devices](Devices)
+  - [Acquisition](Acquisition)
+  - [Authorization](Authorization)
 - API Keys
 - API Overview
 - Examples / How To
