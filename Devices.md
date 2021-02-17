@@ -65,13 +65,15 @@ Success code: 200 Subscription started
 Response schema: text/event-stream
 
 #### Body
-(needs updating)
+
 | Name           | Type        | Description                                       |
 | --------       | --------    | ---------------------------------------           |
 | `data`         | object      | Describes changes in connected devices.           |
 | >`added`       | object <a href="#DeviceInfo">(DeviceInfo)</a> | Detailed information about an intraoral device (sensor interface) that was just added      |
 | >`removed`     | object <a href="#DeviceInfo">(DeviceInfo)</a> | Detailed information about an intraoral device (sensor interface)  that was just removed    |
 | >`changed`     | object <a href="#DeviceInfo">(DeviceInfo)</a> | Detailed information about an intraoral device (sensor interface)  that was changed         |
+
+*The above table needs updated.*
 
 ## Get Device Information <a name="GetDeviceInformation"></a>
 
