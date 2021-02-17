@@ -65,7 +65,7 @@ Success code: 200 Subscription started
 Response schema: text/event-stream
 
 #### Body
-
+(needs updating)
 | Name           | Type        | Description                                       |
 | --------       | --------    | ---------------------------------------           |
 | `data`         | object      | Describes changes in connected devices.           |
