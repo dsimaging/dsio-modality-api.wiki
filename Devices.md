@@ -73,7 +73,6 @@ Response schema: text/event-stream
 | >`removed`     | object <a href="#DeviceInfo">(DeviceInfo)</a> | Detailed information about an intraoral device (sensor interface)  that was just removed    |
 | >`changed`     | object <a href="#DeviceInfo">(DeviceInfo)</a> | Detailed information about an intraoral device (sensor interface)  that was changed         |
 
-*The above table needs updated.*
 
 ## Get Device Information <a name="GetDeviceInformation"></a>
 
