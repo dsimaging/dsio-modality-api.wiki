@@ -7,7 +7,7 @@ We can document how to use the API using this Wiki. We probably should have sect
   - [Features](Features)
   - [Devices](Devices)
   - [Acquisition](Acquisition)
-  - [Authorization](Authorization)
+  - [Authentication](Authentication)
 - API Keys
 - API Overview
 - Examples / How To
