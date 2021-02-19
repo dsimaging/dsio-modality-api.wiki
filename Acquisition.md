@@ -1,4 +1,4 @@
-# Acquisition
+# Images
 This category is concerned with managing patient exposures. 
 
 ## Create Acquisition Session
