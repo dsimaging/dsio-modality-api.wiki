@@ -54,9 +54,17 @@ GET /devices/subscribe
 
 Subscribe to changes in the Device list using Server Sent Events (EventSource). The API service will send this event when a device is added, removed or changed. The event data consists of a `DeviceInfo` object indicating the device that changed. API consumers can update their own list accordingly, or retrieve an updated list of devices using the `GET /devices` method.
 
+The service will send a periodic heartbeat message in order to keep the connection active. The frequency of the heartbeat can be controlled by the optional query parameter, heartbeat.
+
 ### Authorization
 
 `BasicAuth`
+
+### Query Parameters
+
+| Name           | Type        | Description                                       |
+| --------       | --------    | ---------------------------------------           |
+| `heartbeat`    | number      | An optional parameter specifying the desired heartbeat interval in ms from `[1000 .. 6000].` The default is `2000.` A value of `0` will disable the heartbeat.           |
 
 ### Response
 
