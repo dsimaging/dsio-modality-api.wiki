@@ -81,6 +81,8 @@ Response schema: text/event-stream
 | >`removed`     | object <a href="#DeviceInfo">(DeviceInfo)</a> | Detailed information about an intraoral device (sensor interface)  that was just removed    |
 | >`changed`     | object <a href="#DeviceInfo">(DeviceInfo)</a> | Detailed information about an intraoral device (sensor interface)  that was changed         |
 
+| Name           | Type        | Description                                       |
+| --------       | --------    | ---------------------------------------           |
 | `event`        | string   |Enum: <ul><li>`message`  <li>`heartbeat`  </ul>   | 
 | `data`         | object   |DeviceEventData (object) or Heartbeat (object)    |                                                 
 | >`action`      | string   | Enum: <ul><li>`added`  <li>`removed`  <li>`changed` </ul>| 
