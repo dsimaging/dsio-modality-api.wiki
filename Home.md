@@ -6,9 +6,8 @@ We can document how to use the API using this Wiki. We probably should have sect
   - [Overview](Overview)
   - [Features](Features)
   - [Devices](Devices)
-  - [Acquisition](Acquisition)
+  - [Images](Images)
   - [Authentication](Authentication)
-- API Overview
 - Examples / How To
   - [How To Acquire an Image](HowToAcquireImage)
 
