@@ -17,7 +17,7 @@ Returns an array of devices, if more than one is connected, including detailed i
 
 ### Response
 
-200 Success code 
+200 Success 
 
 Response schema: application/json
 
@@ -101,7 +101,7 @@ Returns information about the connected device.
 
 ### Responses
 
-200 Success code
+200 Success 
 
 404 Device not found
 
@@ -152,7 +152,7 @@ Returns extended information about the connected sensor. An empty response indic
 
 ### Responses
 
-200 Success code
+200 Success 
 
 404 Device not found
 
