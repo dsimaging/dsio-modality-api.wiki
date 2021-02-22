@@ -17,7 +17,7 @@ Returns an array of devices, if more than one is connected, including detailed i
 
 ### Response
 
-Success code: 200
+200 Success code 
 
 Response schema: application/json
 
@@ -68,7 +68,7 @@ The service will send a periodic heartbeat message in order to keep the connecti
 
 ### Response
 
-Success code: 200 Subscription started
+200 Subscription started
 
 Response schema: text/event-stream
 
@@ -101,9 +101,9 @@ Returns information about the connected device.
 
 ### Responses
 
-Success code: 200
+200 Success code
 
-Device not found: 404
+404 Device not found
 
 Response schema: application/json
 
@@ -152,9 +152,9 @@ Returns extended information about the connected sensor. An empty response indic
 
 ### Responses
 
-Success code: 200
+200 Success code
 
-Device not found: 404
+404 Device not found
 
 Response schema: application/json
 
