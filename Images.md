@@ -324,6 +324,7 @@ Response schema: text/event-stream
 | >`state`               | string      | The state of the current exposure. Enum: <ul><li>`Error` - an error has occurred and acquisition is unavailable <li>`LowBattery` - device has insufficient power and must be recharged <li>`InsufficientStorage` - not enough storage is available for the next exposure <li>`NoHardware` - device is no longer detected or is no longer connected <li>`NoSensor` - no sensor is connected to the device <li>`Initializing` - device is initializing the sensor and preparing for an exposure <li>`NoAcquisitionInfo` - initial state in preparation for, and transition to, image exposure <li>`Ready` - device is ready for an exposure <li>`Reading` - an exposure occurred and the sensor is being read <li>`Processing` - device is processing image data received from the sensor <li>`Storing` - device is storing image data <li>`NewImage` - an exposure has just completed and a new image is available. </ul>
 | >`lastImageId`         | string  | The id of the most recent image acquired. This property will be updated when an image is acquired and the state transitions to `NewImage`.             |
 | >`totalImages`         | number | The total number of images acquired so far in this session. This property will be updated when an image is acquired and the state transitions to `NewImage`.          |
+| `heartbeatTimeout`         | number | The heartbrat timeout interval in ms.       |
 
 ## Get Acquisition Information
 
