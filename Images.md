@@ -312,9 +312,10 @@ Response schema: text/event-stream
 
 #### Body  
 
-| Name                   | Type        | Description                                  |
-| --------               | --------    | ---------------------------------------      |
-| `data`                 | object <a href="#AcquisitionStatus">(AcquisitionStatus)</a>   | Describes the state of the current exposure.        |
+| Name           | Type     | Description                                      |
+| --------       | -------- | ---------------------------------------          |
+| `event`        | string   |Enum: <ul><li>`message`  <li>`heartbeat`  </ul>   | 
+| `data`         | object   |DeviceEventData (object) or Heartbeat (object)    |         
 
 ## Get Acquisition Information
 
