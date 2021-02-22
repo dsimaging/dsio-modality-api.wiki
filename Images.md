@@ -285,6 +285,8 @@ GET /acquisition/{sessionId}/status/subscribe
 
 This method offers an alternative to polling the device for exposure status by using Server Sent Events (EventSource). The API service will send status updates whenever the Acquisition state changes. By subscribing to exposure status, a client may react quickly to state transitions, making the application feel more responsive.
 
+The service will send a periodic heartbeat message in order to keep the connection active. The frequency of the heartbeat can be controlled by the optional query parameter, heartbeat.
+
 ### Authorization
 
 `BasicAuth`
@@ -294,6 +296,13 @@ This method offers an alternative to polling the device for exposure status by u
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
 | `sessionId`    | string      |  Yes             | The session id            |
+
+### Query Parameters
+
+| Name           | Type        | Description                                       |
+| --------       | --------    | ---------------------------------------           |
+| `heartbeat`    | number      | An optional parameter specifying the desired heartbeat interval in ms from `[1000 .. 60000].` The default is `20000.` A value of `0` will disable the heartbeat.           |
+
 
 ### Response
 
