@@ -319,7 +319,7 @@ Response schema: text/event-stream
 | Name           | Type     | Description                                      |
 | --------       | -------- | ---------------------------------------          |
 | `event`        | string   |Enum: <ul><li>`message`  <li>`heartbeat`  </ul>   | 
-| `data`         | object   |<a href="#AcquisitionStatus">(AcquisitionStatus)</a> (object) or Heartbeat (object)    | 
+| `data`         | object   |<a href="#AcquisitionStatus">AcquisitionStatus</a> (object) or Heartbeat (object)    | 
 | `heartbeatTimeout`        | number | The heartbeat timeout interval in ms.       |
 
 ## Get Acquisition Information
