@@ -35,17 +35,19 @@ Request body schema: application/json
 }
 ```
 
-### Response
+### Responses
 
-Success code: 
-* 201 Session was successfully created
+201 Session was successfully created
 
-Error codes:
-* 400 Invalid request
-* 404 Device not found
-* 409 Device is in use
-* 500 Internal error
-* 507 Not enough storage available
+400 Invalid request
+
+404 Device not found
+
+409 Device is in use
+
+500 Internal error
+
+507 Not enough storage available
 
 Response schema: application/json
 
@@ -93,11 +95,11 @@ This method retrieves information about the acquisition session.
 | --------       | --------    | -------------    | --------------------------|
 | `sessionId`    | string      |  Yes             | The session id            |
 
-### Response
+### Responses
 
-Success code: 200 Success
+200 Success code
 
-Error code: 404 Session not found
+404 Session not found
 
 Response schema: application/json
 
@@ -165,13 +167,13 @@ Request body schema: application/json
 }
 ```
 
-### Response
+### Responses
 
-Success code: 200 Session was successfully updated
+200 Session was successfully updated
 
-Error codes:
-* 404 Device not found
-* 409 Device is in use
+404 Device not found
+
+409 Device is in use
 
 Response schema: application/json
 
@@ -219,11 +221,11 @@ Request body schema: application/json
 | --------       | --------    | -------------    | --------------------------|
 | `sessionId`    | string      |  Yes             | The session id            |
 
-### Response
+### Responses
 
-Success code: 200 Successfully deleted session
+200 Successfully deleted session
 
-Error code: 404 Session not found
+404 Session not found
 
 #### Body 
 
@@ -249,11 +251,11 @@ This method returns the current status of an exposure. Wait for `AcquisitionStat
 | --------       | --------    | -------------    | --------------------------|
 | `sessionId`    | string      |  Yes             | The session id            |
 
-### Response
+### Responses
 
-Success code: 200 Success
+200 Success
 
-Error code: 404 Session not found
+404 Session not found
 
 Response schema: application/json
 
@@ -304,9 +306,11 @@ The service will send a periodic heartbeat message in order to keep the connecti
 | `heartbeat`    | number      | An optional parameter specifying the desired heartbeat interval in ms from `[1000 .. 60000].` The default is `20000.` A value of `0` will disable the heartbeat.           |
 
 
-### Response
+### Responses
 
-Success code: 200 Subscription started
+200 Subscription started
+
+404 Session not found
 
 Response schema: text/event-stream
 
@@ -339,11 +343,11 @@ This method returns `acquisitionInfo` for the next exposure.
 | --------       | --------    | -------------    | --------------------------|
 | `sessionId`    | string      |  Yes             | The session id            |
 
-### Response
+### Responses
 
-Success code: 200 Success
+200 Success
 
-Error code: 404 Session not found
+404 Session not found
 
 Response schema: application/json
 
@@ -413,9 +417,13 @@ Request body schema: application/json
 }
 ```
 
-### Response
+### Responses
 
-Response body schema: application/json
+200 Success
+
+404 Session not found
+
+Response schema: application/json
 
 #### Body  
 
@@ -456,11 +464,11 @@ This method returns detailed information, as described below, for every image ac
 | --------       | --------    | -------------    | --------------------------|
 | `sessionId`    | string      |  Yes             | The session id            |
 
-### Response
+### Responses
 
-Success code: 200 Success
+200 Success
 
-Error code: 404 Session not found
+404 Session not found
 
 Response schema: application/json
 
@@ -579,11 +587,11 @@ This method returns detailed information, as described below, for a specific ima
 | `sessionId`    | string      |  Yes             | The session id            |
 | `imageId`      | string      |  Yes             | The image id              |
 
-### Response
+### Responses
 
-Success code: 200 Success
+200 Success
 
-Error code: 404 Session not found
+404 Session not found
 
 Response schema: application/json
 
