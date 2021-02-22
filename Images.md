@@ -322,6 +322,7 @@ Response schema: text/event-stream
 | `data`         | object   |<a href="#AcquisitionStatus">AcquisitionStatus</a> (object) or Heartbeat (object)    | 
 | `heartbeatTimeout`        | number | The heartbeat timeout interval in ms.       |
 
+
 ## Get Acquisition Information
 
 ```
