@@ -99,9 +99,10 @@ Returns information about the connected device.
 | --------       | --------    | -------------    | --------------------------|
 | `deviceId`     | string      |  Yes             | The id of the device      |
 
-### Response
+### Responses
 
 Success code: 200
+Device not found: 404
 
 Response schema: application/json
 
@@ -148,9 +149,10 @@ Returns extended information about the connected sensor. An empty response indic
 | --------       | --------    | -------------    | --------------------------|
 | `deviceId`     | string      |  Yes             | The id of the device      |
 
-### Response
+### Responses
 
 Success code: 200
+Device not found: 404
 
 Response schema: application/json
 
