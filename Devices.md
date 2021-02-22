@@ -102,6 +102,7 @@ Returns information about the connected device.
 ### Responses
 
 Success code: 200
+
 Device not found: 404
 
 Response schema: application/json
@@ -152,6 +153,7 @@ Returns extended information about the connected sensor. An empty response indic
 ### Responses
 
 Success code: 200
+
 Device not found: 404
 
 Response schema: application/json
