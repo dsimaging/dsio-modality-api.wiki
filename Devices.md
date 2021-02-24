@@ -78,7 +78,7 @@ Response schema: text/event-stream
 | --------       | -------- | ---------------------------------------          |
 | `event`        | string   |Enum: <ul><li>`message`  <li>`heartbeat`  </ul>   | 
 | `data`         | object   |DeviceEventData (object) or Heartbeat (object)    |                                                 
-| >`action`      | string   | Enum: <ul><li>`added`  <li>`removed`  <li>`changed` </ul>| 
+| >`action`      | string   |Enum: <ul><li>`added`  <li>`removed`  <li>`changed` </ul>| 
 | >`deviceInfo`  | object <a href="#DeviceInfo">(DeviceInfo)</a>  | Detailed information about an intraoral device (sensor interface)|
 | `heartbeat`    | number   |The heartbeat timeout interval in ms.             |  
 
@@ -199,7 +199,7 @@ To reduce the repetition of long descriptions in the documentation, complex obje
 | `name`         | string                | Descriptive name of the device           |
 | `iconUrl`      | string                | Url for an icon representing the device  |
 | `hasSensor`    | boolean               | Flag indicating if a sensor is connected to this device       |
-| `status`       | string (DeviceStatus) | Describes the status of the device. Enum: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.              |
+| `status`       | string (DeviceStatus) | The status of the device. Enum: <ul><li>`Available` - device is available for an acquisition <li>`InUse` - device is currently being used for an acquisition <li>`Unavailable` - device is not available at this time <li>`Error` - device encountered an unspecified error.</ul>The current status must be `Available` in order to use it for an acquisition. If the device status returns `InUse`, it indicates that the device is currently being used for an acquisition.              |
 | `interfaceType` | string                | The interface used to connect the device to the system. For example, a USB device may report *usb*, while a network-based device may report *network*.  |   
 | `modelName`     | string                | Manufacturer's model name of the device   |    
 | `serialNumber`  | string                | Serial number of the device               | 
