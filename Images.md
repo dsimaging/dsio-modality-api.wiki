@@ -316,7 +316,7 @@ Response schema: text/event-stream
 
 #### Body  
 
-##### If Service Sends Status Based on Acquisition Changes
+##### If Service Sends Status Update During Acquisition
 
 | Name           | Type     | Description                                      |
 | --------       | -------- | ---------------------------------------          |
