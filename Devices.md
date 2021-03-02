@@ -74,6 +74,17 @@ Response schema: text/event-stream
 
 #### Body
 
+##### If Service Sends Device Event
+
+| Name           | Type     | Description                                      |
+| --------       | -------- | ---------------------------------------          |
+| `event`        | string   |Enum: <ul><li>`message` </ul>                     | 
+| `data`         | object   |DeviceEventData (object)                          |                                                 
+| >`action`      | string   |Enum: <ul><li>`added`  <li>`removed`  <li>`changed` </ul>| 
+| >`deviceInfo`  | object <a href="#DeviceInfo">(DeviceInfo)</a>  | Detailed information about an intraoral device (sensor interface)|  
+
+##### If Service Sends Heartbeat
+
 | Name           | Type     | Description                                      |
 | --------       | -------- | ---------------------------------------          |
 | `event`        | string   |Enum: <ul><li>`message`  <li>`heartbeat`  </ul>   | 
