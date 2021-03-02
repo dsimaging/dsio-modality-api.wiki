@@ -89,7 +89,7 @@ Response schema: text/event-stream
 | --------      | ---------- | ---------------------------------------         |
 | `event`       | string     | Enum: <ul><li>`heartbeat`  </ul>                | 
 | `data`        | object     | Heartbeat (object)                              |                                                 
-| `heartbeat`&nbsp; &nbsp;   | number     | The heartbeat timeout interval in ms.           |  
+| `heartbeat`&nbsp; &nbsp;   | number  &nbsp; &nbsp; &nbsp; &nbsp;   | The heartbeat timeout interval in ms.        |  
 
 
 ## Get Device Information <a name="GetDeviceInformation"></a>
