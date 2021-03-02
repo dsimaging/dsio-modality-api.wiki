@@ -320,8 +320,8 @@ Response schema: text/event-stream
 
 | Name           | Type     | Description                                      |
 | --------       | -------- | ---------------------------------------          |
-| `event`        | string   |Enum: <ul><li>`message` </ul>                | 
-| `data`  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;       | object   |<a href="#AcquisitionStatus">AcquisitionStatus</a> (object)  |                                                 
+| `event`        | string   |Enum: <ul><li>`message` </ul>                     | 
+| `data`  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  | object   |<a href="#AcquisitionStatus">AcquisitionStatus</a> (object)  |                                                 
 
 ##### If Service Sends Heartbeat
 
