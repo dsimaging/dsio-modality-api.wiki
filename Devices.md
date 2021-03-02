@@ -85,11 +85,11 @@ Response schema: text/event-stream
 
 ##### If Service Sends Heartbeat
 
-| Name           | Type     | Description                                      |
-| --------       | -------- | ---------------------------------------          |
-| `event`        | string   |Enum: <ul><li>`heartbeat`  </ul>                  | 
-| `data`         | object   |Heartbeat (object)                                |                                                 
-| `heartbeat`    | number   |The heartbeat timeout interval in ms.             |  
+| Name &nbsp; &nbsp;         | Type  &nbsp;&nbsp;&nbsp;   | Description                         |
+| --------                   | --------                   | --------------------                |
+| `event`                    | string                     |Enum: <ul><li>`heartbeat`  </ul>     | 
+| `data`                     | object                     |Heartbeat (object)                   |                                                 
+| `heartbeat`                | number                     |The heartbeat timeout interval in ms.|  
 
 
 ## Get Device Information <a name="GetDeviceInformation"></a>
