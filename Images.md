@@ -316,12 +316,20 @@ Response schema: text/event-stream
 
 #### Body  
 
+##### If Service Sends Status Based on Acquisition Changes
+
 | Name           | Type     | Description                                      |
 | --------       | -------- | ---------------------------------------          |
-| `event`        | string   |Enum: <ul><li>`message`  <li>`heartbeat`  </ul>   | 
-| `data`         | object   |<a href="#AcquisitionStatus">AcquisitionStatus</a> (object) or Heartbeat (object)    | 
-| `heartbeatTimeout`        | number | The heartbeat timeout interval in ms.       |
+| `event`        | string   |Enum: <ul><li>`message` </ul>                | 
+| `data`         | object   |<a href="#AcquisitionStatus">AcquisitionStatus</a> (object)  |                                                 
 
+##### If Service Sends Heartbeat
+
+| Name          | Type       | Description                                     |
+| --------      | ---------- | ---------------------------------------         |
+| `event`       | string     | Enum: <ul><li>`heartbeat`  </ul>                | 
+| `data`        | object     | Heartbeat (object)                              |                                                 
+| >`heartbeatTimeout` | number  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  | The heartbeat timeout interval in ms.   |  
 
 ## Get Acquisition Information
 
