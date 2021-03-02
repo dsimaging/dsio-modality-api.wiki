@@ -81,7 +81,7 @@ Response schema: text/event-stream
 | `event`        | string   |Enum: <ul><li>`message` </ul>                     | 
 | `data`         | object   |DeviceEventData (object)                          |                                                 
 | >`action`      | string   |Enum: <ul><li>`added`  <li>`removed`  <li>`changed` </ul>| 
-| >`deviceInfo`  &nbsp; &nbsp; &nbsp; &nbsp; | object <a href="#DeviceInfo">(DeviceInfo)</a>  | Detailed information about an intraoral device (sensor interface)|  
+| >`deviceInfo`  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | object <a href="#DeviceInfo">(DeviceInfo)</a>  | Detailed information about an intraoral device (sensor interface)|  
 
 ##### If Service Sends Heartbeat
 
