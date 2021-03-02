@@ -87,10 +87,8 @@ Response schema: text/event-stream
 
 | Name           | Type     | Description                                      |
 | --------       | -------- | ---------------------------------------          |
-| `event`        | string   |Enum: <ul><li>`message`  <li>`heartbeat`  </ul>   | 
-| `data`         | object   |DeviceEventData (object) or Heartbeat (object)    |                                                 
-| >`action`      | string   |Enum: <ul><li>`added`  <li>`removed`  <li>`changed` </ul>| 
-| >`deviceInfo`  | object <a href="#DeviceInfo">(DeviceInfo)</a>  | Detailed information about an intraoral device (sensor interface)|
+| `event`        | string   |Enum: <ul><li>`heartbeat`  </ul>                  | 
+| `data`         | object   |Heartbeat (object)                                |                                                 
 | `heartbeat`    | number   |The heartbeat timeout interval in ms.             |  
 
 
