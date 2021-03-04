@@ -74,22 +74,25 @@ Response schema: text/event-stream
 
 #### Body
 
+Additional text (pending)
+
+| Name           | Type     | Description                              | Condition       | Description        |
+| --------       | -------- | ---------------------------------------  | -------------   | -------------------|
+| `event`        | string   |Enum: <ul><li>`message` </ul>             | OR              | Enum: <ul><li>`heartbeat`  </ul>>| 
+| `data`         | object   |DeviceEventData (object)                  | OR              | Heartbeat (object)               |
+
 ##### If Service Sends Device Event
 
 | Name           | Type     | Description                                      |
-| --------       | -------- | ---------------------------------------          |
-| `event`        | string   |Enum: <ul><li>`message` </ul>                     | 
-| `data`         | object   |DeviceEventData (object)                          |                                                 
-| >`action`      | string   |Enum: <ul><li>`added`  <li>`removed`  <li>`changed` </ul>| 
-| >`deviceInfo`  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | object <a href="#DeviceInfo">(DeviceInfo)</a>  | Detailed information about an intraoral device (sensor interface)|  
+| --------       | -------- | ---------------------------------------          |                                          
+| `action`      | string   |Enum: <ul><li>`added`  <li>`removed`  <li>`changed` </ul>| 
+| `deviceInfo`  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | object <a href="#DeviceInfo">(DeviceInfo)</a>  | Detailed information about an intraoral device (sensor interface)|  
 
 ##### If Service Sends Heartbeat
 
 | Name          | Type       | Description                                     |
-| --------      | ---------- | ---------------------------------------         |
-| `event`       | string     | Enum: <ul><li>`heartbeat`  </ul>                | 
-| `data`        | object     | Heartbeat (object)                              |                                                 
-| >`heartbeatTimeout` | number  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  | The heartbeat timeout interval in ms. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp;  &nbsp; |  
+| --------      | ---------- | ---------------------------------------         |                        
+| `heartbeatTimeout` | number  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  | The heartbeat timeout interval in ms. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp;  &nbsp; |  
 
 
 ## Get Device Information <a name="GetDeviceInformation"></a>
