@@ -81,14 +81,14 @@ Additional text (pending)
 | `event`        | string   | Enum: <ul><li>`message` </ul>            | or              | Enum: <ul><li>`heartbeat`  </ul>| 
 | `data`         | object   | DeviceEventData (object)                 | or              | Heartbeat (object) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; |
 
-##### Service Sends Device Event:
+##### If Service Sends Device Event:
 
 | Name           | Type     | Description                                      |
 | --------       | -------- | ---------------------------------------          |                                          
 | `action`       | string   | Status of connected device. Enum: <ul><li>`added`  <li>`removed`  <li>`changed` </ul>| 
 | `deviceInfo`  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | object <a href="#DeviceInfo">(DeviceInfo)</a>  | Detailed information about an intraoral device (sensor interface)|  
 
-##### Service Sends Heartbeat:
+##### If Service Sends Heartbeat:
 
 | Name          | Type       | Description                                     |
 | --------      | ---------- | ---------------------------------------         |                        
