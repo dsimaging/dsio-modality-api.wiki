@@ -78,14 +78,14 @@ Additional text (pending)
 
 | Name           | Type     | Description                              | Conditional     | Description                     |
 | --------       | -------- | ---------------------------------------  | ------          | ------------------              |
-| `event`        | string   |Enum: <ul><li>`message` </ul>             | or              | Enum: <ul><li>`heartbeat`  </ul>| 
-| `data`         | object   |DeviceEventData (object)                  | or              | Heartbeat (object) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; |
+| `event`        | string   | Enum: <ul><li>`message` </ul>            | or              | Enum: <ul><li>`heartbeat`  </ul>| 
+| `data`         | object   | DeviceEventData (object)                 | or              | Heartbeat (object) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; |
 
 ##### If Service Sends Device Event
 
 | Name           | Type     | Description                                      |
 | --------       | -------- | ---------------------------------------          |                                          
-| `action`      | string   |Enum: <ul><li>`added`  <li>`removed`  <li>`changed` </ul>| 
+| `action`       | string   | Enum: <ul><li>`added`  <li>`removed`  <li>`changed` </ul>| 
 | `deviceInfo`  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | object <a href="#DeviceInfo">(DeviceInfo)</a>  | Detailed information about an intraoral device (sensor interface)|  
 
 ##### If Service Sends Heartbeat
