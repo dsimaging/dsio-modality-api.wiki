@@ -76,7 +76,7 @@ Response schema: text/event-stream
 
 Additional text (pending)
 
-| Name           | Type     | Description                              | Condition       | Description        |
+| Name           | Type     | Description                              |                 | Description        |
 | --------       | -------- | ---------------------------------------  | -------------   | -------------------|
 | `event`        | string   |Enum: <ul><li>`message` </ul>             | OR              | Enum: <ul><li>`heartbeat`  </ul>| 
 | `data`         | object   |DeviceEventData (object)                  | OR              | Heartbeat (object) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; |
