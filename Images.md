@@ -325,7 +325,7 @@ Response schema: text/event-stream
 
 | Name           | Type     | Description                                      |
 | --------       | -------- | ---------------------------------------          |                                          
-| `data`  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  | object <a href="#AcquisitionStatus">(AcquisitionStatus)</a> &nbsp; &nbsp; &nbsp; | Detailed information about changes in Acquisition status|  
+| `data`  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  | object <a href="#AcquisitionStatus">(AcquisitionStatus)</a> &nbsp; &nbsp; &nbsp; | Detailed information about changes in Acquisition status nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |  
 
 ##### If Service Sends Heartbeat:
 
