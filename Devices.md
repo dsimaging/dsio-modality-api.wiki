@@ -78,7 +78,7 @@ Additional text (pending)
 
 | Name           | Type     | Description                                                                              |
 | --------       | -------- | ---------------------------------------                                                  |
-| `event`        | string   | Enum: <ul><li>`message` </ul>    &nbsp; &nbsp;          --or-- </br>   Enum: <ul><li>`heartbeat`  </ul>| 
+| `event`        | string   | Enum: <ul><li>`message` </ul>    &nbsp;                 --or-- </br>   Enum: <ul><li>`heartbeat`  </ul>| 
 | `data`         | object   | DeviceEventData (object)         &nbsp; &nbsp;    </br> --or-- </br>   Heartbeat (object) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; |
 
 ##### If Service Sends Device Event:
