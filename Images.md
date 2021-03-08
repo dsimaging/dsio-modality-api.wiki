@@ -303,7 +303,7 @@ The service will send a periodic heartbeat message in order to keep the connecti
 
 | Name           | Type        | Description                                       |
 | --------       | --------    | ---------------------------------------           |
-| `heartbeat`    | number      | An optional parameter specifying the desired heartbeat interval in ms from `[1000 .. 60000].` The default is `20000.` A value of `0` will disable the heartbeat.           |
+| `heartbeat`    | number      | An optional parameter specifying the desired heartbeat interval in ms from `[1000 .. 60000].` The default is `1000.` A value of `0` will disable the heartbeat.           |
 
 
 ### Responses
