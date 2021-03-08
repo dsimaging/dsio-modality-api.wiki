@@ -338,7 +338,7 @@ Response schema: text/event-stream
 | `event`        | string   | Enum: <ul><li>`message` </ul>                           --or-- </br></br>   Enum: <ul><li>`heartbeat`  </ul>| 
 | `data` &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp;   &nbsp;    | object &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp;  | <a href="#AcquisitionStatus">AcquisitionStatus</a> (object)  &nbsp; &nbsp;    </br></br> --or-- </br></br>   Heartbeat (object) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; |
 
-##### If Service Sends Device Event:
+##### If Service Sends Status Update During Acquisition:
 
 | Name           | Type     | Description                                      |
 | --------       | -------- | ---------------------------------------          |                                          
