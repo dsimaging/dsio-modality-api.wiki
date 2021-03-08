@@ -331,6 +331,27 @@ Response schema: text/event-stream
 | `data`        | object     | Heartbeat (object)                              |                                                 
 | >`heartbeatTimeout` | number  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  | The heartbeat timeout interval in ms.   |  
 
+(modified)
+
+| Name           | Type     | Description                                                                              |
+| --------       | -------- | ---------------------------------------                                                  |
+| `event`        | string   | Enum: <ul><li>`message` </ul>                           --or-- </br></br>   Enum: <ul><li>`heartbeat`  </ul>| 
+| `data` &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp;   &nbsp;    | object &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp;  | <a href="#AcquisitionStatus">AcquisitionStatus</a> (object)  &nbsp; &nbsp;    </br></br> --or-- </br></br>   Heartbeat (object) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; |
+
+##### If Service Sends Device Event:
+
+| Name           | Type     | Description                                      |
+| --------       | -------- | ---------------------------------------          |                                          
+| `action`       | string   | Status of connected device. Enum: <ul><li>`added`  <li>`removed`  <li>`changed` </ul>| 
+| `deviceInfo`  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | object <a href="#DeviceInfo">(DeviceInfo)</a>  | Detailed information about an intraoral device (sensor interface)|  
+
+##### If Service Sends Heartbeat:
+
+| Name          | Type       | Description                                     |
+| --------      | ---------- | ---------------------------------------         |                        
+| `heartbeatTimeout`  &nbsp;  &nbsp; | number  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  | The heartbeat timeout interval in ms. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp;  &nbsp; | 
+
+
 ## Get Acquisition Information
 
 ```
