@@ -92,6 +92,15 @@ Response schema: text/event-stream
 | --------      | ---------- | ---------------------------------------         |                        
 | `heartbeatTimeout`  &nbsp;  &nbsp; | number  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  | The heartbeat timeout interval in ms. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp;  &nbsp; |  
 
+#### Example
+
+```
+event: heartbeat
+data: { "heartbeatTimeout": 20000 }
+
+event: message
+data: { "action":"changed","deviceInfo":{"deviceId":"-987654321","name":"Schick 33: 213402981","iconUrl":"http://example.com/api/devices/-987654321/icon.png","hasSensor":false,"status":"Available","interfaceType":"usb","modelName":"Schick AE USB Interface","serialNumber":"34-05921813233","version":"1.2","battery":null} }
+```
 
 ## Get Device Information <a name="GetDeviceInformation"></a>
 
