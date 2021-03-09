@@ -74,8 +74,6 @@ Response schema: text/event-stream
 
 #### Body
 
-Additional text (pending)
-
 | Name           | Type     | Description                                                                              |
 | --------       | -------- | ---------------------------------------                                                  |
 | `event`        | string   | Enum: <ul><li>`message` </ul>                           --or-- </br></br>   Enum: <ul><li>`heartbeat`  </ul>| 
