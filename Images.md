@@ -333,6 +333,24 @@ Response schema: text/event-stream
 | --------      | ---------- | ---------------------------------------         |                        
 | `heartbeatTimeout`  &nbsp;  &nbsp; | number  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  | The heartbeat timeout interval in ms. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp;  &nbsp;  &nbsp; | 
 
+#### Example
+
+```
+event: heartbeat
+data: 
+{ 
+  "heartbeatTimeout": 1000 
+}
+
+event: message
+data: 
+{ 
+  "ready": true, 
+  "state": "Ready", 
+  "lastImageId": "04d2b36f-3613-4c29-b130-923c93a6187f", 
+  "totalImages": 4 
+}
+```
 
 ## Get Acquisition Information
 
