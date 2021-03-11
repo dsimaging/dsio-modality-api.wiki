@@ -4,7 +4,7 @@ The Dentsply Sirona Intraoral Modality API is a RESTful API that can be used to 
 The API is separated into two functional categories: 
 
 1. Devices: includes the methods for obtaining the status and information about connected sensors
-2. Acquisition: includes the methods for creating and managing an image acquisition session.
+2. Images: includes the methods for creating and managing an image acquisition session.
 
 The API can be used as described in this documentation without the presence of Sidexis software.
 
@@ -22,7 +22,7 @@ The Dentsply Sirona Intraoral Modality API can be used for several purposes, inc
 
 Each API call described in the documentation is divided into several sections. Let's look at those more closely. 
 
-API calls are described on either the `Devices` or the `Acquisition` page of the documentation. If you are looking for methods that obtain the status and information about connected sensors, you will find them on the `Devices` page. For methods that create and manage an image acquisition session, these are described on the `Acquisition` page.
+API calls are described on either the `Devices` or the `Images` page of the documentation. If you are looking for methods that obtain the status and information about connected sensors, you will find them on the `Devices` page. For methods that create and manage an image acquisition session, these are described on the `Images` page.
 
 ### Methods
 
@@ -37,7 +37,7 @@ The verbs `GET`, `POST`, `PUT`, and `DELETE` represent different ways in which a
 
 `https://localhost:43809/api/dsio/modality/v1` 
 
-To refine the request further, choose either the devices or the acquisition path, and any additional routes, described by the API, to complete the request, as in the following example for the Get Sensor Information method: 
+To refine the request further, choose either the devices or the images path, and any additional routes, described by the API, to complete the request, as in the following example for the Get Sensor Information method: 
 
 `https://localhost:43809/api/dsio/modality/v1/devices/{deviceId}/sensor`
 
@@ -57,7 +57,7 @@ Additional information is supplied in the Body section.
 
 ### Path Parameters
 
-Some methods require path parameters. A common path parameter for acquisition methods is the `sessionId`, which is part of the endpoint needed for actions such as retrieving information about an image acquisition session:
+Some methods require path parameters. A common path parameter for images methods is the `sessionId`, which is part of the endpoint needed for actions such as retrieving information about an image acquisition session:
 
 `(GET /acquisition/{sessionId})`
 
