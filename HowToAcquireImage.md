@@ -1,10 +1,14 @@
 # How to Acquire an Image
 
-This is a quick overview of the basic API operations needed to acquire an image. This exercise can be performed using the Sensor Plugin and Postman or other API browser that supports API calls to a running service.
+This is a quick overview of the basic API operations needed to acquire an image. This exercise can be performed using the Sensor Plugin and Postman or other API browser that supports API calls to a running service, such as cUrl.
 
 ## Service Endpoint
 
 First you must identify the endpoint address for the Intraoral Device Modality API that you wish to use. For example, the Sensor Plugin commonly installs with the default endpoint: `https://localhost:43809/api/dsio/modality/v1`. All API calls will be formed by pre-pending the endpoint with the relative API call identified in the documentation.
+
+## Authentication
+
+The DSIO Modality Api uses Basic Authentication and requires the caller to supply the Api Username and Api Key as the password. make sure you supply these credentials with each API call.
 
 ## API Calls
 
@@ -14,11 +18,11 @@ First you must identify the endpoint address for the Intraoral Device Modality A
 
     Use the `Get All Devices` API method to retrieve a list of supported devices and their status. Select a device with the status `Available`. Once a device is selected, take note of the `deviceId` property as you will need this in other API calls.
 
-1. Verify Sensor Connectivity
+1. Verify Sensor Connectivity (optional)
 
     `GET /devices/{deviceId}/sensor`
 
-    Make sure that the device has a sensor connected. You can use the `Get Sensor Info` and make sure that a valid sensor is returned.
+    Make sure that the device has a sensor connected. You can use the `Get Sensor Info` and make sure that a valid sensor is returned. If you skip this step, then the AquisitionStatus will report `NoSensor` until a sensor has been connected.
 
 1. Create an Acquisition Session
 
