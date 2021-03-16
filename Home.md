@@ -14,6 +14,10 @@ Use of the IO Modality API requires an API key and information regarding access 
 
 The API itself consists of two sections, [Devices](Devices) and [Images](Images), and all API calls can be found in either of these two sections. Devices includes the methods for obtaining the status and information about connected sensors. Images includes the methods for creating and managing an image acquisition session.
 
+## How to Take an Image
+
+The [How To Acquire an Image](HowToAcquireImage) section summarizes the step-by-step instructions for detecting whether an available intraoral sensor is connected and then  using it to acquire one or more images.  
+
 - Introduction
   - [Overview](Overview)
   - [Authentication](Authentication)
