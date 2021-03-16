@@ -2,6 +2,10 @@
 
 This is the landing page for the Dentsply Sirona Intraoral Modality API. The API is intended for developers seeking to manage the acquisition of intraoral images by USB- or wireless-connected sensors. The API is RESTful by design and does not require additional software or libraries. No dependency exists for Sidexis 4 software, which is also a product of Dentsply Sirona.
 
+An Overview of the API includes more information regarding use cases and methods.  
+
+Use of the IO Modality API requires an API key. The API key serves as the password and, with the user name, provides the necessary credentials to authorize requests using the API.
+
 - Introduction
   - [Overview](Overview)
   - [Authentication](Authentication)
