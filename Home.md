@@ -4,7 +4,7 @@ This is the landing page for the Dentsply Sirona Intraoral Modality API. The API
 
 An [Overview](Overview) of the API includes more information regarding use cases and methods.  
 
-Use of the IO Modality API requires an API key. The API key serves as the password and, with the user name, provides the necessary credentials to authorize requests using the API.
+Use of the IO Modality API requires an API key and information regarding access to the API can be found in [Authentication](Authentication). The API key serves as the password and, with the user name, provides the necessary credentials to authorize requests using the API.
 
 The API itself consists of two sections, Devices and Images, and all API calls can be found in either of these two sections. Devices includes the methods for obtaining the status and information about connected sensors. Images includes the methods for creating and managing an image acquisition session.
 
