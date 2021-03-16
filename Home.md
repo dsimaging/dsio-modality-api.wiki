@@ -12,7 +12,7 @@ Use of the IO Modality API requires an API key and information regarding access 
 
 ## API
 
-The API itself consists of two sections, [Devices](Devices) and [Images](Images), and all API calls can be found in either of these two sections. Devices includes the methods for obtaining the status and information about connected sensors. Images includes the methods for creating and managing an image acquisition session.
+The API itself consists of two sections, [Devices](Devices) and [Images](Images), and all API calls can be found in either of these two areas. Devices includes the methods for obtaining the status and information about connected sensors. Images includes the methods for creating and managing an image acquisition session.
 
 ## Acquiring Images
 
