@@ -1,5 +1,3 @@
-# How to Acquire an Image
-
 This is a quick overview of the basic API operations needed to acquire an image. This exercise can be performed using the Sensor Plugin and Postman or other API browser that supports API calls to a running service, such as cUrl.
 
 ## Service Endpoint
