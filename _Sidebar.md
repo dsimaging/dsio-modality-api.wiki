@@ -3,5 +3,5 @@
 ### [Authentication](Authentication) 
 ### [Devices](Devices) 
 ### [Images](Images)
-### [How To Acquire An Image](HowToAcquireImage)
+### [HowToAcquireImage](HowToAcquireImage)
 ### [How To Handle Image Mapping](HowToHandleImageMapping)  
