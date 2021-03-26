@@ -1,4 +1,3 @@
-# How to Handle Image Mapping
 The Modality API produces images with minimal image processing. This page describes the basic steps used to produce an image and what features can be controlled by API consumers.
 
 ## Image Calibration
