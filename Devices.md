@@ -1,4 +1,3 @@
-# Devices
 This category refers to  one or more devices that are managed by the modality service. Each device represents the combination of a control unit (for example, a USB remote or WiFi interface) and an optionally connected and interchangeable sensor (for example, a Schick or Xios sensor). When we say *optionally* we mean that the sensor can be changed for another sensor without the need for the modality to describe a different device.
 
 The following methods, listed and described below, provide extended information on the connected device (or devices), including status and availability.
