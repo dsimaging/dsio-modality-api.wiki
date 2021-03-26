@@ -1,4 +1,3 @@
-# Overview
 The Dentsply Sirona Intraoral Modality API is a RESTful API that can be used to detect and identify intraoral sensors and their USB or wireless interfaces and to initiate and manage image acquisition from those devices.
 
 The API is separated into two functional categories: 
