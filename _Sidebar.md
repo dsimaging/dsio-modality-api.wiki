@@ -5,4 +5,4 @@
 * [Images](Images)
 ### How To
 * [Acquire An Image](How-To-Acquire-An-Image)
-* [Handle Image Mapping]("How To Handle Image Mapping")
+* [Handle Image Mapping](How-To-Handle-Image-Mapping)
