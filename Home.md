@@ -14,4 +14,4 @@ The API itself consists of two sections, [Devices](Devices) and [Images](Images)
 
 ## Acquiring Images
 
-The [How To Acquire an Image](HowToAcquireImage) section summarizes the step-by-step instructions for detecting whether an available intraoral sensor is connected and then using it to acquire one or more images.  
+The [How To Acquire an Image](How-To-Acquire-An-Image) section summarizes the step-by-step instructions for detecting whether an available intraoral sensor is connected and then using it to acquire one or more images.  
