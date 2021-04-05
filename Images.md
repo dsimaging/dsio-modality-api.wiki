@@ -38,8 +38,6 @@ Request body schema: application/json
 
 201 Session was successfully created
 
-400 Invalid request
-
 404 Device not found
 
 409 Device is in use
