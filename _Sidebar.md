@@ -4,5 +4,5 @@
 * [Devices](Devices) 
 * [Images](Images)
 ### How To
-* [Acquire An Image]("How To Acquire Image")
+* [Acquire An Image](How-To-Acquire-Image)
 * [Handle Image Mapping]("How To Handle Image Mapping")
