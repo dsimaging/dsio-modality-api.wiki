@@ -213,7 +213,7 @@ Response schema: application/json
   "modelName": "Schick 33",
   "serialNumber": 213402981,
   "brand": "Schick",
-  "family": "Synergy",
+  "family": "Supreme",
   "size": 2,
   "width": 2400,
   "height": 1708,
