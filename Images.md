@@ -181,8 +181,8 @@ Response schema: application/json
 | `sessionId`        | string      | Unique id of the acquisition session     |
 | `deviceId`         | string      | Unique id of the device                  |
 | `clientname`       | string      | Client-provided string that identifies the client that created the session  |
-| `createdOn`        | string      |  Timestamp indicating the time that the session was created.             |
-| `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.                                     |
+| `createdOn`        | string      | Timestamp indicating the time that the session was created.             |
+| `context`          | object      | An arbitrary object that can be used to store custom information about an acquisition session.                                     |
 
 #### Example
 
@@ -381,7 +381,7 @@ Response schema: application/json
 | --------        | --------    | -------------------------------------------- |
 | `enable`        | boolean     | Enables or disables the current acquisition.  *Please note that a client may enable acquisition, but the device may not be ready or able to perform an acquisition (i.e., no sensor connected). See `AcquisitionStatus` to determine exposure readiness.*  |
 | `rotation`      | number      | Amount in degrees that the sensor is rotated, starting   clockwise with the cable exiting south, as viewed from the X-ray source. Enum: <ul><li>`0` - Anterior PA of the patient's maxilla <li>`90` - Bitewing on the patient's left side <li>`180` - Anterior PA of the patient's mandible *(sensor is upside down)* <li>`270` - Bitewing on the patient's right side. </ul> |
-| `binning`       | string      | Combines pixels for a smaller file size image at lower resolution. When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution. Please note that acquiring images in either "binned" or "unbinned" mode is not a feature available for all sensors. Choosing these modes for sensors that do not support them will be ignored by the API. |
+| `binning`       | string      | Combines pixels for a smaller file size image at lower resolution. When `binning` is set to `Binned2x2` the sensor combines 4 pixels in a 2x2 neighborhood to create a single pixel. The resulting image is 1/4th the size of an `Unbinned` image, but with lower resolution. _Please note that acquiring images in either "binned" or "unbinned" mode is not a feature available for all sensors. Choosing these modes for sensors that do not support them will be ignored by the API._ |
 | `applyLut`      | boolean     | Flag to indicate if a dynamic gamma map should be applied to the image to optimize contrast. When this value is `true`, the image will be enhanced with a nonlinear map described by `LutInfo`. |
 | `context`       | object      |  An arbitrary object that can be used to store custom information about an acquisition session. This data will be available in the `ImageInfo.acquisitionInfo` property of the resulting image.                    |
 
