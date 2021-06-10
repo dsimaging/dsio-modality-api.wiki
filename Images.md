@@ -113,13 +113,15 @@ An array of objects that contain acquisition session information.
 #### Example
 
 ```
-{
- "sessionId": "be362e71-9c18-4f3c-a9ab-d536d7a8b4fd",
-  "deviceId": "bc91c079-dabe-0170-1c5e-6ee92b3f4a35",
-  "clientName": "OP4 Workstation",
-  "createdOn": "11-01-2020",
-  "context": {}
-}
+[
+  {
+    "sessionId": "be362e71-9c18-4f3c-a9ab-d536d7a8b4fd",
+    "deviceId": "bc91c079-dabe-0170-1c5e-6ee92b3f4a35",
+    "clientName": "OP4 Workstation",
+    "createdOn": "11-01-2020",
+    "context": {}
+  }
+]
 ```
 
 ## Get Acquisition Session
