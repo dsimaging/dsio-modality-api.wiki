@@ -74,6 +74,54 @@ Most acquisition calls start with a path that includes the `sessionId`, as shown
 }
 ```
 
+## Get Acquisition Sessions
+
+```
+GET /acquisition
+```
+
+This method retrieves a list of `AcquisitionSession `objects created previously that have not been deleted yet. The query may be filtered for sessions containing a given device by using the optional `deviceId` parameter. If this parameter is supplied, the response will contain exactly one `AcquisitionSession` or an empty array if no matching session is found.
+
+### Authorization
+
+`BasicAuth`
+
+### Path Parameter
+
+| Parameter      | Type        |  Required?       | Description               |
+| --------       | --------    | -------------    | --------------------------|
+| `deviceId`     | string      |  No              | Optional id of a device that can be used to filter the results.          |
+
+### Responses
+
+200 Success code
+
+Response schema: application/json
+
+#### Body
+
+Contains acquisition session information.
+
+| Name               | Type        | Description                              |
+| --------           | --------    | ---------------------------------------- |
+| `sessionId`        | string      | Unique id of the acquisition session     |
+| `deviceId`         | string      | Unique id of the device                  |
+| `clientname`       | string      | Client-provided string that identifies the client that created the session  |
+| `createdOn`        | string      |  Timestamp indicating the time that the session was created.             |
+| `context`          | object      |  An arbitrary object that can be used to store custom information about an acquisition session.               |
+
+#### Example
+
+```
+{
+ "sessionId": "be362e71-9c18-4f3c-a9ab-d536d7a8b4fd",
+  "deviceId": "bc91c079-dabe-0170-1c5e-6ee92b3f4a35",
+  "clientName": "OP4 Workstation",
+  "createdOn": "11-01-2020",
+  "context": {}
+}
+```
+
 ## Get Acquisition Session
 
 ```
