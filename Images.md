@@ -80,7 +80,7 @@ Most acquisition calls start with a path that includes the `sessionId`, as shown
 GET /acquisition
 ```
 
-This method retrieves a list of `AcquisitionSession` objects created previously that have not been deleted yet. The query may be filtered for sessions containing a given device by using the optional `deviceId` parameter. If this parameter is supplied, the response will contain exactly one `AcquisitionSession` or an empty array if no matching session is found.
+This method retrieves a list of `AcquisitionSession` objects created previously but have not been deleted yet. The query may be filtered for sessions containing a given device by using the optional `deviceId` parameter. If this parameter is supplied, the response will contain exactly one `AcquisitionSession` or an empty array if no matching session is found.
 
 ### Authorization
 
