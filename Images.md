@@ -763,6 +763,42 @@ Describes the image with the following properties.
   }
 }
 ```
+## Get Image Media<a name="GetImageMedia"></a>
+
+```
+GET /acquisition/{sensorId}/images/{imageId}/media
+```
+
+This method returns the media representing the specified image.
+
+### Authorization
+
+`BasicAuth`
+
+### Path Parameters
+
+| Parameter      | Type        |  Required?       | Description               |
+| --------            | --------     | -------------    | --------------------------  |
+| `sessionId`      | string       |  Yes               | The session id             |
+| `imageId`        | string       |  Yes               | The image id               |
+
+### Responses
+
+200 Success
+
+404 Session or image not found
+
+Response schema: image/*
+
+#### Body
+
+string ($binary)      
+
+#### Example
+
+```
+string
+```
 
 ## Models
 To reduce the repetition of long descriptions in the documentation, complex objects are collected in this section. 
