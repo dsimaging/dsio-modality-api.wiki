@@ -524,7 +524,7 @@ Response schema: application/json
 ## Get All Images <a name="GetAllImages"></a>
 
 ```
-GET /acquisition/{sensorId}/images
+GET /acquisition/{sessionId}/images
 ```
 This method returns detailed information, as described below, for every image acquired during the session.
 
@@ -645,7 +645,7 @@ An array that describes the acquired images where each image has the following p
 ## Get Image <a name="GetImage"></a>
 
 ```
-GET /acquisition/{sensorId}/images/{imageId}
+GET /acquisition/{sessionId}/images/{imageId}
 ```
 
 This method returns detailed information, as described below, for a specific image, using the `imageURL`.
