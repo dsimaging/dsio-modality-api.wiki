@@ -799,6 +799,42 @@ string ($binary)
 ```
 string
 ```
+## Get Image Preview Media<a name="GetImagePreviewMedia"></a>
+
+```
+GET /acquisition/{sensorId}/images/{imageId}/preview
+```
+
+This method returns the media representing a thumbnail of the specified image.
+
+### Authorization
+
+`BasicAuth`
+
+### Path Parameters
+
+| Parameter      | Type        |  Required?       | Description               |
+| --------            | --------     | -------------    | --------------------------  |
+| `sessionId`      | string       |  Yes               | The session id             |
+| `imageId`        | string       |  Yes               | The image id               |
+
+### Responses
+
+200 Success
+
+404 Session or image not found
+
+Response schema: image/*
+
+#### Body
+
+string ($binary)      
+
+#### Example
+
+```
+string
+```
 
 ## Models
 To reduce the repetition of long descriptions in the documentation, complex objects are collected in this section. 
