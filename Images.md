@@ -819,7 +819,7 @@ This method returns the media representing a thumbnail of the specified image.
 
 Response schema: image/*
 
-The body of a successful response will contain binary data in the format defined by the Content Type header (typically, image/png).
+The body of a successful response will contain binary data in the format defined by the Content Type header (typically, image/jpg).
 
 ## Models
 To reduce the repetition of long descriptions in the documentation, complex objects are collected in this section. 
