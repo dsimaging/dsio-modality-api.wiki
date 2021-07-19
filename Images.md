@@ -790,15 +790,8 @@ This method returns the media representing the specified image.
 
 Response schema: image/*
 
-#### Body
+The body of a successful response will contain binary data in the format defined by the Content Type header (typically, image/png).
 
-string ($binary)      
-
-#### Example
-
-```
-string
-```
 ## Get Image Preview Media<a name="GetImagePreviewMedia"></a>
 
 ```
@@ -826,15 +819,7 @@ This method returns the media representing a thumbnail of the specified image.
 
 Response schema: image/*
 
-#### Body
-
-string ($binary)      
-
-#### Example
-
-```
-string
-```
+The body of a successful response will contain binary data in the format defined by the Content Type header (typically, image/png).
 
 ## Models
 To reduce the repetition of long descriptions in the documentation, complex objects are collected in this section. 
