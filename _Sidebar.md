@@ -2,6 +2,10 @@
 ### [Overview](Overview)  
 * [Authentication](Authentication) 
 * [Devices](Devices) 
+    *  [Get All Devices](Devices#get-all-devices-)
+    *  [Subscribe to Device Events](Devices#subscribe-to-device-events-)
+    *  [Get Device Information](Devices#get-device-information--)
+    *  [Get Sensor Information](Devices#get-sensor-information)
 * [Images](Images)
 ### How To
 * [Acquire An Image](How-To-Acquire-An-Image)
