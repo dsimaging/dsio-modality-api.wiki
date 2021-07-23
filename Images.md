@@ -86,7 +86,7 @@ This method retrieves a list of `AcquisitionSession` objects created previously 
 
 `BasicAuth`
 
-### Path Parameter
+### Query Parameter
 
 | Parameter      | Type        |  Required?       | Description               |
 | --------       | --------    | -------------    | --------------------------|
