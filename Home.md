@@ -8,7 +8,7 @@ The [Guides](https://github.com/dsimaging/dsio-modality-api/wiki/Guides) section
 
 ## Authentication
 
-Use of the IO Modality API requires an API key and information regarding access to the API can be found in [Authentication](https://github.com/dsimaging/dsio-modality-api/wiki/Authentication). The API key serves as the password and, with the user name, provides the necessary credentials to authorize requests using the API.
+Use of the Dentsply Sirona Intraoral Modality API requires an API key and information regarding access to the API can be found in [Authentication](https://github.com/dsimaging/dsio-modality-api/wiki/Authentication). The API key serves as the password and, with the user name, provides the necessary credentials to authorize requests using the API.
 
 ## API
 
