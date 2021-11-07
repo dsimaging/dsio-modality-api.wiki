@@ -49,6 +49,10 @@ Knowing this, the original pixel data (X) can be recovered from the mapped pixel
 > 
 
 The above equation can be useful for API consumers that wish to unmap an image acquired via the Modality API.
+___
+**Note:**
+Rather than implementing the unmapping operation described above, consider using the `Unmap` filter in the Dentsply Sirona Filters API.
+___
 
 ### ApplyLUT
 In additional to using the `LutInfo` to invert the gamma map applied to images, it is also possible for Modality API consumers to disable the gamma mapping so that the image produced is the original unmapped image. In this case, the `LutInfo` returned by the Modality API will be `null` or empty.

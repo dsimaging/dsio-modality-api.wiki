@@ -46,21 +46,23 @@ The DSIO Modality Api uses Basic Authentication and requires the caller to suppl
         4. NewImage
         5. NoAcquisitionInfo
 
-    You may miss one or more states depending on how frequently you call the `Get Acquisition Status` API, but that does not matter. Once the exposure is complete, the `AcquisitionStatus` object will have a new value for `totalImages` and a new value for `lastImageId`.
+    You may miss one or more states depending on how frequently you call the `Get Acquisition Status` API, but that is not critical. Once the exposure is complete, the `AcquisitionStatus` object will have a new value for `totalImages` and a new value for `lastImageId`.
 
-1. Retrieve Info about the Image
+    To ensure that you receive every status, you may use the `Subscribe to Acquisition Status Events` API. With this API, status information is sent to the subscriber each time it changes as long as the subscription remains open.
+
+2. Retrieve Info about the Image
 
     `GET /acquisition/{sessionId}/images/{imageId}`
 
-    Using the `lastImageId`, you can retrieve detailed information about the image that was just captured by calling the `Get Image Info` API. Take note of the url that is returned in the `imageUrl` property.
+    Using the `lastImageId`, you can retrieve detailed information about the image that was just captured by calling the `Get Image Info` API. This call returns an `ImageInfo` object.
 
-1. Retrieve the Image
+3. Retrieve the Image Media
 
-    `GET {imageUrl}`
+    `GET /acquisition/{sensorId}/images/{imageId}/media`
 
-    Using the url provided in the `imageUrl` property, issue a GET request to retrieve the image.
+    The `imageUrl` property of the `ImageInfo` object contains the formatted URL for this API. Issue a GET request to this endpoint to retrieve the image media.
 
-1. End the Session
+4. End the Session
 
     `DELETE /acquisition/{sessionId}`
 

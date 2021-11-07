@@ -1,12 +1,15 @@
 ### [Home](Home)
-### [Overview](Overview)  
-* [Authentication](Authentication) 
-* [Devices](Devices) 
+### General
+* [Overview](Overview)
+* [Authentication](Authentication)
+* [Implementation Guides](Guides)
+### API Documentation
+* [Devices API](Devices)
     *  [Get All Devices](Devices#get-all-devices-)
     *  [Subscribe to Device Events](Devices#subscribe-to-device-events-)
     *  [Get Device Information](Devices#get-device-information-)
     *  [Get Sensor Information](Devices#get-sensor-information)
-* [Images](Images)
+* [Images API](Images)
     *  [Create Acquisition Session](Images#create-acquisition-session)
     *  [Get Acquisition Sessions](Images#get-acquisition-sessions)
     *  [Get Acquisition Session](Images#get-acquisition-session)
@@ -20,6 +23,3 @@
     *  [Get Image](Images#get-image-)
     *  [Get Image Media](Images#get-image-media)
     *  [Get Image Preview Media](Images#get-image-preview-media)
-### How To
-* [Acquire An Image](How-To-Acquire-An-Image)
-* [Handle Image Mapping](How-To-Handle-Image-Mapping)
