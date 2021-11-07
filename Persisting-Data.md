@@ -1,0 +1,5 @@
+The primary purpose of the Dentsply Sirona Modality API is to acquire an intraoral image. Once an image has been acquired, the service provides the image itself via the `Get Image Media` API and metadata about the image view the `Get Image` API.
+
+The `Get Image Media` API returns a media file, typically encoded as a 16-bit grayscale PNG file. This is the primary output of the Modality API. You will likely want to persist this image in your system so that it is available for review later.
+
+The `Get Image` API returns useful information about the image in Json format as an `ImageInfo` object. It is not required to persist this data, however, if you intend to use the Dentspy Sirona Filters API with the image, then you will need some of the information from `ImageInfo`. In this case, it is recommended to persist the `ImageInfo` along with the media file.
