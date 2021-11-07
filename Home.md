@@ -4,12 +4,7 @@ Welcome to the landing page for the Dentsply Sirona Intraoral Modality API. The 
 
 An [Overview](https://github.com/dsimaging/dsio-modality-api/wiki/Overview) of the API includes more information regarding use cases and methods.
 
-The [Guides](https://github.com/dsimaging/dsio-modality-api/wiki/Guides) section provides implementation guidelines and hints for developers using this API. Some examples include the following:
-
-* [Displaying and Selecting a Device](Displaying-and-Selecting-a-Device)
-* [How to Acquire an Image](How-To-Acquire-An-Image)
-* [Image Mapping](Image-Mapping)
-* [Persisting Data](Persisting-Data)
+The [Guides](https://github.com/dsimaging/dsio-modality-api/wiki/Guides) section includes implementation guidelines and hints for developers using this API.
 
 ## Authentication
 
