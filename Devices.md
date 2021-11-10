@@ -145,7 +145,7 @@ Response schema: application/json
 
 | Type                                            | Description                              |
 | --------                                        | ---------------------------------------- |
-| `array` <a href="#DeviceInfo">(DeviceInfo)</a>  | Detailed information about an intraoral device (sensor interface)  |
+| <a href="#DeviceInfo">DeviceInfo</a>  | Detailed information about an intraoral device (sensor interface)  |
 
 #### Example
 
