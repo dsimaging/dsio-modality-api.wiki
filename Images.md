@@ -495,7 +495,11 @@ Request body schema: application/json
 
 200 Success
 
+400 Bad Request - Invalid value for rotation
+
 404 Session not found
+
+423 Locked - AcquisitionInfo cannot be modified while reading an exposure
 
 Response schema: application/json
 
