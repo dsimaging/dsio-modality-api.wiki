@@ -6,4 +6,4 @@ Although they are familiar and practical, API keys should be protected like pass
 
 1. Never share your API key publicly.
 1. Do not embed your API key directly into source code.
-1. Do not store you API key within the application source tree or commit it to version control.
+1. Do not store your API key within the application source tree or commit it to version control.
