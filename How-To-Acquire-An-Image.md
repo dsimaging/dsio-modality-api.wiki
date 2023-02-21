@@ -6,7 +6,7 @@ First you must identify the endpoint address for the Intraoral Device Modality A
 
 ## Authentication
 
-The DSIO Modality Api uses Basic Authentication and requires the caller to supply the Api Username and Api Key as the password. make sure you supply these credentials with each API call.
+The DSIO Modality Api uses Basic Authentication and requires the caller to supply the Api Username and Api Key as the password. Make sure you supply these credentials with each API call.
 
 ## API Calls
 
