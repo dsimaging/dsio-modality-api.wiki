@@ -58,7 +58,7 @@ The DSIO Modality Api uses Basic Authentication and requires the caller to suppl
 
 3. Retrieve the Image Media
 
-    `GET /acquisition/{sensorId}/images/{imageId}/media`
+    `GET /acquisition/{sessionId}/images/{imageId}/media`
 
     The `imageUrl` property of the `ImageInfo` object contains the formatted URL for this API. Issue a GET request to this endpoint to retrieve the image media.
 
