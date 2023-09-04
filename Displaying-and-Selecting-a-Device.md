@@ -18,7 +18,7 @@ The `iconUrl` property of `DeviceInfo` contains a url for an image that can be d
 It is recommended that your application display the icon and name to the user when displaying a list, allowing the user to select a sensor or simply as visual feedback for the sensor currently in use.
 
 ## Changing Sensors
-The practitioner may disconnect a sensor and connect a different sensor to the interface you are currently using in an acquisition session. The service handles this change and you don't need to do anything specific to support this feature. However, you may widh to update the visual indication of the current sensor. Use the `Subscribe to Device Events` API to be notified of these changes and simply update the icon and/or name in your visual indicator.
+The practitioner may disconnect a sensor and connect a different sensor to the interface you are currently using in an acquisition session. The service handles this change and you don't need to do anything specific to support this feature. However, you may wish to update the visual indication of the current sensor. Use the `Subscribe to Device Events` API to be notified of these changes and simply update the icon and/or name in your visual indicator.
 
 ## Changing Interfaces
 It is also possible for a practioner to switch interfaces while taking images. This is not common, but you should consider supporting this feature as it provides a better user experience. Switching interfaces (i.e., devices) for an acquisition session is not supported automatically. You must take action to inform the service that the user wishes to change devices. To change a device, use the `Update Acquisition Session` API with the `deviceId` that you wish to start using. 
