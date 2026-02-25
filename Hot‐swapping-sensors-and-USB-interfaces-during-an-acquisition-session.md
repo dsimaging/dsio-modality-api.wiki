@@ -1,5 +1,3 @@
-# Hot-swapping sensors and USB interfaces during an acquisition session 
-
 In general a user should be able to change the USB Interface   and/or the sensor at any point in the acquisition flow. 
 
 ## Hot-swapping Sensors
