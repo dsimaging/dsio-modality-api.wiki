@@ -3,6 +3,7 @@
 * [Overview](Overview)
 * [Authentication](Authentication)
 * [Implementation Guides](Guides)
+* [FAQ](FAQ)
 ### API Documentation
 * [Devices API](Devices)
     *  [Get All Devices](Devices#get-all-devices-)
