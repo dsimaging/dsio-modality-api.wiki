@@ -94,7 +94,7 @@ The ID in the returned JSON is the filtered image ID, which is required in the n
 
     Replace filteredImageId with the ID retrieved in step 9.
 
-    Note: Please keep in mind that the endpoints are device‑specific. The /supreme endpoint is for the Schick 33 or Xios XG Supreme sensors. AE sensors, for example, require the /ae endpoint. For more information about the filter API, please take a look at our Filter API documentation.
+    Note: Please keep in mind that the endpoints are device‑specific. The /supreme endpoint is for the Schick 33 or Xios XG Supreme sensors. AE sensors, for example, require the /ae endpoint. For more information about the filter API, please take a look at our [Filter API documentation](https://github.com/dsimaging/dsio-filters-api).
 
     Body:
 
