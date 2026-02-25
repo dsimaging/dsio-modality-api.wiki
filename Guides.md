@@ -6,4 +6,4 @@ This section provides guidance for developers implementing the Dentsply Sirona I
 * [Image Mapping](Image-Mapping)
 * [Persisting Data](Persisting-Data)
 * [Orientation marker](Orientation-marker)
-* [Hot-swapping sensors and USB interfaces during an acquisition session](Hot-swapping-sensors-and-USB-interfaces)
+* [Hot-swapping sensors and USB interfaces during an acquisition session](Hot‐swapping-sensors-and-USB-interfaces-during-an-acquisition-session)
