@@ -5,4 +5,5 @@ This section provides guidance for developers implementing the Dentsply Sirona I
 * [How to Acquire an Image](How-To-Acquire-An-Image)
 * [Image Mapping](Image-Mapping)
 * [Persisting Data](Persisting-Data)
+* [Orientation marker](Orientation-marker)
 * [Hot-swapping sensors and USB interfaces during an acquisition session](Hot-swapping-sensors-and-USB-interfaces)
